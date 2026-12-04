@@ -586,5 +586,6 @@
 	{"question": "A small line on the skin caused by age or expression", "answer": "wrinkle"},
 	{"question": "To produce a result or give way under pressure", "answer": "yield"},
 	{"question": "The time of life when someone is young", "answer": "youth"},
-	{"question": "The study of animals and their behavior", "answer": "zoology"}
+	{"question": "The study of animals and their behavior", "answer": "zoology"},
+	{"question":"A mat placed at an entrance for wiping shoes","answer":"Doormat"}
 ]
