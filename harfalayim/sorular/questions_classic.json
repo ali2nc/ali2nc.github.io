@@ -1,0 +1,3480 @@
+{
+  "questions": [
+    {
+      "question": "Akla ve gerçeğe aykırı saçma",
+      "answer": "Abes"
+    },
+    {
+      "question": "Suların geçtiği dar boğaz veya geçit",
+      "answer": "Abra"
+    },
+    {
+      "question": "İranlılara verilen ad",
+      "answer": "Acem"
+    },
+    {
+      "question": "Gücü bir işe yetmez olan",
+      "answer": "Aciz"
+    },
+    {
+      "question": "Dünyaya verilen bir diğer isim",
+      "answer": "Acun"
+    },
+    {
+      "question": "Bir iş için ileri sürülen kimse",
+      "answer": "Aday"
+    },
+    {
+      "question": "Bir toplumda yerleşmiş geleneksel davranış biçimi",
+      "answer": "Adet"
+    },
+    {
+      "question": "Hakkaniyetli, doğruluktan şaşmayan kişi",
+      "answer": "Adil"
+    },
+    {
+      "question": "Son, bitiş veya dünyanın sonu anlamında kullanılan kelime",
+      "answer": "Ahir"
+    },
+    {
+      "question": "Sözlü veya yazılı antlaşma, yemin",
+      "answer": "Ahit"
+    },
+    {
+      "question": "Zeki, mantıklı düşünebilen, bilge kişi",
+      "answer": "Akil"
+    },
+    {
+      "question": "Taraflar arasında yapılan resmî anlaşma veya sözleşme",
+      "answer": "Akit"
+    },
+    {
+      "question": "Deride oluşan sivilce türü, cilt hastalığı",
+      "answer": "Akne"
+    },
+    {
+      "question": "Birden fazla sesin uyumlu biçimde çalınmasıyla oluşan müziksel yapı",
+      "answer": "Akor"
+    },
+    {
+      "question": "Karşı gelen, uyumsuz davranışlar sergileyen kişi veya durum",
+      "answer": "Aksi"
+    },
+    {
+      "question": "Dünya veya evren anlamına gelen kelime, bazen eğlence ortamı için de kullanılır",
+      "answer": "Alem"
+    },
+    {
+      "question": "Yunan alfabesinin ilk harfi",
+      "answer": "Alfa"
+    },
+    {
+      "question": "Bir şeyi duyular veya zihin yoluyla kavrama yeteneği",
+      "answer": "Algı"
+    },
+    {
+      "question": "Din, bilim veya sanat alanında derin bilgiye sahip kişi",
+      "answer": "Alim"
+    },
+    {
+      "question": "Anlayışsız, yavaş kavrayan kişi",
+      "answer": "Alık"
+    },
+    {
+      "question": "Bir şeyi elde etme, edinme süreci",
+      "answer": "Alış"
+    },
+    {
+      "question": "Bir işte emek harcama veya ameliyata karşılık gelen dini terim",
+      "answer": "Amel"
+    },
+    {
+      "question": "Bir kurumda çalışanların üzerinde yetkisi bulunan yönetici kişi",
+      "answer": "Amir"
+    },
+    {
+      "question": "Kamuya, halka ait olan, genel anlamına gelen kelime",
+      "answer": "Amme"
+    },
+    {
+      "question": "Koruyucu, şefkatli ve yavrularına düşkün dişi canlı",
+      "answer": "Anaç"
+    },
+    {
+      "question": "Bir elektrik devresinde pozitif elektrot",
+      "answer": "Anot"
+    },
+    {
+      "question": "Önemli bir olayı veya kişiyi hatırlatmak için yapılan yapı",
+      "answer": "Anıt"
+    },
+    {
+      "question": "Kalpten çıkan ana atardamar",
+      "answer": "Aort"
+    },
+    {
+      "question": "Vücutta iltihap toplanmasıyla oluşan şişlik",
+      "answer": "Apse"
+    },
+    {
+      "question": "Cennet ile cehennem arasında bulunan geçiş bölgesi inancı",
+      "answer": "Araf"
+    },
+    {
+      "question": "Bilgili, anlayışlı, derin kavrayış sahibi kişi",
+      "answer": "Arif"
+    },
+    {
+      "question": "Temel, öz veya bir şeyin en saf hali",
+      "answer": "Asal"
+    },
+    {
+      "question": "Bir yazıda başka bir kaynağa gönderme yapma, referans gösterme",
+      "answer": "Atıf"
+    },
+    {
+      "question": "Bir kişinin veya ortamın yaydığı enerji alanı, hissedilen atmosfer",
+      "answer": "Aura"
+    },
+    {
+      "question": "Aptal, saf veya şaşkın kişi anlamında halk arasında kullanılan kelime",
+      "answer": "Aval"
+    },
+    {
+      "question": "Halk tabakasını, sıradan insanları ifade eden kelime",
+      "answer": "Avam"
+    },
+    {
+      "question": "Eski Türkçede ‘gezici, dolaşan’ anlamında kullanılan kelime",
+      "answer": "Avar"
+    },
+    {
+      "question": "Yüksek ses, bağırış ya da yankılanan ses tonu",
+      "answer": "Avaz"
+    },
+    {
+      "question": "Herkesin bildiği, açıkça ortaya çıkan durum",
+      "answer": "Ayan"
+    },
+    {
+      "question": "Havada bulunan renksiz, kokusuz kimyasal element (N)",
+      "answer": "Azot"
+    },
+    {
+      "question": "Yolculuk veya iş sırasında taşınan yiyecek, erzak",
+      "answer": "Azık"
+    },
+    {
+      "question": "Küçükbaş hayvanların barındığı çitli alan veya yapı",
+      "answer": "Ağıl"
+    },
+    {
+      "question": "Bir olay veya kişi için söylenen duygusal, hüzünlü şiir veya ezgi",
+      "answer": "Ağıt"
+    },
+    {
+      "question": "Şarap veya rakı gibi içkilerin eski bir adı",
+      "answer": "Bade"
+    },
+    {
+      "question": "Kader, talih veya yaşamda karşılaşılan şans durumu",
+      "answer": "Baht"
+    },
+    {
+      "question": "Tayland'ın resmi para birimi",
+      "answer": "Baht"
+    },
+    {
+      "question": "Belirli bir markanın ürünlerini satan yetkili işletme",
+      "answer": "Bayi"
+    },
+    {
+      "question": "Su akışını kontrol altına almak için yapılan set",
+      "answer": "Bent"
+    },
+    {
+      "question": "Teyze veya hala için halk arasında kullanılan hitap biçimi",
+      "answer": "Bibi"
+    },
+    {
+      "question": "Darıdan yapılan, kış aylarında içilen geleneksel Türk içeceği",
+      "answer": "Boza"
+    },
+    {
+      "question": "Genellikle gücü ve sabrı simgeleyen boynuzlu erkek sığır",
+      "answer": "Boğa"
+    },
+    {
+      "question": "Eski dilde öpücük",
+      "answer": "Buse"
+    },
+    {
+      "question": "Dini veya toplumsal kurallara göre yapılmasında sakınca bulunmayan",
+      "answer": "Caiz"
+    },
+    {
+      "question": "Zorluk veya sıkıntı çekme durumu, eziyet",
+      "answer": "Cefa"
+    },
+    {
+      "question": "Askeri hizmete çağırma işlemi veya resmi bildirim belgesi",
+      "answer": "Celp"
+    },
+    {
+      "question": "Savaş, çatışma veya silahlı mücadele",
+      "answer": "Cenk"
+    },
+    {
+      "question": "Yüzeylere parlaklık kazandırmak için sürülen madde",
+      "answer": "Cila"
+    },
+    {
+      "question": "Canlıların türlerini ayıran biyolojik veya sosyal özellik",
+      "answer": "Cins"
+    },
+    {
+      "question": "Gümüş renkli, sıvı halde bulunan ağır metal element",
+      "answer": "Cıva"
+    },
+    {
+      "question": "Bir bilgiyi destekleyen veri veya kanıt",
+      "answer": "Done"
+    },
+    {
+      "question": "Cümledeki kelimeler arasında anlam ilişkisi kuran küçük kelime türü",
+      "answer": "Edat"
+    },
+    {
+      "question": "Terbiye görgü ve uygun davranış biçimi",
+      "answer": "Edep"
+    },
+    {
+      "question": "Belirli bir düşünce, sanat veya bilim alanında oluşmuş akım",
+      "answer": "Ekol"
+    },
+    {
+      "question": "Müslümanları namaza çağırmak için minareden okunan sesli çağrı",
+      "answer": "Ezan"
+    },
+    {
+      "question": "Sürekli faaliyet gösteren, aktif durumda olan",
+      "answer": "Faal"
+    },
+    {
+      "question": "Hayvanlara veya insanlara bir ders veren kısa hikâye türü",
+      "answer": "Fabl"
+    },
+    {
+      "question": "Borç verilen veya alınan paradan belirli bir oran üzerinden alınan ek ücret",
+      "answer": "Faiz"
+    },
+    {
+      "question": "İslam dininde yapılması kesin olarak emredilen ibadet veya görev",
+      "answer": "Farz"
+    },
+    {
+      "question": "Bir başkası için kendini veya bir şeyini gözden çıkarma davranışı",
+      "answer": "Feda"
+    },
+    {
+      "question": "Birden fazla gemiden veya uçaktan oluşan birlik",
+      "answer": "Filo"
+    },
+    {
+      "question": "Eksik veya hatalı üretim sonucu oluşan ürün kaybı",
+      "answer": "Fire"
+    },
+    {
+      "question": "Batmak, suya gömülmek veya tamamen içine geçmek",
+      "answer": "Gark"
+    },
+    {
+      "question": "Amaç, hedef veya ulaşılmak istenen sonuç",
+      "answer": "Gaye"
+    },
+    {
+      "question": "Orta Çağ’da kullanılan kısa saplı ağır topuz silahı",
+      "answer": "Gürz"
+    },
+    {
+      "question": "Kendi topluluğuna ihanet eden, güveni boşa çıkaran kişi",
+      "answer": "Hain"
+    },
+    {
+      "question": "Bir niteliğe, hakka veya özelliğe sahip olan kişi veya şey",
+      "answer": "Haiz"
+    },
+    {
+      "question": "Işığın çevresinde oluşan parlak daire veya atmosfer tabakası",
+      "answer": "Hale"
+    },
+    {
+      "question": "At yetiştirmek veya satmak için kullanılan yer",
+      "answer": "Hara"
+    },
+    {
+      "question": "Yapılarda kullanılan bağlayıcı karışım veya öğrencilere ödenen ücret",
+      "answer": "Harç"
+    },
+    {
+      "question": "Boşa gitmiş, işe yaramamış emek veya kayıp anlamında",
+      "answer": "Heba"
+    },
+    {
+      "question": "Tanrı, Allah anlamında kullanılan eski bir kelime",
+      "answer": "Hüda"
+    },
+    {
+      "question": "Efsanelerde geçen, mutluluk ve talih getirdiğine inanılan kuş",
+      "answer": "Hüma"
+    },
+    {
+      "question": "Kısa, romantik ve duygusal içerikli edebi tür",
+      "answer": "İdil"
+    },
+    {
+      "question": "Birinin aşırı derecede hayranlık duyduğu kişi veya varlık",
+      "answer": "İdol"
+    },
+    {
+      "question": "Artı veya eksi yüklü tanecik",
+      "answer": "İyon"
+    },
+    {
+      "question": "Düzenin bozulduğu, karmaşa ve kaosun hüküm sürdüğü durum",
+      "answer": "Kaos"
+    },
+    {
+      "question": "Düğün veya özel günlerde ellere sürülen kırmızı renkte süs maddesi",
+      "answer": "Kına"
+    },
+    {
+      "question": "İsveç, Norveç ve Danimarka gibi ülkelerde kullanılan para birimi",
+      "answer": "Kron"
+    },
+    {
+      "question": "Gürcistan’ın resmî para birimi",
+      "answer": "Lari"
+    },
+    {
+      "question": "Birleştirilerek farklı şekiller oluşturulabilen küçük renkli bloklardan oluşan oyuncak",
+      "answer": "Lego"
+    },
+    {
+      "question": "Bulgaristan’da kullanılan para birimi",
+      "answer": "Leva"
+    },
+    {
+      "question": "Devlet gelir ve harcamalarıyla ilgili konuları kapsayan",
+      "answer": "Mali"
+    },
+    {
+      "question": "Dörtlükler halinde söylenen, genellikle öğüt veya sevgi içeren halk edebiyatı türü",
+      "answer": "Mani"
+    },
+    {
+      "question": "Hristiyanların İsa’nın doğumunu kutladığı dini bayram",
+      "answer": "Noel"
+    },
+    {
+      "question": "Ağız yoluyla alınan, sindirim sistemiyle ilgili",
+      "answer": "Oral"
+    },
+    {
+      "question": "Ramazan ayında müminlerin gün boyu yeme içmeden uzak durarak yaptıkları ibadet",
+      "answer": "Oruç"
+    },
+    {
+      "question": "Eski Türklerde hükümdar çadırı veya büyük ordugâh",
+      "answer": "Otağ"
+    },
+    {
+      "question": "Mal ve hizmet alışverişinde kullanılan değişim aracı",
+      "answer": "Para"
+    },
+    {
+      "question": "Meksika ve bazı Güney Amerika ülkelerinde kullanılan para birimi",
+      "answer": "Peso"
+    },
+    {
+      "question": "Güçlü, çevik ve avcı özellikleriyle bilinen büyük kedi türü",
+      "answer": "Puma"
+    },
+    {
+      "question": "Film veya video yapımında çekim ve kurgu sürecini yöneten birim",
+      "answer": "Reji"
+    },
+    {
+      "question": "İçten olmayan, samimiyetsiz davranış veya ikiyüzlülük hali",
+      "answer": "Riya"
+    },
+    {
+      "question": "Antik dönemde büyük bir imparatorluk kurmuş, İtalya merkezli uygarlık",
+      "answer": "Roma"
+    },
+    {
+      "question": "Elektrik devrelerinde akım yönünü değiştiren veya aktaran parça",
+      "answer": "Röle"
+    },
+    {
+      "question": "Hindistan, Endonezya ve bazı Asya ülkelerinde kullanılan para birimi",
+      "answer": "Rupi"
+    },
+    {
+      "question": "Tahıl veya ürünlerin depolandığı büyük kapalı yapı",
+      "answer": "Silo"
+    },
+    {
+      "question": "Orta Doğu’da yer alan kutsal bir bölge veya dini anlam taşıyan yer adı",
+      "answer": "Sina"
+    },
+    {
+      "question": "Yasaklanmış veya dokunulması uygun görülmeyen şey",
+      "answer": "Tabu"
+    },
+    {
+      "question": "90’lı yıllarda çocuklar arasında popüler olan, üzeri baskılı yuvarlak oyun diski",
+      "answer": "Taso"
+    },
+    {
+      "question": "Gökyüzü ile yeryüzünün birleşiyor gibi göründüğü uzak nokta",
+      "answer": "Ufuk"
+    },
+    {
+      "question": "Şiirde dize sonlarındaki ses benzerliği, kafiye türü",
+      "answer": "Uyak"
+    },
+    {
+      "question": "Dini topluluklara hitaben yapılan öğüt veya konuşma",
+      "answer": "Vaaz"
+    },
+    {
+      "question": "Cami veya dini yerlerde insanlara öğüt veren kişi",
+      "answer": "Vaiz"
+    },
+    {
+      "question": "Orta Çağ’da büyük salgınlara yol açan ölümcül bulaşıcı hastalık",
+      "answer": "Veba"
+    },
+    {
+      "question": "Bir işi başarmak için harcanan emek ve gayret",
+      "answer": "Çaba"
+    },
+    {
+      "question": "Katlanabilir, çok amaçlı küçük kesici alet",
+      "answer": "Çakı"
+    },
+    {
+      "question": "Sabırla dayanma, sıkıntıya katlanma süreci",
+      "answer": "Çile"
+    },
+    {
+      "question": "Seramik veya fayans türü süsleme malzemesi",
+      "answer": "Çini"
+    },
+    {
+      "question": "Bir kişiyi veya davranışı takdir eden güzel söz",
+      "answer": "Övgü"
+    },
+    {
+      "question": "Doğu yönü veya doğuda yer alan bölgeleri ifade eden kelime",
+      "answer": "Şark"
+    },
+    {
+      "question": "Çerkes kökenli erkekler için kullanılan halk arasında geçen ad",
+      "answer": "Abaza"
+    },
+    {
+      "question": "Kadınlar için özel günlerde giyilen şık kıyafet",
+      "answer": "Abiye"
+    },
+    {
+      "question": "Bir hizmetten düzenli olarak yararlanma hakkına sahip kişi",
+      "answer": "Abone"
+    },
+    {
+      "question": "Işığı toplayarak görüntü oluşturan mercek sistemi",
+      "answer": "Adese"
+    },
+    {
+      "question": "Şekerin sertleştirilmesiyle yapılan küçük tatlı",
+      "answer": "Akide"
+    },
+    {
+      "question": "Bir müzik aletinin seslerini doğru hale getirme işlemi",
+      "answer": "Akort"
+    },
+    {
+      "question": "Elektrik akım şiddeti birimi",
+      "answer": "Amper"
+    },
+    {
+      "question": "Kanda alyuvar eksikliğiyle ortaya çıkan hastalık",
+      "answer": "Anemi"
+    },
+    {
+      "question": "Bir işte veya değerde belirlenmiş en yüksek sınır",
+      "answer": "Azami"
+    },
+    {
+      "question": "Üzerine iddia veya tahmin yapılan konu",
+      "answer": "Bahis"
+    },
+    {
+      "question": "Elektrik tellerinin yapımında en çok kullanılan element",
+      "answer": "Bakır"
+    },
+    {
+      "question": "Yorgun ve bitkin durumda olan kimse",
+      "answer": "Bitap"
+    },
+    {
+      "question": "Kumaştan yapılmış içine eşyaların konduğu bohça biçiminde sarılmış paket",
+      "answer": "Bohça"
+    },
+    {
+      "question": "Dünyanın en mutlu ülkelerinden biri olarak bilinen Güney Asya ülkesi",
+      "answer": "Butan"
+    },
+    {
+      "question": "Bir yazılımcının proje hatalarını tespit ettiği süreç",
+      "answer": "Debug"
+    },
+    {
+      "question": "Kalecinin topu ayağıyla uzaklaştırmasına verilen ad",
+      "answer": "Degaj"
+    },
+    {
+      "question": "Bir nehrin denize döküldüğü çok kollu bölgeye verilen ad",
+      "answer": "Delta"
+    },
+    {
+      "question": "Elektrik akımının iletildiği sistemin genel adı",
+      "answer": "Devre"
+    },
+    {
+      "question": "Bazı Arap ülkelerinde kullanılan para birimi",
+      "answer": "Dinar"
+    },
+    {
+      "question": "Eleştirilmeden doğru kabul edilen düşünce veya inanç",
+      "answer": "Dogma"
+    },
+    {
+      "question": "Altın petrol veya buğday gibi ticareti yapılan fiziksel varlıklara denir",
+      "answer": "Emtia"
+    },
+    {
+      "question": "Hücre reaksiyonlarını hızlandıran protein yapılı molekül",
+      "answer": "Enzim"
+    },
+    {
+      "question": "Küçük işletme sahipleri ve zanaatkarların genel adı",
+      "answer": "Esnaf"
+    },
+    {
+      "question": "Normalin çok üzerinde fiyat anlamına gelen kelime",
+      "answer": "Fahiş"
+    },
+    {
+      "question": "İsviçre ve bazı Afrika ülkelerinde kullanılan para birimi",
+      "answer": "Frank"
+    },
+    {
+      "question": "Sıvı hacmini ölçmede kullanılan Amerikan ölçü birimi",
+      "answer": "Galon"
+    },
+    {
+      "question": "Ayakkabıların üzerine giyilen ince koruyucu kılıf",
+      "answer": "Galoş"
+    },
+    {
+      "question": "İskoçya’ya özgü üflemeli çalgı",
+      "answer": "Gayda"
+    },
+    {
+      "question": "İki çizgi arasındaki açıyı ölçmeye yarayan üçgen araç",
+      "answer": "Gönye"
+    },
+    {
+      "question": "Greko-Romen stilini barındıra spor dalı",
+      "answer": "Güreş"
+    },
+    {
+      "question": "Su veya süt taşımakta kullanılan metal kap",
+      "answer": "Güğüm"
+    },
+    {
+      "question": "Musevilik dininde ibadetleri yöneten din görevlisi",
+      "answer": "Haham"
+    },
+    {
+      "question": "Sonbahar mevsiminin diğer adı",
+      "answer": "Hazan"
+    },
+    {
+      "question": "Kafkasya’nın doğusunda yer alan dünyanın en büyük iç denizi",
+      "answer": "Hazar"
+    },
+    {
+      "question": "İsviçre Alplerinde yaşayan küçük bir kızın hikayesini anlatan romanın adı",
+      "answer": "Heidi"
+    },
+    {
+      "question": "Bir kimseyi veya durumu alay yoluyla eleştiren söz sanatı",
+      "answer": "Hiciv"
+    },
+    {
+      "question": "Gerçekleşmesi imkansız tatlı düş veya hayal",
+      "answer": "Hülya"
+    },
+    {
+      "question": "Kötülüğün sembolü olan şeytan anlamındaki varlık",
+      "answer": "İblis"
+    },
+    {
+      "question": "Bir belgeyi kanıt olarak gösterme veya sunma işlemi",
+      "answer": "İbraz"
+    },
+    {
+      "question": "Su veya şerbet dökmekte kullanılan kulplu kap",
+      "answer": "İbrik"
+    },
+    {
+      "question": "Ramazan ayında oruç tutanların akşam yemeği",
+      "answer": "İftar"
+    },
+    {
+      "question": "İskandinav ülkelerinden biri olup başkenti Stockholm olan ülke",
+      "answer": "İsveç"
+    },
+    {
+      "question": "Kadınların etek altına giydiği ince iç giysi",
+      "answer": "Jüpon"
+    },
+    {
+      "question": "Afganistan’ın başkenti",
+      "answer": "Kabil"
+    },
+    {
+      "question": "Bir şeyin üzerine kurulmuş temel veya kural",
+      "answer": "Kaide"
+    },
+    {
+      "question": "Araç sahiplerini kaza veya hasara karşı koruyan sigorta türü",
+      "answer": "Kasko"
+    },
+    {
+      "question": "2022 FIFA Dünya Kupası’na ev sahipliği yapan ülke",
+      "answer": "Katar"
+    },
+    {
+      "question": "Bir kişinin borcunu ödemeyi garanti eden kimse",
+      "answer": "Kefil"
+    },
+    {
+      "question": "Söz veya konuşma anlamına gelen Arapça kökenli kelime",
+      "answer": "Kelam"
+    },
+    {
+      "question": "Tam olgunlaşmadan toplanan meyve veya sebze",
+      "answer": "Kelek"
+    },
+    {
+      "question": "Argo nitelikte saygısızca söylenen söz",
+      "answer": "Küfür"
+    },
+    {
+      "question": "Bir kimsenin kimlik bilgilerini taşıyan metal veya kağıt plaka",
+      "answer": "Künye"
+    },
+    {
+      "question": "Afrika’nın kuzeyinde Bingazi ve Trablus şehirleriyle bilinen ülke",
+      "answer": "Libya"
+    },
+    {
+      "question": "Kurtuluş Savaşı’nı bitiren antlaşma",
+      "answer": "Lozan"
+    },
+    {
+      "question": "Camilerde minareler arasına asılan ışıklı yazı düzeni",
+      "answer": "Mahya"
+    },
+    {
+      "question": "Akdeniz’de yer alan küçük ada ülkesi",
+      "answer": "Malta"
+    },
+    {
+      "question": "Uzun süren rahatsızlık, hastalık veya huzursuzluk hali",
+      "answer": "Maraz"
+    },
+    {
+      "question": "Genellikle çocuklara anlatılan hayal gücüne dayalı kısa hikâye",
+      "answer": "Masal"
+    },
+    {
+      "question": "Yas tutma, kayıp nedeniyle duyulan derin üzüntü durumu",
+      "answer": "Matem"
+    },
+    {
+      "question": "Farklı kökenlerden gelen ırk veya türlerin karışımıyla oluşan canlı",
+      "answer": "Melez"
+    },
+    {
+      "question": "Bir konuda konuşulan, ele alınan konu veya mesele",
+      "answer": "Mevzu"
+    },
+    {
+      "question": "Himalayalar’ın eteklerinde yer alan dağlık Güney Asya ülkesi",
+      "answer": "Nepal"
+    },
+    {
+      "question": "İki şey arasındaki küçük fark veya ince anlam ayrımı",
+      "answer": "Nüans"
+    },
+    {
+      "question": "Japonya’nın en büyük şehirlerinden biri olup Kansai bölgesinde yer alan şehir",
+      "answer": "Osaka"
+    },
+    {
+      "question": "Koç burcundan sonra gelen burç veya keçi yavrusu",
+      "answer": "Oğlak"
+    },
+    {
+      "question": "Hristiyanlıkta dini törenleri yöneten din adamı",
+      "answer": "Papaz"
+    },
+    {
+      "question": "Louvre Müzesi'nin yer aldığı şehir",
+      "answer": "Paris"
+    },
+    {
+      "question": "Futbolda topun kaleye doğru falso verilerek atıldığı şut",
+      "answer": "Plase"
+    },
+    {
+      "question": "Şiirde tekrarlanan ek veya kelimelerle oluşan ses uyumu",
+      "answer": "Redif"
+    },
+    {
+      "question": "Bir devletin yönetim biçimini ifade eden kavram",
+      "answer": "Rejim"
+    },
+    {
+      "question": "Namazın belirli hareketlerinden oluşan bölümü",
+      "answer": "Rekat"
+    },
+    {
+      "question": "Yüzölçümü bakımından dünyanın en büyük ülkesi",
+      "answer": "Rusya"
+    },
+    {
+      "question": "Dünyanın en büyük çölü",
+      "answer": "Sahra"
+    },
+    {
+      "question": "Namaz kılarken alnın yere konulduğu hareket",
+      "answer": "Secde"
+    },
+    {
+      "question": "Bir kişiye veya şeye duyulan derin aşk ya da tutku",
+      "answer": "Sevda"
+    },
+    {
+      "question": "Türkiye’nin en kuzey şehri",
+      "answer": "Sinop"
+    },
+    {
+      "question": "Bulgaristan’ın başkenti",
+      "answer": "Sofya"
+    },
+    {
+      "question": "İçi akışkan çikolatalı sıcak servis edilen tatlı",
+      "answer": "Sufle"
+    },
+    {
+      "question": "İslami finans prensiplerine uygun olarak çıkarılan borçlanma aracına verilen ad",
+      "answer": "Sukuk"
+    },
+    {
+      "question": "Susamın ezilmesiyle elde edilen besin",
+      "answer": "Tahin"
+    },
+    {
+      "question": "Bir müzik parçasında ritmi belirleyen unsur",
+      "answer": "Tempo"
+    },
+    {
+      "question": "Bilimsel bir görüşü açıklayan sistemli düşünce",
+      "answer": "Teori"
+    },
+    {
+      "question": "Bir şeyin başka bir şey üzerinde oluşturduğu değişim veya etkileme gücü",
+      "answer": "Tesir"
+    },
+    {
+      "question": "Elektrikli araç üretimiyle bilinen Amerikan şirketi",
+      "answer": "Tesla"
+    },
+    {
+      "question": "Arnavutluk’un başkenti",
+      "answer": "Tiran"
+    },
+    {
+      "question": "İtalya’nın batısında Akdeniz’e bağlı denizin adı",
+      "answer": "Tiren"
+    },
+    {
+      "question": "Satürn gezegeninin en büyük uydusunun adı",
+      "answer": "Titan"
+    },
+    {
+      "question": "Japonya’nın başkenti",
+      "answer": "Tokyo"
+    },
+    {
+      "question": "Rulo biçiminde sarılmış kağıt, belge veya benzeri nesne",
+      "answer": "Tomar"
+    },
+    {
+      "question": "Kuzey Afrika’da Akdeniz kıyısında yer alan, komşuları Cezayir ve Libya olan ülke",
+      "answer": "Tunus"
+    },
+    {
+      "question": "Vücutta hücrelerin kontrolsüz büyümesiyle oluşan anormal doku kütlesi",
+      "answer": "Tümör"
+    },
+    {
+      "question": "Matematikte orantısal ilişkileri ve oranları inceleyen kavram",
+      "answer": "Türev"
+    },
+    {
+      "question": "Yakıldığında güzel koku yayan bitkisel karışım veya duman",
+      "answer": "Tütsü"
+    },
+    {
+      "question": "Körfez ülkelerinden biri olup başkenti Maskat olan ülke",
+      "answer": "Umman"
+    },
+    {
+      "question": "Genel, herkesi ilgilendiren, kamusal anlamına gelen",
+      "answer": "Umumi"
+    },
+    {
+      "question": "Arap Yarımadası’nın güneyinde yer alan ülke",
+      "answer": "Yemen"
+    },
+    {
+      "question": "Orta Avrupa’da Prag şehriyle tanınan ülke",
+      "answer": "Çekya"
+    },
+    {
+      "question": "Yeni evlenen çiftler için hazırlanan ev eşyası ve giysi takımı",
+      "answer": "Çeyiz"
+    },
+    {
+      "question": "Mavi renk elde etmek için kullanılan doğal boya maddesi",
+      "answer": "Çivit"
+    },
+    {
+      "question": "Birçok Orta Doğu ülkesinde kullanılan para birimi",
+      "answer": "Dinar"
+    },
+    {
+      "question": "Azerbaycan’da kullanılan resmî para birimi",
+      "answer": "Manat"
+    },
+    {
+      "question": "Rusya’nın resmî para birimi",
+      "answer": "Ruble"
+    },
+    {
+      "question": "Kuzey Makedonya’nın başkenti",
+      "answer": "Üsküp"
+    },
+    {
+      "question": "İsrail’in para birimi",
+      "answer": "Şekel"
+    },
+    {
+      "question": "Polonya’da kullanılan resmî para birimi",
+      "answer": "Zloti"
+    },
+    {
+      "question": "Bir yeri veya kişiyi dış dünyadan izole etme durumu",
+      "answer": "Abluka"
+    },
+    {
+      "question": "Alışılmışın dışında tuhaf veya mantıksız anlam taşıyan",
+      "answer": "Absürd"
+    },
+    {
+      "question": "Hakkaniyet ve eşitlik esasına dayanan kavram",
+      "answer": "Adalet"
+    },
+    {
+      "question": "Kilisede bir kişiyi dinden çıkarma cezası",
+      "answer": "Aforoz"
+    },
+    {
+      "question": "Dünya hayatından sonraki yaşam inancı",
+      "answer": "Ahiret"
+    },
+    {
+      "question": "Süs bitkisi olarak yetiştirilen dikenli ve kokulu ağaç türü",
+      "answer": "Akasya"
+    },
+    {
+      "question": "Vücudun bazı maddelere karşı aşırı duyarlılık göstermesi",
+      "answer": "Alerji"
+    },
+    {
+      "question": "Kazakistan’ın en kalabalık şehirlerinden biri olup eski başkenti",
+      "answer": "Almatı"
+    },
+    {
+      "question": "Evliliği simgeleyen parmağa takılan yüzük",
+      "answer": "Alyans"
+    },
+    {
+      "question": "Paris’te yaşayan garson bir kadının hikayesini anlatan Fransız filmi",
+      "answer": "Amelie"
+    },
+    {
+      "question": "Donanma kuvvetlerinde en yüksek rütbeli komutan",
+      "answer": "Amiral"
+    },
+    {
+      "question": "Yasaların olmadığı kargaşa ve düzensizlik durumu",
+      "answer": "Anarşi"
+    },
+    {
+      "question": "Petrol üretimiyle bilinen Güney Afrika ülkesi",
+      "answer": "Angola"
+    },
+    {
+      "question": "Askeri üniforma omzuna takılan rütbe işareti",
+      "answer": "Apolet"
+    },
+    {
+      "question": "Bir işte veya ücrette belirlenmiş en düşük sınır",
+      "answer": "Asgari"
+    },
+    {
+      "question": "Zor ve tehlikeli durum",
+      "answer": "Badire"
+    },
+    {
+      "question": "Eşin kız kardeşi",
+      "answer": "Baldız"
+    },
+    {
+      "question": "Su ve toprak karışımı çamurumsu madde",
+      "answer": "Balçık"
+    },
+    {
+      "question": "Filipinler'e özgü geleneksel tekneye verilen ad",
+      "answer": "Bangka"
+    },
+    {
+      "question": "Bilgilerin depolandığı zihin gücü",
+      "answer": "Bellek"
+    },
+    {
+      "question": "Saçları kıvırmak için kullanılan silindirik araç",
+      "answer": "Bigudi"
+    },
+    {
+      "question": "Güneydoğu Asya’da yer alan küçük ve zengin ada ülkesi",
+      "answer": "Brunei"
+    },
+    {
+      "question": "Fransa’da düzenlenen dünyanın en prestijli film festivali",
+      "answer": "Cannes"
+    },
+    {
+      "question": "Osmanlı döneminde sarayda padişaha hizmet eden kadın",
+      "answer": "Cariye"
+    },
+    {
+      "question": "İdam cezalarını uygulayan görevli",
+      "answer": "Cellat"
+    },
+    {
+      "question": "Ameliyat yapan tıp uzmanı",
+      "answer": "Cerrah"
+    },
+    {
+      "question": "Afrika Boynuzu’nda Etiyopya ve Somali arasında yer alan ülke",
+      "answer": "Cibuti"
+    },
+    {
+      "question": "Kahramanlık hikâyelerini anlatan uzun şiirsel anlatım biçimi",
+      "answer": "Destan"
+    },
+    {
+      "question": "Türkiye’nin ilk yerli otomobil markası",
+      "answer": "Devrim"
+    },
+    {
+      "question": "Dolaylı olmayan doğrudan yapılan veya söylenen",
+      "answer": "Direkt"
+    },
+    {
+      "question": "Osmanlı döneminde kullanılan eski ağırlık ve para ölçü birimi",
+      "answer": "Dirhem"
+    },
+    {
+      "question": "Kabe’yi koruyan küçük göçmen kuş türü",
+      "answer": "Ebabil"
+    },
+    {
+      "question": "Elektrik yalıtımında kullanılan sert siyah madde",
+      "answer": "Ebonit"
+    },
+    {
+      "question": "Yabancı uyruklu veya başka milletten olan kimse",
+      "answer": "Ecnebi"
+    },
+    {
+      "question": "Gerçek dışı ama halk arasında anlatılan olağanüstü hikâye",
+      "answer": "Efsane"
+    },
+    {
+      "question": "Kadınların giydiği uzun ve bol elbise türü",
+      "answer": "Entari"
+    },
+    {
+      "question": "Afrika’nın kuzeydoğusunda yer alan Kızıldeniz kıyısındaki ülke",
+      "answer": "Eritre"
+    },
+    {
+      "question": "Varsayıma dayanan kesin olmayan düşünce",
+      "answer": "Farazi"
+    },
+    {
+      "question": "Kur’an’ın ilk suresi",
+      "answer": "Fatiha"
+    },
+    {
+      "question": "Macaristan’ın resmî para birimi",
+      "answer": "Forint"
+    },
+    {
+      "question": "Kemik ve dişlerin yapısında bulunan ışıldayan element",
+      "answer": "Fosfor"
+    },
+    {
+      "question": "Araçların geçebileceği en yüksek ve geniş ölçüyü belirleyen sınır",
+      "answer": "Gabari"
+    },
+    {
+      "question": "Affedici ve bağışlayıcı anlamına gelen isim veya sıfat",
+      "answer": "Gaffar"
+    },
+    {
+      "question": "Birleşik Krallık’ta başkenti Cardiff olan bölge",
+      "answer": "Galler"
+    },
+    {
+      "question": "Başkalarının gizli işlerini ortaya çıkaran veya ispiyonlayan kimse",
+      "answer": "Gammaz"
+    },
+    {
+      "question": "Google'ın yapay zeka aracının ismi",
+      "answer": "Gemini"
+    },
+    {
+      "question": "Bir yazılım projesinin açık kaynak kodlu versiyonunun bulunduğu site",
+      "answer": "GitHub"
+    },
+    {
+      "question": "Kişinin doğduğu yerden uzaklarda yaşaması durumu",
+      "answer": "Gurbet"
+    },
+    {
+      "question": "Sürekli yer değiştirerek yaşayan insan topluluğu",
+      "answer": "Göçebe"
+    },
+    {
+      "question": "Seçkin ve değerli anlamında kullanılan sıfat",
+      "answer": "Güzide"
+    },
+    {
+      "question": "Birinin arkasından yapılan kötü konuşma",
+      "answer": "Gıybet"
+    },
+    {
+      "question": "Neşeli ve güler yüzlü anlamındaki kadın ismi",
+      "answer": "Handan"
+    },
+    {
+      "question": "Ağır hareket eden beceriksiz veya yavaş kimse",
+      "answer": "Hantal"
+    },
+    {
+      "question": "Tahılların sap ve tanelerinin ayrıldığı alan veya zaman",
+      "answer": "Harman"
+    },
+    {
+      "question": "Birine para veya evrak gönderme işlemi",
+      "answer": "Havale"
+    },
+    {
+      "question": "Balık yumurtasından yapılan pahalı yiyecek",
+      "answer": "Havyar"
+    },
+    {
+      "question": "Yağ elde edilen ve afyon içeren bitki türü",
+      "answer": "Haşhaş"
+    },
+    {
+      "question": "Periyodik tabloda ‘He’ sembolüyle gösterilen element",
+      "answer": "Helyum"
+    },
+    {
+      "question": "Büyüklük ve görkem anlamı taşıyan kelime",
+      "answer": "Heybet"
+    },
+    {
+      "question": "Ayrılık veya kayıptan doğan derin üzüntü",
+      "answer": "Hicran"
+    },
+    {
+      "question": "Bir yerden başka bir yere göç etme olayı",
+      "answer": "Hicret"
+    },
+    {
+      "question": "Derin anlam veya bilgelik taşıyan söz veya düşünce",
+      "answer": "Hikmet"
+    },
+    {
+      "question": "Bir plan veya kararın uygulanması sonucu yapılan eylemler bütünü",
+      "answer": "İcraat"
+    },
+    {
+      "question": "Açı ölçmek veya çizmek için kullanılan araç",
+      "answer": "İletki"
+    },
+    {
+      "question": "Antik dönemde Batı Anadolu kıyılarında yaşamış uygarlığın adı",
+      "answer": "İyonya"
+    },
+    {
+      "question": "Aynı elementin farklı nötron sayısına sahip atomları",
+      "answer": "İzotop"
+    },
+    {
+      "question": "Bir meslek veya toplulukta kullanılan özel dil veya terim",
+      "answer": "Jargon"
+    },
+    {
+      "question": "Aynı soydan gelen insan topluluğu",
+      "answer": "Kabile"
+    },
+    {
+      "question": "Bakanlardan oluşan hükümet kurulu",
+      "answer": "Kabine"
+    },
+    {
+      "question": "Akarsu tarafından oyulmuş derin ve dar vadi",
+      "answer": "Kanyon"
+    },
+    {
+      "question": "Kırılgan ve kolay alınan alıngan tutum",
+      "answer": "Kapris"
+    },
+    {
+      "question": "Atom numarası 6 olan element",
+      "answer": "Karbon"
+    },
+    {
+      "question": "Atın tüylerini temizlemek için kullanılan tarak benzeri alet",
+      "answer": "Kaşağı"
+    },
+    {
+      "question": "Bir kişinin kim olduğunu gösteren bilgi veya belge",
+      "answer": "Kimlik"
+    },
+    {
+      "question": "Priştine şehriyle tanınan Balkan ülkesi",
+      "answer": "Kosova"
+    },
+    {
+      "question": "Uzun süre devam eden hastalık veya durum",
+      "answer": "Kronik"
+    },
+    {
+      "question": "Periyodik tabloda ‘Pb’ sembolüyle gösterilen element",
+      "answer": "Kurşun"
+    },
+    {
+      "question": "Akdeniz’in doğusunda yer alan ada",
+      "answer": "Kıbrıs"
+    },
+    {
+      "question": "Karar vermede ölçü veya kıyas anlamında kullanılan kelime",
+      "answer": "Kıstas"
+    },
+    {
+      "question": "Bir iş veya mesleği yapma yetkisini gösteren resmi belge",
+      "answer": "Lisans"
+    },
+    {
+      "question": "Portekiz’in başkenti",
+      "answer": "Lizbon"
+    },
+    {
+      "question": "İspanya’nın başkenti",
+      "answer": "Madrid"
+    },
+    {
+      "question": "Korunmuş veya saklanmış anlamındaki kelime",
+      "answer": "Mahfuz"
+    },
+    {
+      "question": "Uykulu veya sersem hali ifade eden sıfat",
+      "answer": "Mahmur"
+    },
+    {
+      "question": "Kare tablolardan oluşan matematiksel yapı",
+      "answer": "Matris"
+    },
+    {
+      "question": "Yaz mevsiminde esen hafif ve serin rüzgar",
+      "answer": "Meltem"
+    },
+    {
+      "question": "Hava veya su geçişini sağlayan açıklık veya delik",
+      "answer": "Menfez"
+    },
+    {
+      "question": "Akdeniz kıyısında yer alan limanıyla ünlü şehir",
+      "answer": "Mersin"
+    },
+    {
+      "question": "Cami veya mescitlerde hutbe okunan yüksek kürsü",
+      "answer": "Mimber"
+    },
+    {
+      "question": "Atatürk’ün kurduğu ilk gazetenin adı",
+      "answer": "Minber"
+    },
+    {
+      "question": "Askerlerin başını korumak için taktığı metal başlık",
+      "answer": "Miğfer"
+    },
+    {
+      "question": "Akdeniz kıyısında yer alan lüks yaşam tarzıyla ünlü Fransa'ya komşu küçük ülke",
+      "answer": "Monako"
+    },
+    {
+      "question": "Bosna Hersek’te bulunan tarihi taş köprünün adı",
+      "answer": "Mostar"
+    },
+    {
+      "question": "Koyu morla karışık erguvan rengi",
+      "answer": "Mürdüm"
+    },
+    {
+      "question": "Gereksiz yere fazla harcama yapan kimse",
+      "answer": "Müsrif"
+    },
+    {
+      "question": "Boks veya dövüş sporlarında rakibi yenme durumu",
+      "answer": "Nakavt"
+    },
+    {
+      "question": "Türkiye’nin doğusunda yer alan volkanik gölü",
+      "answer": "Nemrut"
+    },
+    {
+      "question": "Sıcak tencerenin masayı yakmaması için altına konan eşya",
+      "answer": "Nihale"
+    },
+    {
+      "question": "Kurallara uygun ve düzenli anlamına gelen kelime",
+      "answer": "Nizami"
+    },
+    {
+      "question": "Kuzey Avrupa’da fiyortlarıyla ünlü ülke",
+      "answer": "Norveç"
+    },
+    {
+      "question": "Ukrayna’nın Karadeniz kıyısında yer alan önemli liman kenti",
+      "answer": "Odessa"
+    },
+    {
+      "question": "Kuzey ve Güney Amerika’yı birbirine bağlayan ülke",
+      "answer": "Panama"
+    },
+    {
+      "question": "İki para biriminin birbirine oranına denir",
+      "answer": "Parite"
+    },
+    {
+      "question": "Bir eseri veya olayı alaya alarak taklit eden mizahi anlatım",
+      "answer": "Parodi"
+    },
+    {
+      "question": "Halkalarıyla ünlü gaz devi gezegen",
+      "answer": "Satürn"
+    },
+    {
+      "question": "Stoacı felsefenin önemli temsilcilerinden Roma’lı düşünür",
+      "answer": "Seneca"
+    },
+    {
+      "question": "Avustralya’nın en kalabalık şehirlerinden biri olan liman kenti",
+      "answer": "Sidney"
+    },
+    {
+      "question": "Alıcı ve satıcı arasında aracılık yapan komisyoncu",
+      "answer": "Simsar"
+    },
+    {
+      "question": "Yüksek işlem hızı ve memecoinler ile bilinen blokzincir ağı",
+      "answer": "Solana"
+    },
+    {
+      "question": "Afrika Boynuzu’nda yer alan korsanlıkla ve uzun sahil şeridiyle bilinen ülke",
+      "answer": "Somali"
+    },
+    {
+      "question": "Elon Musk tarafından kurulan uzay taşımacılığı şirketi",
+      "answer": "SpaceX"
+    },
+    {
+      "question": "İran’ın başkenti",
+      "answer": "Tahran"
+    },
+    {
+      "question": "Çin’in güneyinde bağımsız yönetimi olan ada devleti",
+      "answer": "Tayvan"
+    },
+    {
+      "question": "Amerika Birleşik Devletleri’nde Meksika sınırında yer alan büyük eyalet.",
+      "answer": "Teksas"
+    },
+    {
+      "question": "Gürcistan’ın başkenti",
+      "answer": "Tiflis"
+    },
+    {
+      "question": "Türkiye’nin en yüksek şelalesi",
+      "answer": "Tortum"
+    },
+    {
+      "question": "Belirli bir dayanak varlığa bağlı olarak işlem gören türev yatırım aracı",
+      "answer": "Varant"
+    },
+    {
+      "question": "Klasik müziğiyle tanınan ve Avusturya’nın başkenti olan şehir",
+      "answer": "Viyana"
+    },
+    {
+      "question": "Hırvatistan’ın başkenti",
+      "answer": "Zagreb"
+    },
+    {
+      "question": "İplik veya halat bükmede kullanılan basit döner araç",
+      "answer": "Çıkrık"
+    },
+    {
+      "question": "Gerçek olmayan ideal bir toplumun anlatıldığı kavrama verilen ad",
+      "answer": "Ütopya"
+    },
+    {
+      "question": "Atın eyerine bağlı binicinin ayağını koyduğu parça",
+      "answer": "Üzengi"
+    },
+    {
+      "question": "Ramazan Bayramı’nın içinde olduğu İslam ayı",
+      "answer": "Şevval"
+    },
+    {
+      "question": "Avustralya'nın yerli halkına verilen ad",
+      "answer": "Aborjin"
+    },
+    {
+      "question": "Kripto projelerinde ücretsiz token dağıtımına verilen ad",
+      "answer": "Airdrop"
+    },
+    {
+      "question": "Bilimsel veya sanatsal eğitim verilen yüksek kurum",
+      "answer": "Akademi"
+    },
+    {
+      "question": "Jimnastik hareketleriyle denge ve çeviklik gösteren kişi",
+      "answer": "Akrobat"
+    },
+    {
+      "question": "İspatlanması gerekmeyen kabul edilmiş matematiksel önerme",
+      "answer": "Aksiyom"
+    },
+    {
+      "question": "Vücudu mikroplardan koruyan beyaz kan hücreleri",
+      "answer": "Akyuvar"
+    },
+    {
+      "question": "Teknenin ters dönmesi olayı",
+      "answer": "Alabora"
+    },
+    {
+      "question": "Kanın oksijen taşıyan kırmızı hücreleri",
+      "answer": "Alyuvar"
+    },
+    {
+      "question": "Akarsuların taşıdığı kum ve kil birikintisi",
+      "answer": "Alüvyon"
+    },
+    {
+      "question": "Canlıların vücut yapısını inceleyen bilim dalı",
+      "answer": "Anatomi"
+    },
+    {
+      "question": "Bir ülkenin yönetim biçimini belirleyen yazılı kural",
+      "answer": "Anayasa"
+    },
+    {
+      "question": "Fransa ile İspanya arasında yer alan küçük dağ ülkesi",
+      "answer": "Andorra"
+    },
+    {
+      "question": "Hatay ilinin merkez ilçesi olup zengin mutfağıyla tanınan şehir",
+      "answer": "Antakya"
+    },
+    {
+      "question": "Türkiye Cumhuriyeti’nin kurucusu ulu önder",
+      "answer": "Atatürk"
+    },
+    {
+      "question": "Türkmenistan’ın başkenti",
+      "answer": "Aşkabat"
+    },
+    {
+      "question": "Mikroskobik tek hücreli canlı",
+      "answer": "Bakteri"
+    },
+    {
+      "question": "Tayland’ın başkenti",
+      "answer": "Bangkok"
+    },
+    {
+      "question": "Kağıt para",
+      "answer": "Banknot"
+    },
+    {
+      "question": "Şehrin dışında yer alan yerleşim bölgesi",
+      "answer": "Banliyö"
+    },
+    {
+      "question": "Mutsuz ve talihsiz kişi",
+      "answer": "Bedbaht"
+    },
+    {
+      "question": "Doğu Avrupa’da yer alan başkenti Minsk olan ülke",
+      "answer": "Belarus"
+    },
+    {
+      "question": "Sırbistan’ın başkenti",
+      "answer": "Belgrad"
+    },
+    {
+      "question": "Avrupa Birliği’nin yönetim merkezi olarak bilinen ülke",
+      "answer": "Belçika"
+    },
+    {
+      "question": "Boşuna anlamında kullanılan söz",
+      "answer": "Beyhude"
+    },
+    {
+      "question": "Bir kurumun gelir ve giderini gösteren finans tablosu",
+      "answer": "Bilanço"
+    },
+    {
+      "question": "İki veya daha fazla elementin kimyasal birleşimiyle oluşan madde",
+      "answer": "Bileşik"
+    },
+    {
+      "question": "Satoshi Nakamoto tarafından geliştirilen ilk kripto para birimi",
+      "answer": "Bitcoin"
+    },
+    {
+      "question": "Avrupa Birliği’nin ve NATO’nun merkezinin bulunduğu şehir",
+      "answer": "Brüksel"
+    },
+    {
+      "question": "Toplumun zengin ve mülk sahibi kesimini ifade eden sosyal sınıf",
+      "answer": "Burjuva"
+    },
+    {
+      "question": "Uzun yeşil taneli bir baklagil türü",
+      "answer": "Börülce"
+    },
+    {
+      "question": "Belirli bir amaç için kurulmuş topluluk veya dernek",
+      "answer": "Cemiyet"
+    },
+    {
+      "question": "İnternetin gizli ve anonim kısmına verilen ad",
+      "answer": "Darknet"
+    },
+    {
+      "question": "Ses şiddeti birimi",
+      "answer": "Desibel"
+    },
+    {
+      "question": "Franz Kafka’nın bir sabah böceğe dönüşen Gregor Samsa’yı anlattığı eseri",
+      "answer": "Dönüşüm"
+    },
+    {
+      "question": "Gerçek olmayan sahte veya uydurma şey",
+      "answer": "Düzmece"
+    },
+    {
+      "question": "Bir işte etkide bulunmadan etkilenen durumu belirten dil bilgisi terimi",
+      "answer": "Edilgen"
+    },
+    {
+      "question": "Antik Yunan’da ideal devlet ve düşünceler üzerine yazan filozof",
+      "answer": "Eflatun"
+    },
+    {
+      "question": "Gece ve gündüzün eşitlendiği olay",
+      "answer": "Ekinoks"
+    },
+    {
+      "question": "Üretim tüketim ve kaynak dağılımını inceleyen bilim dalı",
+      "answer": "Ekonomi"
+    },
+    {
+      "question": "İnsan yüzünde yanak kemiklerinin belirgin kısmı",
+      "answer": "Elmacık"
+    },
+    {
+      "question": "Kamu düzenini ve kişilerin güvenliğini sağlamakla görevli kurum veya durum",
+      "answer": "Emniyet"
+    },
+    {
+      "question": "Orta Çağ’da Müslümanların İspanya’daki medeniyetine verilen ad",
+      "answer": "Endülüs"
+    },
+    {
+      "question": "Yaprakları çiçek gibi açan ve yenilebilir bir bitki türü",
+      "answer": "Enginar"
+    },
+    {
+      "question": "Bilimsel veya teknik araştırmalar yapılan kurum",
+      "answer": "Enstitü"
+    },
+    {
+      "question": "Rüzgar ve suyun etkisiyle toprağın aşınıp taşınması olayı",
+      "answer": "Erozyon"
+    },
+    {
+      "question": "Baltık ülkelerinden biri olup başkenti Tallinn olan ülke",
+      "answer": "Estonya"
+    },
+    {
+      "question": "Bir düşünceye, takıma veya inanca aşırı ölçüde bağlı kişi",
+      "answer": "Fanatik"
+    },
+    {
+      "question": "Kadınsı özellikleri veya davranış biçimlerini tanımlayan kavram",
+      "answer": "Feminen"
+    },
+    {
+      "question": "Deniz üzerinde araç ve yolcu taşıyan büyük gemilere verilen ad",
+      "answer": "Feribot"
+    },
+    {
+      "question": "Bilgi ve düşünceye derin anlam kazandıran düşünür kişi",
+      "answer": "Filozof"
+    },
+    {
+      "question": "Yıldızlar gezegenler ve gaz bulutlarından oluşan büyük yıldız sistemi",
+      "answer": "Galaksi"
+    },
+    {
+      "question": "Savaşta düşmandan alınan değerli eşya veya mal",
+      "answer": "Ganimet"
+    },
+    {
+      "question": "Türk adını ilk kez devlet ismi olarak kullanan Orta Asya devleti",
+      "answer": "Göktürk"
+    },
+    {
+      "question": "Birini korkutmak veya sindirmek amacıyla yapılan tehdit",
+      "answer": "Gözdağı"
+    },
+    {
+      "question": "Bir durumun riskine karşı koruma veya garanti sağlayan unsur",
+      "answer": "Güvence"
+    },
+    {
+      "question": "Ses tellerinin bulunduğu boğaz bölümü",
+      "answer": "Gırtlak"
+    },
+    {
+      "question": "Bir canlı türünün doğal yaşam alanı",
+      "answer": "Habitat"
+    },
+    {
+      "question": "Bir kişiye onur kırıcı aşağılayıcı söz veya davranışta bulunma",
+      "answer": "Hakaret"
+    },
+    {
+      "question": "Gerçek ve doğru olan şey",
+      "answer": "Hakikat"
+    },
+    {
+      "question": "Kuzey yarımkürede yılın en uzun gününü içeren ay",
+      "answer": "Haziran"
+    },
+    {
+      "question": "Yamaçlarda toprağın kayması sonucu meydana gelen doğa olayı",
+      "answer": "Heyelan"
+    },
+    {
+      "question": "Gerçek dışı söz veya anlamsız konuşma",
+      "answer": "Hezeyan"
+    },
+    {
+      "question": "Ağır yenilgi veya başarısızlık anlamındaki kelime",
+      "answer": "Hezimet"
+    },
+    {
+      "question": "Takımına aşırı bağlı, saldırgan davranışlar gösterebilen taraftar",
+      "answer": "Holigan"
+    },
+    {
+      "question": "Tüm bileşenleri birbirine eşit ve uyumlu şekilde dağılmış karışım",
+      "answer": "Homojen"
+    },
+    {
+      "question": "Kimliği veya kişisel bilgileri gösteren belge",
+      "answer": "Hüviyet"
+    },
+    {
+      "question": "Teması halinde yakıcı etki yapan dikenli bitki",
+      "answer": "Isırgan"
+    },
+    {
+      "question": "Gurur duyma veya onurlanma anlamındaki kelime",
+      "answer": "İftihar"
+    },
+    {
+      "question": "Yurtdışına mal veya hizmet satma işlemine denir",
+      "answer": "İhracat"
+    },
+    {
+      "question": "Taraflar arasında görüş ayrılığı veya anlaşmazlık durumu",
+      "answer": "İhtilaf"
+    },
+    {
+      "question": "Gerçek olmayan görüntülerle yapılan görsel yanıltma sanatına denir",
+      "answer": "İlüzyon"
+    },
+    {
+      "question": "Birleşik Krallık’a komşu başkenti Dublin olan ada ülkesi",
+      "answer": "İrlanda"
+    },
+    {
+      "question": "Birleşik Krallık’a bağlı başkenti Edinburgh olan ülke",
+      "answer": "İskoçya"
+    },
+    {
+      "question": "Boğa güreşleriyle ünlü Avrupa ülkesi",
+      "answer": "İspanya"
+    },
+    {
+      "question": "Tarafsızlık politikasıyla bilinen Avrupa ülkesi",
+      "answer": "İsviçre"
+    },
+    {
+      "question": "Yurtdışından mal getirme işlemine verilen ad",
+      "answer": "İthalat"
+    },
+    {
+      "question": "Birden fazla tarafın aynı görüşte birleşmesi",
+      "answer": "İttifak"
+    },
+    {
+      "question": "Kuzey Atlantik Okyanusu’nda yer alan volkanik ada ülkesi",
+      "answer": "İzlanda"
+    },
+    {
+      "question": "İç kısmı kavisli ve içe doğru eğimli yüzey",
+      "answer": "İçbükey"
+    },
+    {
+      "question": "Anime ve teknolojiyle ünlü Doğu Asya ülkesi",
+      "answer": "Japonya"
+    },
+    {
+      "question": "Güneş sistemindeki en büyük gezegen",
+      "answer": "Jüpiter"
+    },
+    {
+      "question": "Bir ülkenin kendi limanları arasında gemi işletme hakkı",
+      "answer": "Kabotaj"
+    },
+    {
+      "question": "Gürültülü şekilde gülme",
+      "answer": "Kahkaha"
+    },
+    {
+      "question": "Fenerbahçe futbol kulübünün sembolü olan kuş",
+      "answer": "Kanarya"
+    },
+    {
+      "question": "Avustralya kökenli zıplayarak hareket eden hayvan",
+      "answer": "Kanguru"
+    },
+    {
+      "question": "Mineralli sıcak suların bulunduğu şifalı yer",
+      "answer": "Kaplıca"
+    },
+    {
+      "question": "Adriyatik Denizi kıyısında yer alan küçük Balkan ülkesi",
+      "answer": "Karadağ"
+    },
+    {
+      "question": "Hristiyanlığın Roma merkezli inanç sistemine bağlı mezhep",
+      "answer": "Katolik"
+    },
+    {
+      "question": "Balo veya davetlerde kadına eşlik eden erkek",
+      "answer": "Kavalye"
+    },
+    {
+      "question": "Birinin borcunu üstlenmeyi güvence altına alan yasal taahhüt",
+      "answer": "Kefalet"
+    },
+    {
+      "question": "Değerine göre çok ucuz olan mal veya eşya",
+      "answer": "Kelepir"
+    },
+    {
+      "question": "Karadeniz yöresine özgü yaylı çalgı türü",
+      "answer": "Kemençe"
+    },
+    {
+      "question": "Yün veya keçeden yapılmış geleneksel çoban paltosu",
+      "answer": "Kepenek"
+    },
+    {
+      "question": "Sonbaharda olgunlaşan kahverengi kabuklu yemiş",
+      "answer": "Kestane"
+    },
+    {
+      "question": "Yatak yanında çekmeceli küçük dolap",
+      "answer": "Komodin"
+    },
+    {
+      "question": "Çam ve benzeri ağaçlarda tohumları taşıyan sert pullu yapı",
+      "answer": "Kozalak"
+    },
+    {
+      "question": "Yolda yemek için hazırlanan yiyecek ve erzak",
+      "answer": "Kumanya"
+    },
+    {
+      "question": "Bir davranışı veya kişiyi ahlaken yanlış bularak olumsuz şekilde eleştirmek",
+      "answer": "Kınamak"
+    },
+    {
+      "question": "Çok konuşan ve gereksiz söz söyleyen kimse",
+      "answer": "Lafazan"
+    },
+    {
+      "question": "Devlet işlerinin din kurallarından bağımsız olması ilkesi",
+      "answer": "Laiklik"
+    },
+    {
+      "question": "Genellikle bar veya oyun salonlarında oynanan masa futbolu oyununa verilen ad",
+      "answer": "Langırt"
+    },
+    {
+      "question": "Ciddiyetsiz ve saygısız davranışlarda bulunan kimse",
+      "answer": "Laubali"
+    },
+    {
+      "question": "Ölmeyecek anlamına gelen Arapça kökenli kelime",
+      "answer": "Layemut"
+    },
+    {
+      "question": "Açık sarı renkli düz ve parlak saç tipi",
+      "answer": "Lepiska"
+    },
+    {
+      "question": "Riga şehriyle tanınan Baltık ülkesi",
+      "answer": "Letonya"
+    },
+    {
+      "question": "Petronas Kuleleri’yle tanınan Güneydoğu Asya ülkesi",
+      "answer": "Malezya"
+    },
+    {
+      "question": "Bir işin veya üretimin parasal giderini ifade eden kavram",
+      "answer": "Maliyet"
+    },
+    {
+      "question": "Anlamlı bir ima veya derin düşünce içeren, dikkat çekici söz veya davranış",
+      "answer": "Manidar"
+    },
+    {
+      "question": "İstanbul Boğazı ile Çanakkale Boğazı arasında bulunan deniz",
+      "answer": "Marmara"
+    },
+    {
+      "question": "Boğalarla dövüşen kişi",
+      "answer": "Matador"
+    },
+    {
+      "question": "Dini veya ahlaki ders veren kısa hikaye",
+      "answer": "Menkıbe"
+    },
+    {
+      "question": "Resmî bir olay veya kutlama için yapılan tören",
+      "answer": "Merasim"
+    },
+    {
+      "question": "Tören veya resmi kutlama anlamındaki kelime",
+      "answer": "Merasim"
+    },
+    {
+      "question": "İnce yün veren özel bir koyun türü",
+      "answer": "Merinos"
+    },
+    {
+      "question": "Hoşgörü ve sevgi öğretileriyle tanınan ünlü düşünür",
+      "answer": "Mevlana"
+    },
+    {
+      "question": "Ziyarete gelen kimse konuk",
+      "answer": "Misafir"
+    },
+    {
+      "question": "Rusya’nın başkenti",
+      "answer": "Moskova"
+    },
+    {
+      "question": "Öğretmen anlamında kullanılan eski kelime",
+      "answer": "Muallim"
+    },
+    {
+      "question": "Din veya savaş nedeniyle yurdundan göç eden kimse",
+      "answer": "Muhacir"
+    },
+    {
+      "question": "Felaket veya bela anlamına gelen olay",
+      "answer": "Musibet"
+    },
+    {
+      "question": "İç huzur ve tatmin duygusuna ulaşmış, gönlü rahat olan kişi",
+      "answer": "Mutmain"
+    },
+    {
+      "question": "Kutsal bir amaç uğruna savaşan veya mücadele eden kişi",
+      "answer": "Mücahit"
+    },
+    {
+      "question": "Savaş afet veya baskı nedeniyle başka ülkelere sığınan kişi",
+      "answer": "Mülteci"
+    },
+    {
+      "question": "İzin veya onay verme anlamındaki kelime",
+      "answer": "Müsaade"
+    },
+    {
+      "question": "Bir müzik parçasında tekrar eden kısım",
+      "answer": "Nakarat"
+    },
+    {
+      "question": "Öğüt veya uyarı niteliğinde söylenen söz",
+      "answer": "Nasihat"
+    },
+    {
+      "question": "Doğal olan ve yapay olmayan anlamında kullanılan kelime",
+      "answer": "Natürel"
+    },
+    {
+      "question": "Bir şeyin miktarını belirten ölçü terimi",
+      "answer": "Nicelik"
+    },
+    {
+      "question": "Son veya bitiş anlamına gelen kelime",
+      "answer": "Nihayet"
+    },
+    {
+      "question": "Tütün içinde bulunan bağımlılık yapan madde",
+      "answer": "Nikotin"
+    },
+    {
+      "question": "Bir düşünceye veya davranışa takıntılı biçimde saplanma eğilimi",
+      "answer": "Obsesif"
+    },
+    {
+      "question": "Deniz canlılarının yaşadığı büyük tuzlu su kütlesi",
+      "answer": "Okyanus"
+    },
+    {
+      "question": "Belirli bir fiyat üzerinden gelecekte alım satım hakkı veren finansal sözleşme",
+      "answer": "Opsiyon"
+    },
+    {
+      "question": "Büyük ve hızlı bir okyanus balığı türü",
+      "answer": "Orkinos"
+    },
+    {
+      "question": "1299 yılında kurulan Türk İmparatorluğu’nun adı",
+      "answer": "Osmanlı"
+    },
+    {
+      "question": "Konuşma yeteneğiyle tanınan renkli tüyleri olan kuş türü",
+      "answer": "Papağan"
+    },
+    {
+      "question": "Yüksekten güvenli iniş sağlamak için kullanılan kumaşlı düzenek",
+      "answer": "Paraşüt"
+    },
+    {
+      "question": "Genellikle diz altına kadar uzanan uzun dış giyim türü",
+      "answer": "Pardesü"
+    },
+    {
+      "question": "Dünyanın en büyük okyanusu",
+      "answer": "Pasifik"
+    },
+    {
+      "question": "Kaygan zeminde yapılan kayma hareketi",
+      "answer": "Patinaj"
+    },
+    {
+      "question": "Kalıcı sürekli yaşayan veya varlığını koruyan anlamında kullanılan kelime",
+      "answer": "Payidar"
+    },
+    {
+      "question": "Yırtılmış veya kullanılamaz hale gelmiş bez parçası",
+      "answer": "Paçavra"
+    },
+    {
+      "question": "Ayak tırnaklarının bakım ve temizliği",
+      "answer": "Pedikür"
+    },
+    {
+      "question": "Talih oyunlarında kazananlara verilen büyük ödül",
+      "answer": "Piyango"
+    },
+    {
+      "question": "Avrupa’nın doğusunda yer alan başkenti Varşova olan ülke",
+      "answer": "Polonya"
+    },
+    {
+      "question": "Mantıksal temeli olmayan yanlış düşünce",
+      "answer": "Safsata"
+    },
+    {
+      "question": "Kısa sürede aniden bastıran yoğun yağmur",
+      "answer": "Sağanak"
+    },
+    {
+      "question": "Devlet yönetiminde yasama organının bir üyesi olan kişi",
+      "answer": "Senatör"
+    },
+    {
+      "question": "Batı Afrika’da Dakar şehriyle bilinen ülke",
+      "answer": "Senegal"
+    },
+    {
+      "question": "Orkestra eşliğinde çalınan büyük müzik eseri",
+      "answer": "Senfoni"
+    },
+    {
+      "question": "İzmir’in antik dönemdeki adı",
+      "answer": "Simirna"
+    },
+    {
+      "question": "Paulo Coelho’nun kişisel keşif yolculuğunu anlattığı roman",
+      "answer": "Simyacı"
+    },
+    {
+      "question": "Yeni kurulmuş ve yenilikçi bir iş fikrini geliştiren girişim",
+      "answer": "Startup"
+    },
+    {
+      "question": "Birleşik Krallık’ta kullanılan resmî para birimi",
+      "answer": "Sterlin"
+    },
+    {
+      "question": "Bir ülkenin başka bir ülke tarafından yönetilmesi durumu",
+      "answer": "Sömürge"
+    },
+    {
+      "question": "Egzotik adaları ve mutfağıyla ünlü Güneydoğu Asya ülkesi",
+      "answer": "Tayland"
+    },
+    {
+      "question": "Özbekistan’ın başkenti",
+      "answer": "Taşkent"
+    },
+    {
+      "question": "Mal ve hizmetlerin alım-satım faaliyetlerine nedir",
+      "answer": "Ticaret"
+    },
+    {
+      "question": "1912’de yaşanan deniz faciasını konu alan ünlü film",
+      "answer": "Titanik"
+    },
+    {
+      "question": "Karadeniz kıyısında yer alan futbol takımıyla da ünlü şehir",
+      "answer": "Trabzon"
+    },
+    {
+      "question": "Doğu Avrupa’da yer alan ve başkenti Kiev olan ülke",
+      "answer": "Ukrayna"
+    },
+    {
+      "question": "Güney Amerika’da yer alan ve başkenti Montevideo olan ülke",
+      "answer": "Uruguay"
+    },
+    {
+      "question": "Polonya’nın başkenti",
+      "answer": "Varşova"
+    },
+    {
+      "question": "Bir kimsenin ölümünden sonra mal varlığının nasıl paylaşılacağını belirten belge",
+      "answer": "Vasiyet"
+    },
+    {
+      "question": "Katolik dünyasının merkezi sayılan Papa’nın bulunduğu şehir devleti",
+      "answer": "Vatikan"
+    },
+    {
+      "question": "Kaynakları etkili biçimde kullanarak istenen sonucu elde edebilen",
+      "answer": "Verimli"
+    },
+    {
+      "question": "Baş dönmesi ve denge kaybıyla kendini gösteren hastalık",
+      "answer": "Vertigo"
+    },
+    {
+      "question": "Bir kimsenin yerine onun işlerini yürütme hakkı",
+      "answer": "Vesayet"
+    },
+    {
+      "question": "Kişinin zihnini gereksiz kuruntularla meşgul eden düşünce",
+      "answer": "Vesvese"
+    },
+    {
+      "question": "Güneydoğu Asya’da yer alan başkenti Hanoi olan ülke",
+      "answer": "Vietnam"
+    },
+    {
+      "question": "Osmanlı döneminde il veya eyalet anlamında kullanılan kelime",
+      "answer": "Vilayet"
+    },
+    {
+      "question": "Virüslerin yapısını ve hastalıklarla ilişkisini inceleyen bilim insanı",
+      "answer": "Virolog"
+    },
+    {
+      "question": "İki yeri birbirine bağlayan yüksek köprü türü",
+      "answer": "Viyadük"
+    },
+    {
+      "question": "Piyasalarda ani fiyat dalgalanmasını ifade eden kavram",
+      "answer": "Volatil"
+    },
+    {
+      "question": "Osmanlı döneminde bazı bölgelerde görev yapan yerel yönetici unvanı",
+      "answer": "Voyvoda"
+    },
+    {
+      "question": "Başka bir ülkeye veya topluma ait olan kişi",
+      "answer": "Yabancı"
+    },
+    {
+      "question": "Deniz yüzeyinde ışığın yansımasıyla oluşan parlak görüntü",
+      "answer": "Yakamoz"
+    },
+    {
+      "question": "Tek parça, bütünüyle tek bir maddeden oluşan",
+      "answer": "Yekpare"
+    },
+    {
+      "question": "Bir cismin uzayda veya gezegen çevresinde izlediği yol",
+      "answer": "Yörünge"
+    },
+    {
+      "question": "Askeri rütbelerde teğmenden sonra gelen rütbe",
+      "answer": "Yüzbaşı"
+    },
+    {
+      "question": "Yersiz şakalaşan, cıvık davranışlarda bulunan kişi",
+      "answer": "Yılışık"
+    },
+    {
+      "question": "Victoria Şelalesi’nin bulunduğu Afrika ülkesi",
+      "answer": "Zambiya"
+    },
+    {
+      "question": "Uzun, ince vücutlu bir deniz balığı türü",
+      "answer": "Zargana"
+    },
+    {
+      "question": "Kış mevsiminin en sert ve soğuk dönemine halk arasında denir",
+      "answer": "Zemheri"
+    },
+    {
+      "question": "Tedavisi olmayan hastaların acısız şekilde yaşamına son verilmesi",
+      "answer": "Ötenazi"
+    },
+    {
+      "question": "Kısa ve anlamlı öğüt niteliğinde söz",
+      "answer": "Özdeyiş"
+    },
+    {
+      "question": "Kurnazlık veya hileyle avantaj sağlamaya çalışma davranışı",
+      "answer": "Üçkağıt"
+    },
+    {
+      "question": "Padişahın erkek çocuklarına verilen unvan",
+      "answer": "Şehzade"
+    },
+    {
+      "question": "Kısa, özlü ve düşündürücü nitelikteki anlamlı söz",
+      "answer": "Aforizma"
+    },
+    {
+      "question": "Tanrının varlığı veya yokluğu konusunda kesin bilgi edinilemeyeceğini savunan kişi",
+      "answer": "Agnostik"
+    },
+    {
+      "question": "Doğu tarzı müzik, gelenek veya davranış biçimi",
+      "answer": "Alaturka"
+    },
+    {
+      "question": "Seçkin edebi eserlerden oluşan derleme",
+      "answer": "Antoloji"
+    },
+    {
+      "question": "Sporcuları çalıştıran ve yönlendiren kişi",
+      "answer": "Antrenör"
+    },
+    {
+      "question": "Bir olayın veya durumun karışık ve çözülemez hale gelmesi",
+      "answer": "Arapsaçı"
+    },
+    {
+      "question": "Farklı piyasalarda fiyat farkından kazanç elde etme işlemine denir",
+      "answer": "Arbitraj"
+    },
+    {
+      "question": "Güney Amerika kıtasında başkenti Buenos Aires olan ülkedir.",
+      "answer": "Arjantin"
+    },
+    {
+      "question": "Boğazda yer alan ve iltihaplanabilen lenf dokusu",
+      "answer": "Bademcik"
+    },
+    {
+      "question": "Mutlu ve talihli kimse",
+      "answer": "Bahtiyar"
+    },
+    {
+      "question": "Kırmızı benekli bir baklagil türü",
+      "answer": "Barbunya"
+    },
+    {
+      "question": "Geleceğe yönelik tahmin ve öngörülere verilen ad",
+      "answer": "Beklenti"
+    },
+    {
+      "question": "Güney Amerika’nın en büyük ülkesi",
+      "answer": "Brezilya"
+    },
+    {
+      "question": "İslamiyet öncesi Arap toplumunun inançsızlık ve karanlık dönemi",
+      "answer": "Cahiliye"
+    },
+    {
+      "question": "Yeryüzünün fiziksel özelliklerini inceleyen bilim dalı",
+      "answer": "Coğrafya"
+    },
+    {
+      "question": "Bir ürün veya kap karşılığında alınan teminat ücreti",
+      "answer": "Depozito"
+    },
+    {
+      "question": "Orta Çağ’da toprak sahibi soylu kimse",
+      "answer": "Derebeyi"
+    },
+    {
+      "question": "Tüm yetkileri elinde toplayan baskıcı yönetici",
+      "answer": "Diktatör"
+    },
+    {
+      "question": "Bir ülkenin diğer ülkelerle ilişkilerini yürüten kişi",
+      "answer": "Diplomat"
+    },
+    {
+      "question": "Göğüs boşluğundaki kas tabakası, solunuma yardımcı olur",
+      "answer": "Diyafram"
+    },
+    {
+      "question": "Bir kavramın, sürecin veya yapının ilişkilerini görsel olarak gösteren şema",
+      "answer": "Diyagram"
+    },
+    {
+      "question": "Başkalarını kandırarak çıkar sağlayan kişi",
+      "answer": "Düzenbaz"
+    },
+    {
+      "question": "Duygu ve düşüncelerin sözle veya yazıyla sanatsal biçimde anlatımı",
+      "answer": "Edebiyat"
+    },
+    {
+      "question": "Canlıların çevreleriyle olan ilişkilerini ve yaşam ortamlarını inceleyen bilim dalı",
+      "answer": "Ekolojik"
+    },
+    {
+      "question": "Antik yazıtları çözümleyen bilim dalı",
+      "answer": "Epigrafi"
+    },
+    {
+      "question": "Yoğun ve küçük hacimli kahve türüne verilen ad",
+      "answer": "Espresso"
+    },
+    {
+      "question": "Vitalik Buterin tarafından geliştirilen blokzincir tabanlı platform",
+      "answer": "Ethereum"
+    },
+    {
+      "question": "Kahvenin ilk kez keşfedildiği ülke",
+      "answer": "Etiyopya"
+    },
+    {
+      "question": "Mark Zuckerberg tarafından kurulan sosyal medya platformu",
+      "answer": "Facebook"
+    },
+    {
+      "question": "Hollanda için kullanılan eski ad",
+      "answer": "Felemenk"
+    },
+    {
+      "question": "Sanat veya eğlence alanında düzenlenen kutlama etkinliği",
+      "answer": "Festival"
+    },
+    {
+      "question": "İsrail ile komşu olan başkenti Ramallah olan bölge",
+      "answer": "Filistin"
+    },
+    {
+      "question": "Hapishane veya cezaevinde mahkumları koruyan görevli",
+      "answer": "Gardiyan"
+    },
+    {
+      "question": "Kırmızı çiçekleriyle bilinen bir bitki türü",
+      "answer": "Gelincik"
+    },
+    {
+      "question": "Dünyanın en büyük adasının adı",
+      "answer": "Grönland"
+    },
+    {
+      "question": "Kendi ülkesinden uzakta yaşayan vatandaş",
+      "answer": "Gurbetçi"
+    },
+    {
+      "question": "Kişi veya kurumların tehlikelere karşı korunmasını sağlayan önlem veya sistem",
+      "answer": "Güvenlik"
+    },
+    {
+      "question": "Barışı ve özgürlüğü simgeleyen kuş türü",
+      "answer": "Güvercin"
+    },
+    {
+      "question": "Görev gereği yapılan seyahatlerde ödenen masraf payı",
+      "answer": "Harcırah"
+    },
+    {
+      "question": "Atom numarası 1 olan element",
+      "answer": "Hidrojen"
+    },
+    {
+      "question": "At yarışlarının yapıldığı büyük pist veya alan",
+      "answer": "Hipodrom"
+    },
+    {
+      "question": "Tıbbın babası olarak bilinen antik Yunan hekimi",
+      "answer": "Hipokrat"
+    },
+    {
+      "question": "El çabukluğuyla gösteri yapan eğlendirici kişi",
+      "answer": "Hokkabaz"
+    },
+    {
+      "question": "Işık yansımalarıyla üç boyutlu görüntü oluşturan teknoloji",
+      "answer": "Hologram"
+    },
+    {
+      "question": "Özgürlük ve bağımsızlık anlamına gelen kavram",
+      "answer": "Hürriyet"
+    },
+    {
+      "question": "Başarı veya hizmet karşılığında verilen para ödülü",
+      "answer": "İkramiye"
+    },
+    {
+      "question": "Sonsuza kadar sürecek anlamına gelen kelime",
+      "answer": "İlelebet"
+    },
+    {
+      "question": "Matematikte türev işleminin tersi olan hesaplama yöntemi",
+      "answer": "İntegral"
+    },
+    {
+      "question": "Türkiye'nin en kalabalık şehri",
+      "answer": "İstanbul"
+    },
+    {
+      "question": "Bir ekonomide çalışan nüfusu tanımlayan kavram",
+      "answer": "İstihdam"
+    },
+    {
+      "question": "Sebze ve meyve toptancısı",
+      "answer": "Kabzımal"
+    },
+    {
+      "question": "Arazi ölçümü ve sınırlarını belirleme işi",
+      "answer": "Kadastro"
+    },
+    {
+      "question": "Mütevazı ve alçakgönüllü kişi",
+      "answer": "Kalender"
+    },
+    {
+      "question": "Angkor Wat tapınağıyla ünlü Güneydoğu Asya ülkesi",
+      "answer": "Kamboçya"
+    },
+    {
+      "question": "Desen oluşturmak için iplikle yapılan işleme türü",
+      "answer": "Kanaviçe"
+    },
+    {
+      "question": "Ev eşyalarının tümünü kapsayan genel ad",
+      "answer": "Kapkacak"
+    },
+    {
+      "question": "Askerlere toplu olarak dağıtılan yemek veya yemek kabı",
+      "answer": "Karavana"
+    },
+    {
+      "question": "1699 yılında Osmanlı Devleti ile Avusturya arasında imzalanan tarihi antlaşma",
+      "answer": "Karlofça"
+    },
+    {
+      "question": "Göz merceğinin saydamlığını yitirip görmeyi engelleyen hastalık",
+      "answer": "Katarakt"
+    },
+    {
+      "question": "Bir ilin ilçesindeki en yüksek idari görevli",
+      "answer": "Kaymakam"
+    },
+    {
+      "question": "Karmaşa ve düzensizlik anlamındaki kelime",
+      "answer": "Keşmekeş"
+    },
+    {
+      "question": "Bitkilere yeşil rengini veren madde",
+      "answer": "Klorofil"
+    },
+    {
+      "question": "Büyük ve hızlı savaş gemisi türü",
+      "answer": "Kruvazör"
+    },
+    {
+      "question": "Başın üzerine geçirilen sivri uçlu kapüşon",
+      "answer": "Kukuleta"
+    },
+    {
+      "question": "Omuz ve göğüs arasındaki ince kemik",
+      "answer": "Köprücük"
+    },
+    {
+      "question": "Eski ve yıpranmış taşıt veya eşya",
+      "answer": "Külüstür"
+    },
+    {
+      "question": "Kemik uçlarını bağlayan esnek bağ dokusu",
+      "answer": "Kıkırdak"
+    },
+    {
+      "question": "Çok bacaklı uzun vücutlu böcek türü",
+      "answer": "Kırkayak"
+    },
+    {
+      "question": "Bitcoin’e benzer şekilde geliştirilen erken dönem kripto para birimi",
+      "answer": "Litecoin"
+    },
+    {
+      "question": "Vilnius başkentli Baltık ülkesi",
+      "answer": "Litvanya"
+    },
+    {
+      "question": "Dünyanın çevresini ilk dolaşan denizci",
+      "answer": "Macellan"
+    },
+    {
+      "question": "Kuvvet uygulayarak ağır cisimleri hareket ettiren kaldıraç",
+      "answer": "Manivela"
+    },
+    {
+      "question": "Erkeksi özellikleri veya davranış biçimlerini tanımlayan kavram",
+      "answer": "Maskülen"
+    },
+    {
+      "question": "Protein açısından zengin küçük baklagil türü",
+      "answer": "Mercimek"
+    },
+    {
+      "question": "Kuzey Kutbu ile Güney Kutbu’nu birleştiren hayali çizgilere denir",
+      "answer": "Meridyen"
+    },
+    {
+      "question": "İstanbul’da özel yolda ilerleyen hızlı otobüs sisteminin adı",
+      "answer": "Metrobüs"
+    },
+    {
+      "question": "Ses dalgalarını kaydetmek için kullanılan cihaz",
+      "answer": "Mikrofon"
+    },
+    {
+      "question": "Küçük boyutlarda yapılmış ayrıntılı sanat eseri veya resim",
+      "answer": "Minyatür"
+    },
+    {
+      "question": "Hint Okyanusu kıyısında yer alan Güneydoğu Afrika ülkesi",
+      "answer": "Mozambik"
+    },
+    {
+      "question": "Bir şeyi koruma veya saklama işi",
+      "answer": "Muhafaza"
+    },
+    {
+      "question": "İki şey arasında yapılan karşılaştırma",
+      "answer": "Mukayese"
+    },
+    {
+      "question": "Düzenli ve uyumlu anlamına gelen kelime",
+      "answer": "Muntazam"
+    },
+    {
+      "question": "Teknik bilgiyle üretim veya tasarım yapan kişi",
+      "answer": "Mühendis"
+    },
+    {
+      "question": "Bir olayı veya durumu gözlemleme işi",
+      "answer": "Müşahede"
+    },
+    {
+      "question": "Giysileri güveden korumak için kullanılan keskin kokulu madde",
+      "answer": "Naftalin"
+    },
+    {
+      "question": "Hiç yenilgi almamış, tüm müsabakalarda başarılı olan",
+      "answer": "Namağlup"
+    },
+    {
+      "question": "Peri Bacaları’nın bulunduğu şehir",
+      "answer": "Nevşehir"
+    },
+    {
+      "question": "Sinir sistemi ve beyin hastalıklarını inceleyen tıp dalı",
+      "answer": "Nöroloji"
+    },
+    {
+      "question": "Tarafsız ve önyargısız bakış açısı",
+      "answer": "Objektif"
+    },
+    {
+      "question": "Hristiyanlıkta geleneksel kurallara sıkı sıkıya bağlı mezhep",
+      "answer": "Ortodoks"
+    },
+    {
+      "question": "Kas ve iskelet sistemine ait hastalıkları inceleyen tıp dalı",
+      "answer": "Ortopedi"
+    },
+    {
+      "question": "Nüfusu en kalabalık Müslüman ülkelerden biri olan Güney Asya ülkesi",
+      "answer": "Pakistan"
+    },
+    {
+      "question": "Sindirim sisteminde görevli karın içi bez organı",
+      "answer": "Pankreas"
+    },
+    {
+      "question": "Konaklama ve yemek hizmeti verilen küçük otel türü",
+      "answer": "Pansiyon"
+    },
+    {
+      "question": "İki tarafı farklı bayrağa sahip olan ülke",
+      "answer": "Paraguay"
+    },
+    {
+      "question": "Hayvan derisinden yapılmış eski yazı malzemesi",
+      "answer": "Parşömen"
+    },
+    {
+      "question": "Bir insanın uluslararası kimliğini belirleyen resmi belge",
+      "answer": "Pasaport"
+    },
+    {
+      "question": "Hristiyan inancında İsa’nın dirilişini kutlayan dini bayram",
+      "answer": "Paskalya"
+    },
+    {
+      "question": "Yağmur sonrası toprağın kokusuna verilen ad",
+      "answer": "Petrikor"
+    },
+    {
+      "question": "Avrupa’nın batısında yer alan ve Atlas Okyanusu’na kıyısı olan ülke",
+      "answer": "Portekiz"
+    },
+    {
+      "question": "Belirli bir düzen veya kural çerçevesinde yapılan resmi anlaşma veya iletişim yöntemi",
+      "answer": "Protokol"
+    },
+    {
+      "question": "Ekonomide daralma ve küçülme dönemine verilen ad",
+      "answer": "Resesyon"
+    },
+    {
+      "question": "Bir düşünceye veya kişiye aşırı şekilde takıntılı olma durumu",
+      "answer": "Saplantı"
+    },
+    {
+      "question": "Keskin kokusu ve tadıyla yemeklere lezzet katan bitki",
+      "answer": "Sarımsak"
+    },
+    {
+      "question": "1075-1308 yılları arasında Anadolu’da hüküm süren Türk devleti",
+      "answer": "Selçuklu"
+    },
+    {
+      "question": "Camın yapısında en çok bulunan element",
+      "answer": "Silisyum"
+    },
+    {
+      "question": "Asya’nın en gelişmiş şehirlerinden biri olan şehir devleti",
+      "answer": "Singapur"
+    },
+    {
+      "question": "Antik Yunan’da sorgulama yöntemiyle bilinen filozof",
+      "answer": "Sokrates"
+    },
+    {
+      "question": "Belirli bir amaca ulaşmak için geliştirilen plan veya yol haritası",
+      "answer": "Strateji"
+    },
+    {
+      "question": "Çikolata ve kremayla yapılan üstü pudra kakao kaplı tatlı",
+      "answer": "Supangle"
+    },
+    {
+      "question": "İki veya daha fazla kişi ya da kurum arasında yapılan yazılı anlaşma",
+      "answer": "Sözleşme"
+    },
+    {
+      "question": "Doğal yapıya zarar verme veya tahrip etme durumu",
+      "answer": "Tahribat"
+    },
+    {
+      "question": "Kandaki basınç düzeyini ifade eden tıbbi ölçüm",
+      "answer": "Tansiyon"
+    },
+    {
+      "question": "Bilgisayarda internete erişmek için kullanılan araç",
+      "answer": "Tarayıcı"
+    },
+    {
+      "question": "Gelecekte kullanılmak üzere gelirden bir kısmını biriktirme eylemi",
+      "answer": "Tasarruf"
+    },
+    {
+      "question": "Uzak cisimleri incelemeye yarayan optik alet",
+      "answer": "Teleskop"
+    },
+    {
+      "question": "Dinin devlet yönetiminde egemen olduğu yönetim biçimi",
+      "answer": "Teokrasi"
+    },
+    {
+      "question": "Süt ürünlerinden yapılan sarı renkli besin",
+      "answer": "Tereyağı"
+    },
+    {
+      "question": "Her an harekete geçmeye hazır olma, dikkatli ve uyanık durumda bulunma hali",
+      "answer": "Teyakkuz"
+    },
+    {
+      "question": "Farklı görüş ve davranışlara hoşgörüyle yaklaşma anlayışı",
+      "answer": "Tolerans"
+    },
+    {
+      "question": "Bir şeyi veya kişiyi bir yerden başka bir yere aktarma işlemi",
+      "answer": "Transfer"
+    },
+    {
+      "question": "Gezilip görülmeye değer turistlerin ilgisini çeken yerlerle ilgili",
+      "answer": "Turistik"
+    },
+    {
+      "question": "Bir cihazda belirli işlevi yerine getiren yazılım programı",
+      "answer": "Uygulama"
+    },
+    {
+      "question": "Palto, şapka gibi eşyaların bırakıldığı giriş dolabı veya askılık alanı",
+      "answer": "Vestiyer"
+    },
+    {
+      "question": "Kanalizasyon ve foseptik atıklarını vakumla çeken hizmet aracı",
+      "answer": "Vidanjör"
+    },
+    {
+      "question": "Bir ülkeye veya kuruma karşı yaptırım gücü olan zorlama önlemi",
+      "answer": "Yaptırım"
+    },
+    {
+      "question": "Bir iş yerinde çalışanların bağlı olduğu kişi",
+      "answer": "Yönetici"
+    },
+    {
+      "question": "Keskin kokulu, kök gövdesi baharat ve şifa amaçlı kullanılan bitki",
+      "answer": "Zencefil"
+    },
+    {
+      "question": "Sarı renkli, yemeklere tat ve renk katan baharat türü",
+      "answer": "Zerdeçal"
+    },
+    {
+      "question": "Bir kişi ya da topluluğun olayları değerlendirme ve davranışlarını belirleyen düşünce biçimi",
+      "answer": "Zihniyet"
+    },
+    {
+      "question": "Hz. Ali’nin simgesi haline gelmiş, çift ağızlı efsanevi kılıç",
+      "answer": "Zülfikar"
+    },
+    {
+      "question": "Ciddiyetsiz, boş konuşan veya gösteriş meraklısı kişi",
+      "answer": "Zırtapoz"
+    },
+    {
+      "question": "Reşat Nuri Güntekin’in Feride adlı karakteri anlattığı romanın adı",
+      "answer": "Çalıkuşu"
+    },
+    {
+      "question": "Dünyanın merkezine verilen ad",
+      "answer": "Çekirdek"
+    },
+    {
+      "question": "Yılan vücutlu kadın başlı efsanevi varlık",
+      "answer": "Şahmaran"
+    },
+    {
+      "question": "Çekmeceleri olan genellikle yatak odasında kullanılan mobilya türü",
+      "answer": "Şifonyer"
+    },
+    {
+      "question": "Bir topluluğu duygusal olarak etkilemek veya kışkırtmak amacıyla yapılan hareket veya konuşma",
+      "answer": "Ajitasyon"
+    },
+    {
+      "question": "Batı tarzı müzik, yaşam veya davranış biçimi",
+      "answer": "Alafranga"
+    },
+    {
+      "question": "Karmaşık, karışık veya çözülmesi güç olan durum",
+      "answer": "Alengirli"
+    },
+    {
+      "question": "Bir şeyi fark etmek, idrak etmek, kavramak",
+      "answer": "Algılamak"
+    },
+    {
+      "question": "Birini bir yerden veya bir durumdan zorla uzaklaştırmamak, tutmak",
+      "answer": "Alıkoymak"
+    },
+    {
+      "question": "Sevilmeyen, soğuk veya itici tavırlı kişi",
+      "answer": "Antipatik"
+    },
+    {
+      "question": "Geçmişte yaşanan bir olayı zihinde canlandırmak",
+      "answer": "Anımsamak"
+    },
+    {
+      "question": "İki taraf arasında uzlaşma sağlamaya çalışan kişi",
+      "answer": "Arabulucu"
+    },
+    {
+      "question": "Kazı yaparak eski uygarlıkları inceleyen bilim dalı",
+      "answer": "Arkeoloji"
+    },
+    {
+      "question": "Resmî dilekçe yazan veya dilekçeleri kaleme alan kişi",
+      "answer": "Arzuhalci"
+    },
+    {
+      "question": "Toplum içinde kendini göstermek, tanıtmak amacıyla yapılan ziyaret veya görünme",
+      "answer": "Arzıendam"
+    },
+    {
+      "question": "Renkli çiçekleriyle bilinen, bahçelerde süs bitkisi olarak yetiştirilen bitki türü",
+      "answer": "Aslanağzı"
+    },
+    {
+      "question": "Bir şeyi değersiz veya önemsiz görmek",
+      "answer": "Azımsamak"
+    },
+    {
+      "question": "İki dili ana dili düzeyinde konuşabilen kişi",
+      "answer": "Bilingüal"
+    },
+    {
+      "question": "Ne yapacağını bilememek, kararsız kalmak",
+      "answer": "Bocalamak"
+    },
+    {
+      "question": "Bir dersi başarısız olan öğrencilere tanınan ek sınav hakkı",
+      "answer": "Bütünleme"
+    },
+    {
+      "question": "Bir ülkeyi başka bir ülkede diplomatik düzeyde temsil eden kişi",
+      "answer": "Büyükelçi"
+    },
+    {
+      "question": "Küçük, kısa gagalı ve eti için avlanan bir kuş türü",
+      "answer": "Bıldırcın"
+    },
+    {
+      "question": "Bir toplumun nüfus yapısını, dağılımını ve özelliklerini inceleyen bilim dalı",
+      "answer": "Demografi"
+    },
+    {
+      "question": "Bir takımın kendi sahası dışında, rakip sahada oynadığı maç",
+      "answer": "Deplasman"
+    },
+    {
+      "question": "Sürekli üzüntü, isteksizlik ve enerji kaybı ile seyreden ruhsal durum",
+      "answer": "Depresyon"
+    },
+    {
+      "question": "Üretim, tüketim ve para ilişkileri üzerine çalışan uzman kişi",
+      "answer": "Ekonomist"
+    },
+    {
+      "question": "Canlılar ve onların yaşadığı çevre arasındaki karşılıklı ilişki sistemi",
+      "answer": "Ekosistem"
+    },
+    {
+      "question": "Kelimelerin kökenini ve tarih içindeki değişimini inceleyen bilim dalı",
+      "answer": "Etimoloji"
+    },
+    {
+      "question": "Tanıtım amacıyla ücretsiz olarak verilen küçük hediye veya örnek ürün",
+      "answer": "Eşantiyon"
+    },
+    {
+      "question": "Olağanüstü, beklenenden çok daha iyi veya etkileyici",
+      "answer": "Fevkalade"
+    },
+    {
+      "question": "Plansız şekilde yapılan, genellikle düşük gelirli kişilerin yaşadığı konut türü",
+      "answer": "Gecekondu"
+    },
+    {
+      "question": "Tek bir örnekten yola çıkarak tüm durumlar için geçerli sonuç çıkarma",
+      "answer": "Genelleme"
+    },
+    {
+      "question": "Yeni bir fikir veya iş fikrini hayata geçirmek için risk alan kişi",
+      "answer": "Girişimci"
+    },
+    {
+      "question": "Bir kişi, doğa veya duygu üzerine övgüyle yazılmış halk edebiyatı türü",
+      "answer": "Güzelleme"
+    },
+    {
+      "question": "Bileşenleri birbirinden farklı özellikler gösteren karışım",
+      "answer": "Heterojen"
+    },
+    {
+      "question": "Su kenarlarında yaşayan, kalın derili büyük memeli hayvan",
+      "answer": "Hipopotam"
+    },
+    {
+      "question": "Yeni fikir, yöntem veya teknolojilerin geliştirilmesi süreci",
+      "answer": "İnovasyon"
+    },
+    {
+      "question": "Mekanik enerjiyi elektrik enerjisine dönüştüren makine",
+      "answer": "Jeneratör"
+    },
+    {
+      "question": "Kadın üreme sistemi ve hastalıklarıyla ilgilenen tıp uzmanı",
+      "answer": "Jinekolog"
+    },
+    {
+      "question": "Tükürük bezlerinin şişmesiyle oluşan bulaşıcı bir çocuk hastalığı",
+      "answer": "Kabakulak"
+    },
+    {
+      "question": "Ekonomik, toplumsal veya teknolojik olarak ilerlemek, gelişmek",
+      "answer": "Kalkınmak"
+    },
+    {
+      "question": "Bir şeye fazlaca dalarak dikkatini veya kontrolünü kaybetmek",
+      "answer": "Kaptırmak"
+    },
+    {
+      "question": "Bir kişi veya konuyu kötü göstermek amacıyla yazmak veya söylemek",
+      "answer": "Karalamak"
+    },
+    {
+      "question": "Harita çizen uzmana verilen ad",
+      "answer": "Kartograf"
+    },
+    {
+      "question": "Sonbaharda açan, genellikle mor veya beyaz renkte çiçek",
+      "answer": "Kasımpatı"
+    },
+    {
+      "question": "Göçmen kuş türlerinden, uzun kanatlı ve çatılarda yuva yapan kuş",
+      "answer": "Kırlangıç"
+    },
+    {
+      "question": "Sağlamlaştırılmış, güçlendirilmiş anlamında kullanılan kelime",
+      "answer": "Mustahkem"
+    },
+    {
+      "question": "İki olay, kişi veya kavram arasındaki ilişki veya bağlantı",
+      "answer": "Münasebet"
+    },
+    {
+      "question": "İleride gerçekleşmesi beklenen, gelecekteki",
+      "answer": "Müstakbel"
+    },
+    {
+      "question": "Ahlak kurallarına aykırı, edebe uygun olmayan",
+      "answer": "Müstehcen"
+    },
+    {
+      "question": "Bir inşaatın yapımını üstlenen ve yöneten kişi veya firma",
+      "answer": "Müteahhit"
+    },
+    {
+      "question": "Bir olaydan dolayı üzüntü veya sıkıntı duyan, etkilenmiş",
+      "answer": "Müteessir"
+    },
+    {
+      "question": "Canlı varlık içermeyen, cansız nesnelerin betimlendiği resim türü",
+      "answer": "Natürmort"
+    },
+    {
+      "question": "Yapraklarından keskin kokulu yağ elde edilen, genellikle Avustralya kökenli ağaç türü",
+      "answer": "Okaliptüs"
+    },
+    {
+      "question": "Ormanlarda yaşayan, uzun kolları ve zeki davranışlarıyla bilinen büyük maymun türü",
+      "answer": "Orangutan"
+    },
+    {
+      "question": "Bir ürün veya hizmeti tanıtma ve satışını artırma faaliyeti",
+      "answer": "Pazarlama"
+    },
+    {
+      "question": "Ceket veya palto asmak için girişte bulunan askılık ya da mobilya türü",
+      "answer": "Portmanto"
+    },
+    {
+      "question": "İçinde Güneş Sistemi’nin de bulunduğu spiral biçimli galaksi",
+      "answer": "Samanyolu"
+    },
+    {
+      "question": "Yer sarsıntılarını kaydeden cihaz",
+      "answer": "Sismograf"
+    },
+    {
+      "question": "Köylerde sığır sürülerini güden ve otlatan kişi",
+      "answer": "Sığırtmaç"
+    },
+    {
+      "question": "Farklı görüşlerin savunulduğu karşılıklı konuşma veya fikir çatışması",
+      "answer": "Tartışmak"
+    },
+    {
+      "question": "Birine çıkar sağlamak için aşırı derecede hoş görünme veya yağcılık yapma durumu",
+      "answer": "Yalakalık"
+    },
+    {
+      "question": "Bir isteğin gerçekleşmesi için içtenlikle rica etmek",
+      "answer": "Yalvarmak"
+    },
+    {
+      "question": "Bir işe kalkışmak, girişimde bulunmak",
+      "answer": "Yeltenmek"
+    },
+    {
+      "question": "Tatlı ve keskin kokusuyla bilinen, yemeklerde kullanılan baharat türü",
+      "answer": "Yenibahar"
+    },
+    {
+      "question": "Anne babasını kaybeden çocukların barındığı kurum",
+      "answer": "Yetimhane"
+    },
+    {
+      "question": "Görev veya yetkiyi kötüye kullanarak çıkar sağlama fiili",
+      "answer": "Yolsuzluk"
+    },
+    {
+      "question": "Modern satrancın atası kabul edilen eski bir Hint zeka oyunu",
+      "answer": "Çaturanga"
+    },
+    {
+      "question": "Bir bilgiyi veya düşünceyi içselleştirmek, anlamak",
+      "answer": "Özümsemek"
+    },
+    {
+      "question": "Bir canlının çevresine uyum sağlama süreci",
+      "answer": "Adaptasyon"
+    },
+    {
+      "question": "Elektrik devrelerinde kullanılan, enerjiyi kısa süreli depolayabilen bileşenler",
+      "answer": "Akımtoplar"
+    },
+    {
+      "question": "Kandaki alkol oranını ölçmeye yarayan cihaz",
+      "answer": "Alkolmetre"
+    },
+    {
+      "question": "Bir şeyin yerine geçebilen başka seçenek veya çözüm yolu",
+      "answer": "Alternatif"
+    },
+    {
+      "question": "Mekanik enerjiyi elektrik enerjisine dönüştüren araç, jeneratör benzeri cihaz",
+      "answer": "Alternatör"
+    },
+    {
+      "question": "Söz veya davranışlardan kolayca kırılan, çabuk gücenen kimsenin durumu",
+      "answer": "Alınganlık"
+    },
+    {
+      "question": "Canlı vücudunda basit maddelerden karmaşık yapıların oluşmasını sağlayan süreç",
+      "answer": "Anabolizma"
+    },
+    {
+      "question": "Bir olayda ya da hikâyede karşıt karakter veya karşı güç",
+      "answer": "Antagonist"
+    },
+    {
+      "question": "Dünyanın en güneyinde yer alan, buzullarla kaplı kıta",
+      "answer": "Antarktika"
+    },
+    {
+      "question": "Genellikle telefon veya tabletlerde çalışan belirli bir amaca hizmet eden dijital yazılım",
+      "answer": "Aplikasyon"
+    },
+    {
+      "question": "Soylu sınıfa mensup, seçkin ve ayrıcalıklı kişi",
+      "answer": "Aristokrat"
+    },
+    {
+      "question": "Belgeleri veya verileri düzenli şekilde saklamak ve kayda almak",
+      "answer": "Arşivlemek"
+    },
+    {
+      "question": "Uzayın fiziksel yapısını inceleyen bilim dalı",
+      "answer": "Astrofizik"
+    },
+    {
+      "question": "Eğlenceli veya dikkat çekici gösteri, hareket ya da etkinlik",
+      "answer": "Atraksiyon"
+    },
+    {
+      "question": "Okyanusya kıtasında bulunan en büyük ülke",
+      "answer": "Avustralya"
+    },
+    {
+      "question": "İleri görüşten, sağduyudan yoksun olan kişi veya davranış",
+      "answer": "Basiretsiz"
+    },
+    {
+      "question": "Yenilikten uzak, sürekli aynı biçimde tekrarlanan düşünce veya davranış",
+      "answer": "Basmakalıp"
+    },
+    {
+      "question": "Bir otoriteye veya düzene karşı gelme, isyan etme durumu",
+      "answer": "Başkaldırı"
+    },
+    {
+      "question": "Kitaplık veya kütüphane anlamına gelen eski bir terim",
+      "answer": "Bibliyotek"
+    },
+    {
+      "question": "Verilerin güvenli ve şeffaf şekilde kaydedildiği dağıtık dijital sistem",
+      "answer": "Blokzincir"
+    },
+    {
+      "question": "Kalp durması durumunda elektrik şoku vererek kalbi yeniden çalıştıran tıbbi cihaz",
+      "answer": "Defibratör"
+    },
+    {
+      "question": "Bir toplumun nüfus yapısı ve dağılım özellikleriyle ilgili kavram",
+      "answer": "Demografik"
+    },
+    {
+      "question": "Orta Çağ’da belirli bir bölgeyi yöneten feodal bey sistemi",
+      "answer": "Derebeylik"
+    },
+    {
+      "question": "Karşıt görüşlerin çatışmasından gerçeğe ulaşmayı amaçlayan düşünce yöntemi",
+      "answer": "Diyalektik"
+    },
+    {
+      "question": "İstanbul’da yer alan tarihi saray Osmanlı döneminde inşa edilmiştir",
+      "answer": "Dolmabahçe"
+    },
+    {
+      "question": "Toprak kazma ve taşıma işlemlerinde kullanılan büyük iş makinesi",
+      "answer": "Ekskavatör"
+    },
+    {
+      "question": "Sanat, edebiyat veya fikir eserlerini değerlendiren kişi",
+      "answer": "Eleştirmen"
+    },
+    {
+      "question": "Manyetik alanın değişimiyle elektrik akımı oluşturma olayı",
+      "answer": "Endüksiyon"
+    },
+    {
+      "question": "Toplumların kültürel özelliklerini, gelenek ve yaşam biçimlerini inceleyen bilim dalı",
+      "answer": "Etnografya"
+    },
+    {
+      "question": "Kendi çıkarlarını düşünmeden başkaları için özveride bulunma davranışı",
+      "answer": "Fedakarlık"
+    },
+    {
+      "question": "Birden fazla kuruluş veya devletin ortak bir çatı altında birleşmesiyle oluşan yapı",
+      "answer": "Federasyon"
+    },
+    {
+      "question": "Hollanda’da konuşulan Cermen kökenli dil",
+      "answer": "Felemenkçe"
+    },
+    {
+      "question": "Yemek pişirme sanatı ve kültürünü inceleyen alan",
+      "answer": "Gastronomi"
+    },
+    {
+      "question": "Olağanüstü güzel, mükemmel, hayranlık uyandırıcı",
+      "answer": "Harikulade"
+    },
+    {
+      "question": "Sorulara hızlı ve zeki yanıtlar verebilen kişi",
+      "answer": "Hazırcevap"
+    },
+    {
+      "question": "Bilgi ve verileri görsellerle anlaşılır hale getiren sunum tekniği",
+      "answer": "İnfografik"
+    },
+    {
+      "question": "Bir konuda karar verme veya harekete geçme özgürlüğü, girişimde bulunma yetkisi",
+      "answer": "İnisiyatif"
+    },
+    {
+      "question": "Yer kabuğunun fiziksel özelliklerini inceleyen uzman",
+      "answer": "Jeofizikçi"
+    },
+    {
+      "question": "Benzinli motorlarda yakıt ve havayı karıştıran mekanik parça",
+      "answer": "Karbüratör"
+    },
+    {
+      "question": "Uç kısmı ince ve uzun, metal tutma aleti türü",
+      "answer": "Kargaburnu"
+    },
+    {
+      "question": "Haritaların hazırlanması ve çizimiyle ilgilenen bilim dalı",
+      "answer": "Kartografi"
+    },
+    {
+      "question": "Hücre bölünmesi sırasında çekirdeğin ikiye ayrılma evresi",
+      "answer": "Karyokinez"
+    },
+    {
+      "question": "Bitkilerde fotosentezin gerçekleştiği, yeşil renkli hücre organeli",
+      "answer": "Kloroplast"
+    },
+    {
+      "question": "Kanda bulunan, fazlası sağlık sorunlarına yol açabilen yağ benzeri madde",
+      "answer": "Kolesterol"
+    },
+    {
+      "question": "Alıcı ile satıcı arasında aracılık yapan kişi",
+      "answer": "Komisyoncu"
+    },
+    {
+      "question": "Taşınan malın ayrıntılarını gösteren, nakliyat sırasında düzenlenen belge",
+      "answer": "Konşimento"
+    },
+    {
+      "question": "İki değişken arasındaki bağlantı veya ilişki düzeyini ifade eden kavram",
+      "answer": "Korelasyon"
+    },
+    {
+      "question": "Dans veya sahne hareketlerinin planlı biçimde düzenlenmesi sanatı",
+      "answer": "Koreografi"
+    },
+    {
+      "question": "Şifreleme ve gizli iletişim sistemlerini inceleyen bilim dalı",
+      "answer": "Kriptoloji"
+    },
+    {
+      "question": "Bilginin veya birikimin zamanla artması, üst üste eklenme süreci",
+      "answer": "Kümülasyon"
+    },
+    {
+      "question": "Gökyüzüne doğru parlayan, ses çıkararak patlayan küçük havai fişek",
+      "answer": "Kızkaçıran"
+    },
+    {
+      "question": "Belirli bir düzen olmadan, rastgele seçilmiş şekilde yapılan",
+      "answer": "Lalettayin"
+    },
+    {
+      "question": "Arapça kökenli bir deyim olup, ‘yan yana getirip serme’ anlamında kullanılır",
+      "answer": "Leffüneşir"
+    },
+    {
+      "question": "Bir şeyden yoksun kalma, eksiklik çekme durumu",
+      "answer": "Mahrumiyet"
+    },
+    {
+      "question": "Ek bir harcama gerektirmeyen, masrafsız biçimde yapılan",
+      "answer": "Maliyetsiz"
+    },
+    {
+      "question": "Kumaş, perde veya benzeri ev eşyalarının satıldığı dükkan türü",
+      "answer": "Manifatura"
+    },
+    {
+      "question": "Aşırı gevşeklik, halsizlik veya isteksizlik hali",
+      "answer": "Mayışıklık"
+    },
+    {
+      "question": "Zihinsel dinginlik ve iç huzur sağlamak için yapılan odaklanma egzersizi",
+      "answer": "Meditasyon"
+    },
+    {
+      "question": "Makine, elektronik ve yazılım mühendisliğini birleştiren mühendislik alanı",
+      "answer": "Mekatronik"
+    },
+    {
+      "question": "Duygusal dalgalanmalar yaşayan, içe kapanık ve hüzünlü kişilik yapısına sahip",
+      "answer": "Melankolik"
+    },
+    {
+      "question": "Resmî kurumlar arasında bilgi alışverişi için hazırlanan yazılı belge",
+      "answer": "Memorandum"
+    },
+    {
+      "question": "Yönetim gücünün tek bir merkezde toplandığı sistem veya anlayış",
+      "answer": "Merkeziyet"
+    },
+    {
+      "question": "Bir canlının yapısal veya biçimsel olarak değişim geçirmesi süreci",
+      "answer": "Metamorfoz"
+    },
+    {
+      "question": "Belirli bir alanda sistematik bilgi edinme veya araştırma yöntemi bilimi",
+      "answer": "Metodoloji"
+    },
+    {
+      "question": "Büyük şehir piskoposu veya dini bölge yöneticisi",
+      "answer": "Metropolit"
+    },
+    {
+      "question": "Bir şeyin var olma durumu veya bulunurluğu",
+      "answer": "Mevcudiyet"
+    },
+    {
+      "question": "Bekletilme veya tutulma hali, teslim edilmeyip elde tutulmuş olma durumu",
+      "answer": "Mevkufiyet"
+    },
+    {
+      "question": "Söz konusu olan, hakkında konuşulan veya gündemde bulunan",
+      "answer": "Mevzubahis"
+    },
+    {
+      "question": "Zor, yorucu veya zahmetli bir iş veya süreç",
+      "answer": "Meşakkatli"
+    },
+    {
+      "question": "Osmanlı’da meclisli yönetim biçiminin benimsendiği anayasal dönem",
+      "answer": "Meşrutiyet"
+    },
+    {
+      "question": "Belirli küçük bir bölgenin kendine özgü iklim özellikleri",
+      "answer": "Mikroklima"
+    },
+    {
+      "question": "Madenlerin özelliklerini ve oluşumlarını inceleyen bilim dalı",
+      "answer": "Mineroloji"
+    },
+    {
+      "question": "Canlıların biçimsel yapısını ve form özelliklerini inceleyen bilimsel yaklaşım",
+      "answer": "Morfolojik"
+    },
+    {
+      "question": "Bir hedefe ulaşmak için içsel istek ve enerjiyi sağlayan güç",
+      "answer": "Motivasyon"
+    },
+    {
+      "question": "Savaş veya ordu iletişiminde haberleşmeden sorumlu kişi",
+      "answer": "Muhabereci"
+    },
+    {
+      "question": "Kader, alın yazısı veya kaçınılmaz yaşam çizgisi",
+      "answer": "Mukadderat"
+    },
+    {
+      "question": "Tüm yetkinin tek bir kişi veya kurumda toplandığı yönetim biçimi",
+      "answer": "Mutlakiyet"
+    },
+    {
+      "question": "Değerli taşlardan veya madenlerden yapılmış süs eşyaları topluluğu",
+      "answer": "Mücevherat"
+    },
+    {
+      "question": "Bir gemi, uçak veya uzay aracında görev yapan personel topluluğu",
+      "answer": "Mürettebat"
+    },
+    {
+      "question": "Birçok farklı konudan veya çeşitten oluşan, karışık nitelikteki",
+      "answer": "Müteferrik"
+    },
+    {
+      "question": "Sonu olmayan, sınırsız ve tükenmez anlamında kullanılan kelime",
+      "answer": "Namütenahi"
+    },
+    {
+      "question": "Kişinin arzularına ve tutkularına aşırı şekilde bağlı olması durumu",
+      "answer": "Nefsaniyet"
+    },
+    {
+      "question": "Devletin ekonomik hayata en az müdahale ettiği, serbest piyasa odaklı yaklaşım",
+      "answer": "Neoliberal"
+    },
+    {
+      "question": "Borçlanmayı veya borç belgesini temsil eden mali evrak türü",
+      "answer": "Obligasyon"
+    },
+    {
+      "question": "Dişlerin ve ağız yapısının hastalıklarını inceleyen diş hekimliği dalı",
+      "answer": "Odontoloji"
+    },
+    {
+      "question": "Bir maddenin oksijenle tepkimeye girerek farklı bileşik oluşturması süreci",
+      "answer": "Oksidasyon"
+    },
+    {
+      "question": "Üniversitelerde en yüksek akademik unvana sahip profesör",
+      "answer": "Ordinaryüs"
+    },
+    {
+      "question": "Kuşların yaşamını, türlerini ve davranışlarını inceleyen bilim dalı",
+      "answer": "Ornitoloji"
+    },
+    {
+      "question": "Gagası ördek, kuyruğu kunduz, vücudu memeliye benzeyen ilginç hayvan türü",
+      "answer": "Ornitorenk"
+    },
+    {
+      "question": "Kas ve iskelet sistemi hastalıklarını teşhis ve tedavi eden uzman hekim",
+      "answer": "Ortopedist"
+    },
+    {
+      "question": "Kişinin kendi davranışlarını denetleme ve kontrol altında tutma yeteneği",
+      "answer": "Otokontrol"
+    },
+    {
+      "question": "Tüm Türk halklarının birliğini ve dayanışmasını savunan ideolojik akım",
+      "answer": "Pantürkizm"
+    },
+    {
+      "question": "Engelli sporcuların katıldığı uluslararası olimpiyat organizasyonu",
+      "answer": "Paralimpik"
+    },
+    {
+      "question": "Modernizm sonrasındaki kültürel ve sanatsal anlayışı temsil eden düşünce akımı",
+      "answer": "Postmodern"
+    },
+    {
+      "question": "Bir kişinin, nesnenin veya durumun gerçekleşme gücü ya da yeteneği",
+      "answer": "Potansiyel"
+    },
+    {
+      "question": "Bilginin kaynağını deney ve gözleme dayandıran felsefi akım",
+      "answer": "Pozitivizm"
+    },
+    {
+      "question": "Faydacı bir yaklaşımla her durumda en pratik çözümü tercih eden kişi",
+      "answer": "Pragmatist"
+    },
+    {
+      "question": "Görünüşü düzgün, bakımlı ve topluluk içinde hoş bir izlenim bırakan kişi",
+      "answer": "Prezantabl"
+    },
+    {
+      "question": "Bir fikri veya düşünceyi yaymak için yapılan yönlendirici bilgi veya eylem",
+      "answer": "Propaganda"
+    },
+    {
+      "question": "Bir ilaç veya ürün hakkında bilgi veren tanıtım broşürü",
+      "answer": "Prospektüs"
+    },
+    {
+      "question": "Toplumda kışkırtıcı davranışlarda bulunan, olayları tahrik eden kişi",
+      "answer": "Provokatör"
+    },
+    {
+      "question": "Bilinçaltını çözümleyerek insan davranışlarını anlamaya çalışan psikolojik yöntem",
+      "answer": "Psikanaliz"
+    },
+    {
+      "question": "Kendiliğinden enerji yayan, çekirdek yapısı kararsız madde türü",
+      "answer": "Radyoaktif"
+    },
+    {
+      "question": "Bir yazının dil ve anlatım yönünden düzenlenmesi süreci",
+      "answer": "Redaksiyon"
+    },
+    {
+      "question": "Yıpranmış veya eski bir yapının yenilenmesi, onarılması işlemi",
+      "answer": "Renovasyon"
+    },
+    {
+      "question": "Bir sanatçının sahnede sergileyebildiği eser veya parçaların tümü",
+      "answer": "Repertuvar"
+    },
+    {
+      "question": "Görelilik teorisiyle ilgili, fiziksel ölçümlerin gözlemciye göre değişkenliğini ifade eden kavram",
+      "answer": "Rölativite"
+    },
+    {
+      "question": "Sağlık koşullarını iyileştirme, çevreyi ve bireyi hastalıklardan koruma uygulamaları",
+      "answer": "Sanitasyon"
+    },
+    {
+      "question": "Kara, deniz veya hava araçlarının yol alma ve yön bulma işlemleri bütünü",
+      "answer": "Seyrüsefer"
+    },
+    {
+      "question": "Gerçeklere değil, tahmin ve söylentilere dayalı olarak yapılan yorum veya hareket",
+      "answer": "Spekülatif"
+    },
+    {
+      "question": "Finans piyasalarında fiyat dalgalanmalarından kazanç sağlamaya çalışan kişi",
+      "answer": "Spekülatör"
+    },
+    {
+      "question": "Bir etkinliği veya kişiyi maddi olarak destekleme faaliyeti",
+      "answer": "Sponsorluk"
+    },
+    {
+      "question": "Konuşmaların kısaltmalarla hızlı biçimde yazıya geçirilmesi yöntemi",
+      "answer": "Stenografi"
+    },
+    {
+      "question": "Uzun vadeli planlar yapma ve hedef belirleme konusunda uzman kişi",
+      "answer": "Stratejist"
+    },
+    {
+      "question": "Uzun bir süredir devam eden, kesintisiz biçimde süren",
+      "answer": "Süregelmek"
+    },
+    {
+      "question": "Gerçeküstü veya hayal gücüne dayalı olma durumu",
+      "answer": "Sürrealite"
+    },
+    {
+      "question": "Gerçeküstü unsurları öne çıkaran sanatsal ve edebi akım",
+      "answer": "Sürrealizm"
+    },
+    {
+      "question": "Yanlışlıkla birini kıracak veya yanlış anlaşılacak söz söyleme durumu",
+      "answer": "Sürçülisan"
+    },
+    {
+      "question": "Veri, dosya veya nesnelerin kapladığı alanı azaltma işlemi",
+      "answer": "Sıkıştırma"
+    },
+    {
+      "question": "Zihin gücüyle nesnelere hareket ettirme yeteneği iddiası",
+      "answer": "Telekinezi"
+    },
+    {
+      "question": "Kendini bir duruma tam olarak bırakma, kabullenme hali",
+      "answer": "Teslimiyet"
+    },
+    {
+      "question": "Küçük yaşta okçulukta veya nişancılıkta üstün başarı gösteren kişi",
+      "answer": "Tozkoparan"
+    },
+    {
+      "question": "Hem güldüren hem de üzücü yönleri bulunan olay veya durum",
+      "answer": "Trajikomik"
+    },
+    {
+      "question": "Elektronik devrelerde akımı kontrol eden küçük yarı iletken eleman",
+      "answer": "Transistör"
+    },
+    {
+      "question": "Akciğerleri etkileyen bulaşıcı bir enfeksiyon hastalığı",
+      "answer": "Tüberküloz"
+    },
+    {
+      "question": "Kendi ülkesini seven, onun çıkarlarını her şeyin üstünde tutan kişi",
+      "answer": "Vatansever"
+    },
+    {
+      "question": "Bir işte en yüksek çıktıyı elde etme kapasitesi veya düzeyi",
+      "answer": "Verimlilik"
+    },
+    {
+      "question": "Bir şeyi veya kişiyi garip alışılmadık bulmak",
+      "answer": "Yadırgamak"
+    },
+    {
+      "question": "Bir görüntüdeki detayların netliğini ve piksel yoğunluğunu belirleyen ölçü",
+      "answer": "Çözünürlük"
+    },
+    {
+      "question": "Bir ömür boyunca, hayatın tamamı boyunca anlamında kullanılan deyim",
+      "answer": "Ömrübillah"
+    },
+    {
+      "question": "Bir soyun kökenini ve aile bağlantılarını gösteren belge veya kayıt",
+      "answer": "Şecerename"
+    },
+    {
+      "question": "Gerçeklik algısında bozulmalarla seyreden psikolojik rahatsızlıkla ilgili",
+      "answer": "Şizofrenik"
+    }
+  ]
+}
