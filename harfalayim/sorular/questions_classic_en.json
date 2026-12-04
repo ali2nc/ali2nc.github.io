@@ -587,5 +587,10 @@
 	{"question": "A small line on the skin caused by age or expression", "answer": "wrinkle"},
 	{"question": "To produce a result or give way under pressure", "answer": "yield"},
 	{"question": "The time of life when someone is young", "answer": "youth"},
-	{"question": "The study of animals and their behavior", "answer": "zoology"}
+	{"question": "The study of animals and their behavior", "answer": "zoology"},
+	{"question":"A word or phrase that reads the same forwards and backwards","answer":"Palindrome"},
+	{"question":"A new word or phrase formed by rearranging the letters of another","answer":"Anagram"},
+	{"question":"A weight suspended from a fixed point so that it can swing back and forth","answer":"Pendulum"},
+	{"question":"A poem whose initial letters spell out a word or message","answer":"Acrostic"},
+	{"question":"A small protective cap worn on a finger when pushing a sewing needle","answer":"Thimble"}
 ]
