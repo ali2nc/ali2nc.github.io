@@ -587,5 +587,10 @@
 	{"question": "To produce a result or give way under pressure", "answer": "yield"},
 	{"question": "The time of life when someone is young", "answer": "youth"},
 	{"question": "The study of animals and their behavior", "answer": "zoology"},
-	{"question":"A mat placed at an entrance for wiping shoes","answer":"Doormat"}
+	{"question":"A mat placed at an entrance for wiping shoes","answer":"Doormat"},
+	{"question":"A piece of equipment with rungs used for climbing up or down","answer":"Ladder"},
+	{"question":"A hard protective covering worn on the head","answer":"Helmet"},
+	{"question":"A piece of absorbent cloth used for drying your body","answer":"Towel"},
+	{"question":"A small folding case used to carry money and cards","answer":"Wallet"},
+	{"question":"A garment worn over the front of your clothes to keep them clean while cooking","answer":"Apron"}
 ]
