@@ -592,5 +592,10 @@
 	{"question":"A new word or phrase formed by rearranging the letters of another","answer":"Anagram"},
 	{"question":"A weight suspended from a fixed point so that it can swing back and forth","answer":"Pendulum"},
 	{"question":"A poem whose initial letters spell out a word or message","answer":"Acrostic"},
-	{"question":"A small protective cap worn on a finger when pushing a sewing needle","answer":"Thimble"}
+	{"question":"A small protective cap worn on a finger when pushing a sewing needle","answer":"Thimble"},
+	{"question":"Understanding a past event more clearly after it has happened","answer":"Hindsight"},
+	{"question":"A figure of speech that describes one thing as another without using like or as","answer":"Metaphor"},
+	{"question":"A word with the same or nearly the same meaning as another word","answer":"Synonym"},
+	{"question":"A gap or ambiguity in a rule that allows someone to avoid its intended restrictions","answer":"Loophole"},
+	{"question":"A chess position in which a player has no legal move but is not in check","answer":"Stalemate"}
 ]
