@@ -3567,6 +3567,82 @@
     {
       "question": "Bir olayın nasıl gelişeceğini önceden kestirebilme yeteneği",
       "answer": "Öngörü"
+    },
+    {
+      "question": "Sesler, renkler veya hareketler arasındaki uyum",
+      "answer": "Ahenk"
+    },
+    {
+      "question": "Dostluk ve bağlılığı zaman geçse de sürdürme, yapılan iyiliği unutmama",
+      "answer": "Vefa"
+    },
+    {
+      "question": "İki düşünce, durum veya özellik arasındaki karşıtlık",
+      "answer": "Tezat"
+    },
+    {
+      "question": "Bir silahın atışının etkili olabildiği uzaklık",
+      "answer": "Menzil"
+    },
+    {
+      "question": "Başkalarına tanınmayan özel hak veya ayrıcalık",
+      "answer": "İmtiyaz"
+    },
+    {
+      "question": "Bir görevi yerine getirmeye uygun bilgi, beceri ve yeterlilik",
+      "answer": "Liyakat"
+    },
+    {
+      "question": "Güç durumlarda doğru karar verip kararlılıkla hareket edebilme yeteneği",
+      "answer": "Dirayet"
+    },
+    {
+      "question": "Duygu ve davranışlarda aşırılıktan kaçınma, ölçülü olma",
+      "answer": "İtidal"
+    },
+    {
+      "question": "Acı ve zorluklar karşısında ruhsal dayanıklılığını koruma",
+      "answer": "Metanet"
+    },
+    {
+      "question": "Anlamı açık olmayan, belirsiz",
+      "answer": "Müphem"
+    },
+    {
+      "question": "Birden fazla kez yapılmış veya tekrarlanmış olan",
+      "answer": "Mükerrer"
+    },
+    {
+      "question": "Başkalarının kusurlarını anlayışla karşılayabilme, hoşgörü",
+      "answer": "Müsamaha"
+    },
+    {
+      "question": "Bir şeyi olduğundan daha büyük veya önemli göstererek anlatma",
+      "answer": "Mübalağa"
+    },
+    {
+      "question": "Birini hak etmediği hâlde tanıdıklık veya yakınlık nedeniyle kayırma",
+      "answer": "İltimas"
+    },
+    {
+      "question": "Doğruluğu henüz kanıtlanmadan geçici olarak kabul edilen önerme",
+      "answer": "Varsayım"
+    },
+    {
+      "question": "Eldeki bilgilerden hareketle yeni bir sonuca ulaşma işi",
+      "answer": "Çıkarım"
+    },
+    {
+      "question": "Bir kişinin düşünce, söz ve davranışlarının birbiriyle çelişmemesi",
+      "answer": "Tutarlılık"
+    },
+    {
+      "question": "Bir düşüncenin veya görüntünün zihinde başka bir düşünceyi uyandırması",
+      "answer": "Çağrışım"
+    },
+    {
+      "question": "Var olan bir nesnenin ya da durumun olduğundan farklı algılanması",
+      "answer": "Yanılsama"
     }
   ]
 }
