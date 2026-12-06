@@ -602,5 +602,10 @@
 	{"question":"A portable lock with a curved metal bar, often used on gates or chains","answer":"Padlock"},
 	{"question":"A kitchen tool made of wire loops, used for beating eggs or cream","answer":"Whisk"},
 	{"question":"A small, smooth stone often found on a beach or riverbed","answer":"Pebble"},
-	{"question":"An area of land where fruit trees are grown","answer":"Orchard"}
+	{"question":"An area of land where fruit trees are grown","answer":"Orchard"},
+	{"question":"The nut of an oak tree, with a small cup-shaped cap","answer":"Acorn"},
+	{"question":"A nut with a hard, wrinkled shell and a kernel shaped like a brain","answer":"Walnut"},
+	{"question":"A male bird known for spreading its colorful tail feathers into a fan","answer":"Peacock"},
+	{"question":"A playful aquatic mammal with dense fur, whiskers and webbed feet","answer":"Otter"},
+	{"question":"A large, deep spoon with a long handle used for serving soup","answer":"Ladle"}
 ]
