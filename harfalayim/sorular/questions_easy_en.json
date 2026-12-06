@@ -592,5 +592,15 @@
 	{"question":"A hard protective covering worn on the head","answer":"Helmet"},
 	{"question":"A piece of absorbent cloth used for drying your body","answer":"Towel"},
 	{"question":"A small folding case used to carry money and cards","answer":"Wallet"},
-	{"question":"A garment worn over the front of your clothes to keep them clean while cooking","answer":"Apron"}
+	{"question":"A garment worn over the front of your clothes to keep them clean while cooking","answer":"Apron"},
+	{"question":"An instrument with a magnetic needle that points north","answer":"Compass"},
+	{"question":"A device that joins sheets of paper with small metal fasteners","answer":"Stapler"},
+	{"question":"A tool with a broad blade used for digging or moving soil","answer":"Shovel"},
+	{"question":"A fastener with two rows of teeth joined or separated by a slider","answer":"Zipper"},
+	{"question":"A bed made of fabric or netting suspended between two supports","answer":"Hammock"},
+	{"question":"A stick of wax with a wick that burns to give light","answer":"Candle"},
+	{"question":"A portable lock with a curved metal bar, often used on gates or chains","answer":"Padlock"},
+	{"question":"A kitchen tool made of wire loops, used for beating eggs or cream","answer":"Whisk"},
+	{"question":"A small, smooth stone often found on a beach or riverbed","answer":"Pebble"},
+	{"question":"An area of land where fruit trees are grown","answer":"Orchard"}
 ]
