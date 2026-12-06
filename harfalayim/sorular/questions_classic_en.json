@@ -606,5 +606,10 @@
 	{"question":"An opening section of a literary work that introduces the story","answer":"Prologue"},
 	{"question":"A final section of a story that tells what happens after the main events","answer":"Epilogue"},
 	{"question":"A word formed from the initial letters of several words and pronounced as a word","answer":"Acronym"},
-	{"question":"A detailed technical drawing that guides the construction of a building or machine","answer":"Blueprint"}
+	{"question":"A detailed technical drawing that guides the construction of a building or machine","answer":"Blueprint"},
+	{"question":"An explanation that someone was elsewhere when a crime took place","answer":"Alibi"},
+	{"question":"An event believed to be a sign of something good or bad to come","answer":"Omen"},
+	{"question":"A subtle difference in meaning, expression or feeling","answer":"Nuance"},
+	{"question":"A comparison between different things used to explain an idea","answer":"Analogy"},
+	{"question":"A short period of relief from something difficult or unpleasant","answer":"Respite"}
 ]
