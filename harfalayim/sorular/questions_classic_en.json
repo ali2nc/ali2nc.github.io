@@ -597,5 +597,14 @@
 	{"question":"A figure of speech that describes one thing as another without using like or as","answer":"Metaphor"},
 	{"question":"A word with the same or nearly the same meaning as another word","answer":"Synonym"},
 	{"question":"A gap or ambiguity in a rule that allows someone to avoid its intended restrictions","answer":"Loophole"},
-	{"question":"A chess position in which a player has no legal move but is not in check","answer":"Stalemate"}
+	{"question":"A chess position in which a player has no legal move but is not in check","answer":"Stalemate"},
+	{"question":"A word that means the opposite of another word","answer":"Antonym"},
+	{"question":"A short story, often featuring talking animals, that teaches a moral lesson","answer":"Fable"},
+	{"question":"An agreement between opposing sides to stop fighting temporarily","answer":"Truce"},
+	{"question":"An alternative route taken to avoid a blocked road or other obstacle","answer":"Detour"},
+	{"question":"Specialized language used by a profession that outsiders may find difficult to understand","answer":"Jargon"},
+	{"question":"An opening section of a literary work that introduces the story","answer":"Prologue"},
+	{"question":"A final section of a story that tells what happens after the main events","answer":"Epilogue"},
+	{"question":"A word formed from the initial letters of several words and pronounced as a word","answer":"Acronym"},
+	{"question":"A detailed technical drawing that guides the construction of a building or machine","answer":"Blueprint"}
 ]
