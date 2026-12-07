@@ -3903,6 +3903,82 @@
     {
       "question": "Bir gazete, dergi veya kitabın bir basımda üretilen nüsha sayısı",
       "answer": "Tiraj"
+    },
+    {
+      "question": "Futbolda oyuncunun sırtı yere dönük biçimde havada bacaklarını makaslayarak yaptığı vuruş",
+      "answer": "Röveşata"
+    },
+    {
+      "question": "Topu kalecinin veya rakibin üzerinden yükselterek geçiren vuruş",
+      "answer": "Aşırtma"
+    },
+    {
+      "question": "Futbolda bir takımın attığı gollerle yediği goller arasındaki fark",
+      "answer": "Averaj"
+    },
+    {
+      "question": "Futbolda golü atan oyuncuya verilen son pas",
+      "answer": "Asist"
+    },
+    {
+      "question": "Aynı şehrin takımları arasında oynanan karşılaşma",
+      "answer": "Derbi"
+    },
+    {
+      "question": "Voleybolda farklı renkte forma giyen, savunmada uzmanlaşmış oyuncu",
+      "answer": "Libero"
+    },
+    {
+      "question": "Voleybolda iki kol birleştirilerek ön kollarla yapılan top karşılama vuruşu",
+      "answer": "Manşet"
+    },
+    {
+      "question": "Basketbolda başarısız atışın ardından çemberden veya panyadan dönen topu alma",
+      "answer": "Ribaunt"
+    },
+    {
+      "question": "Basketbolda potaya yaklaşırken iki adımın ardından sıçrayarak yapılan yakın atış",
+      "answer": "Turnike"
+    },
+    {
+      "question": "Boksta aşağıdan yukarıya doğru, genellikle çeneye yöneltilen yumruk",
+      "answer": "Aparkat"
+    },
+    {
+      "question": "Boksta kol bükülü tutularak yandan savrulan yumruk",
+      "answer": "Kroşe"
+    },
+    {
+      "question": "Boksta gövdeyi veya başı hareket ettirerek rakibin yumruğundan kaçınma",
+      "answer": "Eskiv"
+    },
+    {
+      "question": "Boksta yumruklardan korunmak için alınan savunma duruşu",
+      "answer": "Gard"
+    },
+    {
+      "question": "Kısa mesafede mümkün olan en yüksek hızla yapılan koşu",
+      "answer": "Sprint"
+    },
+    {
+      "question": "42 kilometre 195 metre uzunluğundaki yol koşusu",
+      "answer": "Maraton"
+    },
+    {
+      "question": "Atletizmde on farklı disiplinden oluşan birleşik yarışma",
+      "answer": "Dekatlon"
+    },
+    {
+      "question": "Yüzme, bisiklet ve koşunun art arda yapıldığı spor",
+      "answer": "Triatlon"
+    },
+    {
+      "question": "Kayakta kapıların arasından dönüşler yapılarak inilen yarış türü",
+      "answer": "Slalom"
+    },
+    {
+      "question": "Flöre, epe veya kılıç kullanılarak yapılan dövüş sporu",
+      "answer": "Eskrim"
     }
   ]
 }
