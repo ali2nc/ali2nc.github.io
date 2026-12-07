@@ -3643,6 +3643,266 @@
     {
       "question": "Var olan bir nesnenin ya da durumun olduğundan farklı algılanması",
       "answer": "Yanılsama"
+    },
+    {
+      "question": "Şairlerin eserlerinde gerçek adları yerine kullandıkları takma ad",
+      "answer": "Mahlas"
+    },
+    {
+      "question": "Şiirde hecelerin uzunluk ve kısalıklarına dayanan ölçü sistemi",
+      "answer": "Aruz"
+    },
+    {
+      "question": "Soyut düşüncelerin kişiler, olaylar veya semboller aracılığıyla anlatıldığı ifade biçimi",
+      "answer": "Alegori"
+    },
+    {
+      "question": "Bir kişi veya olayın zihinde bıraktığı ilk etki, izlenim",
+      "answer": "İntiba"
+    },
+    {
+      "question": "Bir durumun önemli değişiklikler göstermeden düzenli biçimde sürmesi",
+      "answer": "İstikrar"
+    },
+    {
+      "question": "İki şeyin bütün özellikleri bakımından aynı olması durumu",
+      "answer": "Özdeşlik"
+    },
+    {
+      "question": "Benzerleri arasında üstün nitelikleriyle ayrı bir yeri olan, seçkin",
+      "answer": "Müstesna"
+    },
+    {
+      "question": "Karar vermekte zorlanan, tereddüt içinde olan",
+      "answer": "Mütereddit"
+    },
+    {
+      "question": "Kendi başarılarıyla övünmeyen, kendini başkalarından üstün görmeyen",
+      "answer": "Mütevazı"
+    },
+    {
+      "question": "Bir konuyu anlama ve kavrama yeteneği",
+      "answer": "İzan"
+    },
+    {
+      "question": "Birine duyulan kırgınlığı, onu açıkça suçlamadan dile getiren söz",
+      "answer": "Sitem"
+    },
+    {
+      "question": "Soğuk havada su buharının yüzeylerde doğrudan buz kristalleri oluşturmasıyla meydana gelen beyaz tabaka",
+      "answer": "Kırağı"
+    },
+    {
+      "question": "Mağara tavanından aşağı doğru uzanan damlataş oluşumu",
+      "answer": "Sarkıt"
+    },
+    {
+      "question": "Mağara tabanından yukarı doğru yükselen damlataş oluşumu",
+      "answer": "Dikit"
+    },
+    {
+      "question": "En az biri metal olan iki veya daha fazla elementin birleşmesiyle oluşan metalik malzeme",
+      "answer": "Alaşım"
+    },
+    {
+      "question": "Kapı veya pencere kasasının çevresini kaplayan dar çerçeve parçası",
+      "answer": "Pervaz"
+    },
+    {
+      "question": "Bir duvarı veya yapıyı yandan destekleyerek devrilmesini önleyen dayanak",
+      "answer": "Payanda"
+    },
+    {
+      "question": "Bir yüzeyde veya maddenin yapısında bulunan küçük açıklık",
+      "answer": "Gözenek"
+    },
+    {
+      "question": "Söylenenin tersini kastederek yapılan ince alay",
+      "answer": "İroni"
+    },
+    {
+      "question": "Deniz sularının bir akarsu ağzını basmasıyla oluşan, içeriye doğru genişleyen su girintisi",
+      "answer": "Haliç"
+    },
+    {
+      "question": "Akarsularla derin biçimde yarılmış yüksek düzlük",
+      "answer": "Plato"
+    },
+    {
+      "question": "Akarsuyun aşındırmasıyla oluşan, iki yamaç arasındaki uzun çukurluk",
+      "answer": "Vadi"
+    },
+    {
+      "question": "Kurak ve yarı kurak bölgelerde görülen, çoğunlukla otlarla kaplı ağaçsız bitki örtüsü",
+      "answer": "Bozkır"
+    },
+    {
+      "question": "Kutup çevresinde görülen; yosun, liken ve bodur çalılardan oluşan ağaçsız bitki örtüsü",
+      "answer": "Tundra"
+    },
+    {
+      "question": "Kuzey Yarımküre’nin soğuk bölgelerinde geniş alanlar kaplayan iğne yapraklı orman kuşağı",
+      "answer": "Tayga"
+    },
+    {
+      "question": "Işığı kırarak toplayan veya dağıtan, eğri yüzeyli saydam optik parça",
+      "answer": "Mercek"
+    },
+    {
+      "question": "Bir cismin çevresinde döndüğü varsayılan doğru, eksen",
+      "answer": "Mihver"
+    },
+    {
+      "question": "Hızın birim zamandaki değişimi",
+      "answer": "İvme"
+    },
+    {
+      "question": "Bir cismin bulunduğu konumu zamanla değiştirmesi, hareket",
+      "answer": "Devinim"
+    },
+    {
+      "question": "Bir cismin durgunluğunu veya sabit hızlı doğrusal hareketini koruma eğilimi",
+      "answer": "Atalet"
+    },
+    {
+      "question": "Temas eden yüzeylerin birbirine göre hareketine karşı koyan kuvvet",
+      "answer": "Sürtünme"
+    },
+    {
+      "question": "Bir cismin madde miktarını belirten, kilogramla ölçülen fiziksel büyüklük",
+      "answer": "Kütle"
+    },
+    {
+      "question": "Bir maddenin birim hacminin kütlesi",
+      "answer": "Özkütle"
+    },
+    {
+      "question": "Isı, ses veya elektrik geçişini azaltmak ya da önlemek için yapılan işlem",
+      "answer": "Yalıtım"
+    },
+    {
+      "question": "Tekrarlanan bir olayın bir saniyedeki tekrar sayısı",
+      "answer": "Frekans"
+    },
+    {
+      "question": "Nesneleri uzaklıklarına göre küçülterek düz yüzeyde derinlik duygusu oluşturma tekniği",
+      "answer": "Perspektif"
+    },
+    {
+      "question": "Bir nesnenin ayrıntıları görünmeden yalnızca dış çizgileriyle beliren koyu görüntüsü",
+      "answer": "Siluet"
+    },
+    {
+      "question": "Oyulmuş bir levhaya mürekkep sürülüp kâğıda aktarılmasıyla elde edilen baskı resim",
+      "answer": "Gravür"
+    },
+    {
+      "question": "Figürlerin bir yüzeyden dışarı doğru çıkıntı oluşturduğu kabartma eser",
+      "answer": "Rölyef"
+    },
+    {
+      "question": "Henüz kurumamış sıva üzerine yapılan duvar resmi",
+      "answer": "Fresk"
+    },
+    {
+      "question": "Küçük taş, cam veya seramik parçalarının bir araya getirilmesiyle oluşturulan bezeme",
+      "answer": "Mozaik"
+    },
+    {
+      "question": "El yazması kitapları altın ve boyalarla süsleme sanatı",
+      "answer": "Tezhip"
+    },
+    {
+      "question": "Renkli cam parçaları birleştirilerek yapılan pencere süslemesi",
+      "answer": "Vitray"
+    },
+    {
+      "question": "Bir yapının önünde veya avlu çevresinde bulunan, üstü örtülü ve önü sütunlarla açık bırakılmış geçit",
+      "answer": "Revak"
+    },
+    {
+      "question": "Bir mekânın üzerini örten, kemerin uzatılmış biçimine benzeyen kavisli yapı örtüsü",
+      "answer": "Tonoz"
+    },
+    {
+      "question": "Düşünceleri yerinde, akıcı ve etkili sözlerle anlatma ustalığı",
+      "answer": "Belagat"
+    },
+    {
+      "question": "Bir topluluğa etkileyici konuşma yapma sanatı",
+      "answer": "Hitabet"
+    },
+    {
+      "question": "İlk bakışta doğru görünen ancak çelişkili bir sonuca götüren ifade veya durum",
+      "answer": "Paradoks"
+    },
+    {
+      "question": "Doğru ya da yanlış olduğu söylenebilen yargı cümlesi",
+      "answer": "Önerme"
+    },
+    {
+      "question": "Bir kararın veya davranışın dayandığı nedenin açıklaması",
+      "answer": "Gerekçe"
+    },
+    {
+      "question": "Benzer durumlar için örnek alınabilecek olay veya uygulama",
+      "answer": "Emsal"
+    },
+    {
+      "question": "Tarafların bir konuda aynı görüşe varması, anlaşması",
+      "answer": "Mutabakat"
+    },
+    {
+      "question": "Bir konuda anlaşmaya varmak amacıyla yapılan karşılıklı görüşme",
+      "answer": "Müzakere"
+    },
+    {
+      "question": "Karşıt görüşlerin belirli kurallar çerçevesinde savunulduğu tartışma",
+      "answer": "Münazara"
+    },
+    {
+      "question": "Karar vermeden önce başkalarının görüşlerine başvurma",
+      "answer": "İstişare"
+    },
+    {
+      "question": "Bir düşünce veya duyguyu karşıdakine benimsetmeye çalışma",
+      "answer": "Telkin"
+    },
+    {
+      "question": "Bir eserde bilinen bir olaya, kişiye veya anlatıya kısa bir göndermede bulunma sanatı",
+      "answer": "Telmih"
+    },
+    {
+      "question": "Başkasına ait bir eseri veya düşünceyi kendininmiş gibi sunma",
+      "answer": "İntihal"
+    },
+    {
+      "question": "Bir metinden alınan bölümü başka bir metinde kullanma, alıntılama",
+      "answer": "İktibas"
+    },
+    {
+      "question": "Bir kitap, gazete veya belgenin birbirinin aynı olan örneklerinden her biri",
+      "answer": "Nüsha"
+    },
+    {
+      "question": "Bir yazının henüz düzeltilmemiş ilk biçimi, karalama",
+      "answer": "Müsvedde"
+    },
+    {
+      "question": "Bir metindeki yazım veya baskı yanlışlarını düzeltme işi",
+      "answer": "Tashih"
+    },
+    {
+      "question": "Yazıların basıma uygun biçimde harf ve satırlar hâlinde düzenlenmesi",
+      "answer": "Dizgi"
+    },
+    {
+      "question": "Bir sayfadaki yazı, fotoğraf ve diğer görsel öğelerin yerleştirilme düzeni",
+      "answer": "Mizanpaj"
+    },
+    {
+      "question": "Bir gazete, dergi veya kitabın bir basımda üretilen nüsha sayısı",
+      "answer": "Tiraj"
     }
   ]
 }
