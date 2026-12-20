@@ -63,11 +63,17 @@
     li + li { margin-top: 10px }
     footer { color: var(--muted); font-size: 12px; padding-top: 20px; gap: 10px 17px }
     footer span:first-child { margin-right: auto }
+    @media (max-width: 355px) {
+      #contact .links { display: grid; grid-template-columns: auto auto }
+    }
     @media (max-width: 560px) {
       .apps { grid-template-columns: repeat(3, 1fr); row-gap: 20px }
       .apps img { width: 58px; margin-bottom: 7px }
       .intro { font-size: 16px }
-      .links { gap: 14px 22px }
+      .links { gap: 12px }
+      #contact .links { justify-content: space-between; font-size: 14px }
+      #contact a { font-size: inherit }
+      #contact svg { display: none }
       footer span:first-child { width: 100% }
       section, details { margin-top: 26px }
     }
