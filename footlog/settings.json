@@ -6,7 +6,7 @@
   "maintenanceMode": false,
   "latestVersion": false,
   "announcement": "",
-  "wrappedEnabled": false,
+  "wrappedEnabled": true,
   "reviewPromptEnabled": false,
   "minimumVersion": "0.0.0",
   "disabledLeagues": [],
