@@ -3,6 +3,7 @@
   "fixtureAdsEnabled": true,
   "profileAdsEnabled": true,
   "adFrequency": 10,
+  "liveMatchesEnabled": false,
   "maintenanceMode": false,
   "latestVersion": false,
   "announcement": "",
