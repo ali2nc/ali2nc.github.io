@@ -84,26 +84,26 @@ p{line-height:1.5;margin:8px 0}
 <script>
 // Company, clue and three alternative companies.
 const questions = [
-  ["Gratis","Kadınların indirim günlerinde birbirleriyle fiziksel mücadeleye girdiği mor şirket","Getir","Mavi","ŞOK"],
-  ["Getir","Mor renkli, bir dönem dünyayı fethetmeye çıkan kurye şirketi","Gratis","Martı","Migros"],
-  ["Sahibinden","Türkiye'nin en büyük ikinci el hayal kırıklığı platformu, sarı site","Pegasus","ŞOK","Turkcell"],
-  ["ŞOK","İsmini kasada toplam tutarı gören müşterilerinden alan sarı market","Migros","BİM","A101"],
-  ["A101","Perşembe günleri peynirin yanında tekne satan açık mavi market","BİM","ŞOK","Migros"],
-  ["Migros","Ekonomik durumuna göre M sayısı değişen turuncu market","A101","ŞOK","BİM"],
-  ["Sabancı","Türkiye'deki her şeyin sonunda iki harfi bulunan holding","Koç Holding","Ağaoğlu","Arçelik"],
-  ["Koç Holding","Arabandan buzdolabına, benzininden banka hesabına kadar hayatına dahil olan boynuzlu holding","Sabancı","Ağaoğlu","Opet"],
-  ["Pegasus","Valizini senden daha değerli gören sarı hava yolu şirketi","Sahibinden","Martı","Turkcell"],
-  ["Turkcell","Müşteri sadakatini fiyat artışıyla ödüllendiren sarı antenli şirket","ŞOK","Pegasus","Sahibinden"],
-  ["Arçelik","Kendi ürettiği robotu bile evlendiren beyaz eşya şirketi","MediaMarkt","IKEA","Koç Holding"],
-  ["Mavi","İsmi bir renk, sattığı ürünlerin yarısı da o renk olan tekstil şirketi","Decathlon","Gratis","A101"],
-  ["Akbank","Adı beyaz, kendi kırmızı olan banka","MediaMarkt","Sabancı","Koç Holding"],
-  ["Opet","Türkiye'nin akaryakıt da satan en büyük umumi tuvalet zinciri","Migros","Koç Holding","IKEA"],
-  ["IKEA","Mobilya satan ama bizim köfte yediğimiz şirket","Migros","A101","Decathlon"],
-  ["MediaMarkt","Teknolojik ürünlerden çok ek garanti satmaya çalışan kırmızı şirket","Arçelik","Turkcell","Akbank"],
-  ["Ağaoğlu","İstanbul'un yarısını inşa edip diğer yarısına reklamını veren şirket","Koç Holding","Sabancı","Sahibinden"],
-  ["Martı","Taksicilerle mücadele etmek için kurulmuş gibi duran yeşil kuşlu şirket","Pegasus","Getir","Sahibinden"],
-  ["Decathlon","Hayatında kamp yapmamış insanlara çadır ve katlanır sandalye satan mavi şirket","Mavi","IKEA","A101"],
-  ["BİM","Raf masrafından kaçınıp ürünleri kolisiyle sergileyen milyar dolarlık şirket","ŞOK","A101","Migros"]
+  ["Gratis","Kadınların indirim günlerinde birbirleriyle fiziksel mücadeleye girdiği mor şirket","Watsons","Rossmann","Eve"],
+  ["Getir","Mor renkli, bir dönem dünyayı fethetmeye çıkan kurye şirketi","Yemeksepeti","Trendyol Go","Banabi"],
+  ["Sahibinden","Türkiye'nin en büyük ikinci el hayal kırıklığı platformu, sarı site","letgo","arabam.com","Dolap"],
+  ["ŞOK","İsmini kasada toplam tutarı gören müşterilerinden alan sarı market","Happy Center","Seç Market","File"],
+  ["A101","Perşembe günleri peynirin yanında tekne satan açık mavi market","BİM","ŞOK","CarrefourSA"],
+  ["Migros","Ekonomik durumuna göre M sayısı değişen turuncu market","Metro","Macrocenter","Mopaş"],
+  ["Sabancı","Türkiye'deki her şeyin sonunda iki harfi bulunan holding","Eczacıbaşı","Doğuş Holding","Zorlu Holding"],
+  ["Koç Holding","Arabandan buzdolabına, benzininden banka hesabına kadar hayatına dahil olan boynuzlu holding","Sabancı Holding","Doğuş Holding","Anadolu Grubu"],
+  ["Pegasus","Valizini senden daha değerli gören sarı hava yolu şirketi","SunExpress","AJet","Corendon Airlines"],
+  ["Turkcell","Müşteri sadakatini fiyat artışıyla ödüllendiren sarı antenli şirket","Türk Telekom","Vodafone","TurkNet"],
+  ["Arçelik","Kendi ürettiği robotu bile evlendiren beyaz eşya şirketi","Beko","Vestel","Bosch"],
+  ["Mavi","İsmi bir renk, sattığı ürünlerin yarısı da o renk olan tekstil şirketi","Colin’s","LTB","Koton"],
+  ["Akbank","Adı beyaz, kendi kırmızı olan banka","Ziraat Bankası","Albaraka Türk","Alternatif Bank"],
+  ["Opet","Türkiye'nin akaryakıt da satan en büyük umumi tuvalet zinciri","Shell","Petrol Ofisi","TotalEnergies"],
+  ["IKEA","Mobilya satan ama bizim köfte yediğimiz şirket","JYSK","Koçtaş","Vivense"],
+  ["MediaMarkt","Teknolojik ürünlerden çok ek garanti satmaya çalışan kırmızı şirket","Teknosa","Vatan Bilgisayar","Bimeks"],
+  ["Ağaoğlu","İstanbul'un yarısını inşa edip diğer yarısına reklamını veren şirket","Sinpaş","Nef","Avrupa Konutları"],
+  ["Martı","Taksicilerle mücadele etmek için kurulmuş gibi duran yeşil kuşlu şirket","BiTaksi","Uber","BinBin"],
+  ["Decathlon","Hayatında kamp yapmamış insanlara çadır ve katlanır sandalye satan mavi şirket","Intersport","Sportive","SPX"],
+  ["BİM","Raf masrafından kaçınıp ürünleri kolisiyle sergileyen milyar dolarlık şirket","Migros","CarrefourSA","Macrocenter"]
 ];
 const el = id => document.getElementById(id);
 function shuffle(items){
