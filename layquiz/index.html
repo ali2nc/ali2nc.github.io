@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LayQuiz — 20 soruluk genel kültür testi</title>
+<meta name="description" content="Uzaydan futbola, edebiyattan müziğe 20 soruda genel kültürünü test et. Her doğru cevap 5 puan.">
+<link rel="canonical" href="https://ali2nc.com/layquiz/">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f5ed radial-gradient(#e1e0d7 .9px,transparent 1px) center/18px 18px;color:#211d36;font:16px system-ui,sans-serif}
+main{width:min(640px,92%);margin:clamp(18px,6vh,74px) auto}
+header,.row,.ad{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{margin:0 3px 22px}
+.logo{font-size:31px;font-weight:950;letter-spacing:-2px;display:flex;align-items:center}
+.logo span{color:#623ae6}
+.logo:before{content:"?";display:grid;place-items:center;width:37px;height:37px;border-radius:12px;background:#ffdc59;border:2px solid;transform:rotate(-10deg);margin-right:10px;font:bold 28px system-ui}
+a{color:inherit}
+header a{font-weight:650;text-decoration:none;font-size:14px}
+section,.ad{border:2px solid #211d36;border-radius:26px;background:white;box-shadow:4px 5px #211d36;padding:clamp(18px,5vw,38px)}
+.row{font-size:14px;font-weight:750}
+#points{background:#ffeb9b;border-radius:20px;padding:6px 13px}
+#track{display:flex;gap:4px;margin:16px 0 32px}
+i{height:7px;flex:1;background:#eceaf2;border-radius:5px}
+.current{background:#673df4}
+.right{background:#168657}
+.miss{background:#de495f}
+small{color:#6036d5;font-weight:800;letter-spacing:1.6px}
+h1{margin:9px 0 25px;font-size:clamp(23px,4.6vw,32px);line-height:1.23;letter-spacing:-.8px;outline:none;text-wrap:balance}
+#choices{display:grid;gap:11px}
+button{cursor:pointer;border:1.5px solid #dcd9e9;color:inherit;font:650 17px system-ui;background:#fff;display:flex;align-items:center;gap:15px;padding:11px 15px;border-radius:15px;text-align:left;min-height:55px}
+button b{background:#f1eff9;display:grid;place-items:center;border-radius:9px;width:33px;height:33px;flex:none;font-size:15px}
+@media(hover:hover){#choices button:enabled:hover{background:#f6f3ff;border-color:#623ae6}}
+button:disabled{cursor:default;opacity:1}
+button.good{border-color:#168657;background:#e3faed;color:#095839}
+button.bad{border-color:#d84857;background:#fff0f1;color:#a12336}
+.good b,.bad b{background:white}
+#feedback{font-weight:650;font-size:15px;margin:18px 0 0}
+#feedback:empty{margin:0}
+.action{margin-top:20px;background:#6036df;color:white;border:none;width:100%;justify-content:center}
+.action:hover{background:#4926b8}
+.action:disabled{background:#eeedf5;color:#726e84}
+#result{text-align:center}
+#score{font-size:72px;font-weight:950;letter-spacing:-4px;color:#6036df}
+#score span{font-size:22px;letter-spacing:0;color:#645e78}
+#result h1{margin-bottom:10px}
+p{line-height:1.5;margin:8px 0}
+.ad{margin-top:24px;background:#24203f;color:white;text-decoration:none;padding:20px;justify-content:flex-start}
+.ad img{border-radius:20%;width:clamp(60px,15vw,86px);height:auto}
+.ad strong{display:block;font-size:23px}
+.ad span{font-size:14px;line-height:1.5}
+.ad b{display:block;color:#ffdf60;margin-top:5px}
+footer{text-align:center;font-size:12px;color:#625d72;margin:25px 0}
+[hidden]{display:none}
+@media(max-width:480px){header{margin-bottom:15px}#track{margin:13px 0 21px}h1{margin-bottom:19px}button{padding:9px 12px;font-size:16px}.ad{padding:15px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="logo">Lay<span>Quiz</span></div><a href="/">ali2nc.com ↗</a></header>
+<section id="game">
+<div class="row"><span id="count"></span><span id="points"></span></div>
+<div id="track" aria-hidden="true"></div>
+<small id="topic"></small>
+<h1 id="question" tabindex="-1"></h1>
+<div id="choices"></div>
+<p role="status" id="feedback"></p>
+<button class="action" id="next" disabled>Sonraki soru →</button>
+<noscript>Teste başlamak için JavaScript’i etkinleştir.</noscript>
+</section>
+<div id="finish" hidden>
+<section id="result">
+<small>TEST SONUCUN</small>
+<div id="score"><span id="value" style="font:inherit;color:inherit;letter-spacing:inherit"></span><span> / 100</span></div>
+<h1 id="title" tabindex="-1"></h1>
+<p id="stats"></p>
+<button class="action" id="again">Tekrar oyna ↻</button>
+</section>
+<a class="ad" href="https://apps.apple.com/app/triblox/id6755495696" target="_blank" rel="noopener noreferrer">
+<img width="86" height="86" alt="" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAASABIAAD/4QBMRXhpZgAATU0AKgAAAAgAAYdpAAQAAAABAAAAGgAAAAAAA6ABAAMAAAABAAEAAKACAAQAAAABAAAAoKADAAQAAAABAAAAoAAAAAD/7QA4UGhvdG9zaG9wIDMuMAA4QklNBAQAAAAAAAA4QklNBCUAAAAAABDUHYzZjwCyBOmACZjs+EJ+/8AAEQgAoACgAwEiAAIRAQMRAf/EAB8AAAEFAQEBAQEBAAAAAAAAAAABAgMEBQYHCAkKC//EALUQAAIBAwMCBAMFBQQEAAABfQECAwAEEQUSITFBBhNRYQcicRQygZGhCCNCscEVUtHwJDNicoIJChYXGBkaJSYnKCkqNDU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6g4SFhoeIiYqSk5SVlpeYmZqio6Slpqeoqaqys7S1tre4ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/bAEMAAQEBAQEBAgEBAgMCAgIDBAMDAwMEBAQEBAQEBAUEBAQEBAQFBQUFBQUFBQYGBgYGBggICAgICAgICAgICAgICP/bAEMBAQEBAgICBAICBAkGBQYJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCQkJCf/dAAQACv/aAAwDAQACEQMRAD8A/F+kwKfsNLsNf9IB/D31YZRT9pHSgBsUC+rDKKeUNJtNAvq4wAYowPSpNrUbWNA/qyIyPTrRgdakKt0pNrUCeGI9q9cUbV61JtNG056U7i+rDDikCrUmw+lLtPTFIX1ZkeAKOKl2n0pNp6YoH9WI8CjAqTHtSBTQH1cZgUYAp+0+lLjHagPqx//Q/GjBpKm/A0dBxX/R37Q/j/6oQ4pcdqmxnikwDR7QPqpFjFGCanr9V/2LP2Lfhp49+GJ+PPx2W51Cxvrqaz0XRrWZrYTm2wtxeXlxH+8WFJD5cccZVmYMSwUV8pxpxxgcgwDzDMG+W6SSV229klpro3q0rJts+68N/C7NuK83p5LktPnqzvu7JJbtvol3PyhwaNpr+hxv2Q/2UiePAsA/7ftS/wDkmj/hkL9lM8HwNB/4Hal/8k1+If8AE1/D/wDz4q/+Aw/+WH9j/wDFNXjv/n9h/wDwOf8A8rP549pFJiv6HD+yF+ymP+ZGg/8AA7Uv/kmvkj9rb9kL4V+Fvh1c/Ej4UWU2jz6YPMubTz5bi3khAJdl88vLG6AZ4YqemATmvXyL6TXD+OxcMJyVIObSTko8t3te0m162t3sj53iz9nvx5lWX1cx/dVVTTk4wnJyaSu7KUIptJbJ3eyTeh+TeOM0YNTKyuoZDkEZBHII9aMDvX9Buofw/wDVSHGKTFWMUmBS9oH1QhwaCCOtT96MetP2gfVCDBzijaTU2M0YpOoH1QgoqYDml2g9KftA+qH/0fx02g80bAe9SAD1oxxmv+jG7P5o+qEYQUu0dc1Jtz3FBX3ouwWEI9gPNf0I/sgg/wDDJvgYHoE1H/05T1/PltNf0Hfsgj/jFDwOP9jUf/TlPX80fSnf/GP0f+vsf/SKh/d/7O+hy8e1H/04qf8ApUD6CIxzRz2pTSA8+lfwKf7dMMdzXhX7TgH/AAoPxVj/AKB83/oBr3fGTXhH7T2P+FB+Kv8AsHzf+gGvSyb/AHyl/ij+aPNzqP8AsVb/AAy/Jn8vXgbxU1nGml6gxMBACOf4D6f7v8q9mULjIOc18w6WhIU+wr2Tw1q7xRrZ3Ryn8Lf3fb6V/r452Z/ykZK24KEjuyM0m0U/HvShc1Vz6H6mR7fek2CptvvSbfencX1Qj2gUBcVJtz0pdh6UXYfVCLYKXHvT9h60bTSuS8Gf/9L8f6Kl2n2pCmOmK/6KvaH4p/Z7IsA0fhUpT0pdg9KXtBfUCKv6B/2RSD+yl4Ix/d1D/wBOM1fz+7eelfob+yJ+074i8GaEvwhl0C/8RW0c0tzaLpsT3FxAshDTq0Masxi3fPuA+Uk5yDkfhP0ieH8TmPD3+zK7pTU3ql7qjJPfte/omf1j9C/i3Lsg42hWzOfJCpTlTUnspScWr9k7Wvsm1ey1P13PrQBmvm//AIaRtuh8JeIAf+wfd/8Axmkb9pK1HH/CJeIP/Bfd/wDxmv8AOj21L+eP/gS/zP8AbT/WLLv+gmn/AOBx/wAz6Srwr9pzn4BeKj/1D5v/AEA1gH9pO1H3vCfiD/wX3f8A8Yr4B/bh/bJ1O68HT/CnQNC1HSpNWjKS3F/bzW48ojD+X5qoZGIJHyjAzknIAr7DgTIa+a5tQwmDalJyT+JaJO7e+yR8B4o+LHD/AA9kGKzTH4qPLGErKMlKUpNNRilG7vJ2S2S3bSTa/G3R4sotehafFwK6H4RfBH4s/F+6nsfhX4a1HxA9moe4+w28kywqeFMrqNkee24jPbNfSdn+xD+1tH8r/DvWx/27/wD16/0sznxDyHL67w2Px1KlPflnUhF/dJpn/MthMZhMNaFerGL85JfmeDadO4QQv07E9q2xkjNe/wAH7Fv7WCdfh9rX/gOf8a1o/wBjb9qtRz8P9a/8Bz/jXmrxe4U/6GmH/wDB1P8A+SPoqefZW1/vMP8AwOP+Z82Ud66fxV4N8V+BNZk8OeNdMutJ1CLBe3u4nhkAPQ7XAJB7EcHsa5wr6CvvMJjqWIpRrUJKUZK6aaaafVNaNeaPcpYeFSKnTd0+q2I6Kk2n0pdo9K6Odmn1IhwO1GO9Sbc9BShPajnYvqJ//9P8i9ufWjZmptppNrV/0O+0R8a8vZFsxSY4qbaaUr/nFPnQnlxFs55r9RP2etQ/4Q79nqysvDSmzuvElxc3Gp3UZ2y3EUMvkW9qXGGEMYVnKA4ZmJPSvzAxziv0t+EH/JEvDIH928/9K5K/z/8A2kebYjD8AUqdCbiqmIpxlb7UeSpKz8uaKfqkf31+zd4YweK8RfaYumpunRqSjdXtJSgk15pN27XO88yT+8fzNJ5sg43H8zUROaQEHmv8JUtD/oIsiUyyddx/M14r+0Xp8HiH4M6vp+pDzY4IzcRbvmKSxglXTPKnscdRkHg17Nk446V5N8cOPhPrmP8An1k/9BNfeeFuNrYbiTAYjDycZxq02mt0+ZHx3iHkuEzDIcbgsdTU6c6U1KLV004vofpT8INI0v4Z/s9+DfhP4JhFhpsGk2l5eCL5WvdQu4EuLm7uGGDIzM+1N2diKqjAFdD5jj+I/nWZ4c/5Ezw9/wBgbTf/AEhhrQ3AE4r4HjzO8VmOd4vG42bnUnUm23u25M/85nPszr4vF1K+IlzSbY/zZD0Y/nS+Y+3G4/mahBp2fl5r5Rs8mx8Gf8FFII5vhDZ+Lboedc6POoiZuWEckiJJGHPIU7s7emQD61+Rtle22o2qXlq25G/MHuCOxFfr1/wUOG79nm7x/wA9ov8A0fFX4beG7+fTpPk5RvvL/Ue9f75/syc0r1vDytSrTbjTxNSMU38MXClKy7LmlJ27tvqf3p9F3H1Z5JUpVHeMakkvL3YvTyu2/mz1sLml2EHtTYJIriITRHIP6VPX+ifOj+sI4K5EF96XYKko2im5ov6j5H//1PyY24pQpNSbRRtFf9CHtPMt4FMiK8UmKnx70Y96ftRPAEODX6S/CLP/AApTwzj+7d/+lclfnBtr9DPgtrFjqPwh0bT7Zw02nvcxTLnlWadpV491cEV/n5+0kpTqcB4eUFdRxMG/Jezqq7+bS9Wj+9/2cUIUvEGak7N4eol5+9Tf5Jv5HpOCeTzSY9aXODmjcetf4b2Z/uuNIxXlHxwH/FqNcz/z6yf+gmvVzzXjfx/1Sy0z4UawL1xGZbeRVBPUlT/XA+pFfb+G1CdXiLA06au3Vp6L/Ej5vjOvTpZPi6tWSUY06jbeiSUW22+iS1Z+onhok+DPD2f+gNp3/pFDV88nIrkvhl4j0jxf8L/C/iLQZluLW40aw2spBwUtY43U46MroykdiDXZ7SCa/NuKcPOlmmJpVYtSVSaae6ak7p+h/wCb/mEJRxE4yVmm/wAyHFHanlWx0poU+leFc5D4X/4KELu/Z9uh/wBNov8A0fDX4Y6dD0r9vv8AgoZremWvwWOiTSgXNzPEqJnknzUfp/uox+gr8WtPgwozX+837MijUh4fYiUlZSxNRrzXs6K0+aa9Uz/QD6KGBlLIqs2tHVlb/wABgdPpbtB9D1FdOgDDI5Fc9ax8Ct6DI+XtX+inP0P7JwmD0sTbeeKdgU4KTyKdsOaftD044I//1fyl285zQVJ6mptn+f8AJpNh9K/6A/aH2P1HyItvrRtqbYaTaeuKftBPA+RFt9a+5v2Uf2RfGfxp0O++JN34kbwZ4Zs7j7It6kJubi8ulUO0FpalkR/LVgZJHYKm4AZOQPh7YfSv3p/ZRkdf2VfBVoDiMf2lJt7bnv5AzY9SFAJ9hX4n4/55LC8PulGEZKrJQalFTVmnL4ZJxfw6XTS33R+6fRy4KeacU0YKtOl7NOfNTk4T00tGUbON77p7XPNG/Yu0/wDh+Juv/jYWX/x6mD9i2w6f8LM17/wAs/8A49X2FS4r/Pt5Nl6/5haP/gml/wDIH+qn9i4j/oPxX/hTX/8Alh8ff8MX6eOnxL17/wAALP8A+PV8Gfts/sh+N/A3hEfEDRPF0/ibRrZ1F1aXVsttcQjnE2YneOZF/iyQV6gEZI/bTFeE/tNwxy/AXxTHKoYGwm4P/XNq+x8PsfQyjOKGOw2FpKSktqVNOzetmoJp9mmmfAeKXhcuI8gxOUYzH4nlnF74itJXSduaMpuMo3teMk012dmvgH9kr9n34m+FPhPY+PfGPji68K6bryG60jRbW2S8uZoWbb9tkE0kcdpDKQTGAS0gG7aBgn6f/wCEb1IHj4h63/4AWf8A8frRN3PPoWhJM+4QaNpkEYP8McdjCqIPYCqw4r+wM68C+E86xU8zzbLqNStUd3J0qbb9W43k7buTbf3Jf8KfiJ4z5hj85r16NKnCPM0l7Om3o7Xk3FtvuyD/AIRvUs5PxC1v8LCz/wDj9IfDeoEYPxC1v/wX2Z/9r1PkjGaQe9eU/oxcA/8AQpof+Cqf/wAifFrxOzTtT/8ABVL/AORPzJ/a7+HHjbw74gsdf1zxKfE2mXhdbZ3iFtJA4wWjktlLICw5Eisd2MHGAK+W7O2PAr9CP26Ix/wq+znUYdLoFWHUcoePyr88PDGrJqUQgnws6jn0Yeo/qK/oHhzh/B5Xl1HBZfTjTpRVlGMVGK1e0YpJd9Fuf63fQ642rcQcLxli4RjOnOUFyxUU0knflVkn72tkk99zrbaE4ArUSPApsMdXVUivV50f2th8ushiqelP2elSbe9LtNT7Q7o4E//W/LLbkUeWamwaNp6mv9+vaH679TIdhpNhqbbntRjtT9oJ4Mh2H0r93/2VDn9l7wYP9nUP/ThNX4T45r92f2VcD9mLwaB/dv8A/wBOE1fz99I+V8kpL/p6v/SZn9LfRSw/LxS3/wBO5/nE92ooor+K2j/SWwua8M/aX5+A/icf9OE3/oBr3KvDf2lj/wAWK8TZ/wCfGX/0A125Sv8Aa6X+Jfmjlx0f3E15P8jyOEk6NpHH/MLsP/SOKjNJbPnRNJx/0DLD/wBI4qUHJr/S/DL91H0R/wCc5nv+/V1/el+bDJPegMc0p6Y60DpmuhLQ8ls+Mv24R5nwwtVH/P0P/Za/LjT45IZFkiJDA5BHY1+p/wC2um/4b2aetz/8TX5l2trgCvcjO1GmvJ/mz/Yn6AmD9pwdVl/0/n/6TTPR9F1Jb6IJL8soHI7H3H9RXRqMdK88sonjYOvBHQiu9sp/tCYfhh+tc7mj/SPLIucOWe5bAJowalwe5pcCp9oeysEf/9f8v9npSFPrVoqaME9K/wB7lNH9FfVSrtPqaAgxirZUg4pNpo50S8IVNvpX3j+zh+1xoPws8Dj4ffEGKU2VnPJLZ3MQLCNJm3zRyKMtgPl1YDuQcDBr4X2j0ppjBFfO8VcL4TOcG8FjL8rd01o011Xnv0e59LwbxPjchzCGZYC3PG6tJNxae6aTTt6NPzP2A/4bq/Z3PTVh+lKP26f2eGP/ACFRX4aa94USNze2KjaeWUdvce1cyumkV+SL6N+Tv/l/U/8AJf8A5E/VMV9M3iWjN055fQ/8q6/+VD98h+3T+zz31UfpXyl+1H+2x4P8YeBrvwL8OWa5e/QxSS4O1VYbWJYgAkAnaq555J4wfzA/sw+lPXTiDxXp5N9H/JsJioYmU5z5WnZtWbW17RT+Vz5/iL6YHFGOwNXBUcNSpOaceeKm5JNWfLzTaTts2nbda2a+9Phl+15oFr4R0/QvHEEovNPgS2MyYKypEoSJvZtgAYHHIyOvHo4/a5+FvUCfH/AP/iq/Mr+z89qBp3oK/eIOilZwX3v/ADP8auJ/2fnCuZY+rj4VKtL2jcnGLjypvV2vFtLyu7dNND9Mv+GufhaDwJ//ABz/AOKpf+Guvhgeizf+Of41+Zn9m+1TJpo6Yq+ej/z7X3v/ADPEj+zg4Xf/ADFV/vh/8ge9fHz43L8V5oNM0qIxWVuSQDk5OQSScDJOB2wAMc5JrwG2tMYrTh0/B4Fa0NkR2qK2I5rWVktkj+yvCPwWy3hHKYZPlUXyJttyd5Sk923ZK+iWiWiRVt7fjkVuW8RXBA5qSG0wP8/4VoxwVyuoz9vwuW2HxfN1qUJzmnrH3qYL9KnnPahg9NT/0PzNKDrRtAqfZzkGjb3zX+8amz+svqhDik2kdDVnbjpRt4zij2jIeEKwX1owfWrGwelGwelP2hLwnkUzHnrXOXuixh/NgXCnqPT6e1dcUFNKCrVZnFisqhVVpI4X+zx0Ao+wYHArr5LNR8yCovs/aqVY8l5Cl0OXWx9qeLD2rpRb5OMU4WozzTdUayRdjnP7PFSCwA610ItgO1P8j1pOqbQyVdjDSzAq2tqBWqIQDipPKAFT7U6oZUl0M9IcdBU4jPYVa2j/AD/+qlCj0qHUOuGBSK4THWnbAOlWNg7Cl247Ue0OhYQ//9k=">
+<span><strong>Triblox</strong>Blokları yerleştir, satırları tamamla ve kendi rekorunu kır.<b>App Store’da gör ↗</b></span>
+</a>
+</div>
+<footer>Ziyaret sayısı Google Analytics ile ölçülür.</footer>
+</main>
+<iframe hidden title="Ziyaret ölçümü" src="./visits.html" referrerpolicy="no-referrer"></iframe>
+<script>
+// Each row contains the topic, question, correct answer and three alternatives.
+const questions = [
+["Uzay","Güneş Sistemi’nde kendi ekseni etrafındaki dönüşü bir yılından uzun süren gezegen hangisidir?","Venüs","Mars","Jüpiter","Neptün"],
+["Coğrafya","İstanbul’dan yola çıkıp Boğaz’ı kuzeye doğru geçen bir gemi hangi denize ulaşır?","Karadeniz","Ege Denizi","Akdeniz","Marmara Denizi"],
+["Futbol","Bir oyuncu tek maçta üç gol attığında hangi terim kullanılır?","Hat-trick","Röveşata","Averaj","Panenka"],
+["Müzik","Standart bir piyanoda toplam kaç tuş vardır?","88","72","84","96"],
+["Edebiyat","“Kürk Mantolu Madonna” romanının yazarı kimdir?","Sabahattin Ali","Yaşar Kemal","Orhan Kemal","Sait Faik Abasıyanık"],
+["Bilim","Ses, aşağıdaki ortamlardan hangisinde yayılamaz?","Boşluk","Su","Hava","Çelik"],
+["Sanat","“Yıldızlı Gece” tablosunu kim yaptı?","Vincent van Gogh","Claude Monet","Salvador Dalí","Pablo Picasso"],
+["Doğa","Hangisi yumurtlayarak çoğalan bir memelidir?","Ornitorenk","Koala","Su samuru","Kunduz"],
+["Tarih","Türkiye Cumhuriyeti hangi yıl ilan edildi?","1923","1919","1920","1922"],
+["Mantık","Bir koşu yarışında ikinci sıradaki kişiyi geçersen kaçıncı olursun?","İkinci","Birinci","Üçüncü","Dördüncü"],
+["Sinema","“Hababam Sınıfı” filminde Mahmut Hoca’yı kim canlandırdı?","Münir Özkul","Kemal Sunal","Şener Şen","Tarık Akan"],
+["Teknoloji","Bilgisayarların kullandığı ikili sayı sisteminde 1010, onluk sistemde kaça eşittir?","10","8","12","14"],
+["Coğrafya","Hangisinin Akdeniz’e kıyısı yoktur?","Portekiz","İspanya","Fransa","Fas"],
+["Kimya","Periyodik tabloda “Ag” hangi elementin simgesidir?","Gümüş","Altın","Argon","Alüminyum"],
+["Spor","Teniste sıfır puan hangi kelimeyle ifade edilir?","Love","Ace","Deuce","Let"],
+["Dil","“Sana dün aldığım kitabı getirdim.” cümlesinde yüklem hangisidir?","Getirdim","Aldığım","Kitabı","Sana"],
+["Mimari","Mimar Sinan’ın “ustalık eserim” dediği Selimiye Camii hangi şehirdedir?","Edirne","İstanbul","Bursa","Konya"],
+["Matematik","Bir ürünün fiyatı önce %20 artıp sonra yeni fiyatı üzerinden %20 düşerse ilk fiyata göre ne olur?","%4 azalır","Aynı kalır","%4 artar","%2 azalır"],
+["Mitoloji","Yunan mitolojisinde babasıyla birlikte yaptığı kanatlarla Güneş’e fazla yaklaşan kimdir?","İkarus","Orpheus","Hermes","Perseus"],
+["Coğrafya","Hem Ekvator’un hem de başlangıç meridyeninin üzerinden geçtiği kıta hangisidir?","Afrika","Güney Amerika","Asya","Avrupa"]
+];
+const el = id => document.getElementById(id);
+let answers = [];
+const points = () => answers.filter(Boolean).length * 5;
+function drawTrack(){
+  el('track').replaceChildren(...questions.map((_,i)=>{
+    const bar = document.createElement('i');
+    bar.className = i < answers.length ? (answers[i] ? 'right' : 'miss') : '';
+    return bar;
+  }));
+  el('points').textContent = points() + ' puan';
+}
+function showQuestion(){
+  const index = answers.length;
+  const [topic, prompt, correct, ...options] = questions[index];
+  options.splice(Math.floor(Math.random()*4),0,correct);
+  el('count').textContent = 'Soru ' + (index+1) + ' / ' + questions.length;
+  drawTrack();
+  el('track').children[index].className = 'current';
+  el('topic').textContent = topic.toLocaleUpperCase('tr');
+  el('question').textContent = prompt;
+  el('feedback').textContent = '';
+  el('next').disabled = true;
+  el('next').textContent = index === questions.length-1 ? 'Sonucumu gör →' : 'Sonraki soru →';
+  el('choices').replaceChildren(...options.map((option,i)=>{
+    const button = document.createElement('button');
+    const badge = document.createElement('b');
+    badge.textContent = 'ABCD'[i];
+    button.append(badge,option);
+    button.onclick = ()=>{
+      if(answers.length !== index) return;
+      const ok = option === correct;
+      answers.push(ok);
+      for(const [j,choice] of Array.from(el('choices').children).entries()){
+        choice.disabled = true;
+        if(options[j] === correct) choice.className = 'good';
+        else if(j === i) choice.className = 'bad';
+      }
+      drawTrack();
+      el('feedback').textContent = ok ? '✓ Doğru! +5 puan' : 'Yanlış. Doğru cevap '+correct+'.';
+      el('next').disabled = false;
+      el('next').focus({preventScroll:true});
+      el('next').scrollIntoView({block:'nearest'});
+    };
+    return button;
+  }));
+}
+function focusHeading(id){
+  el(id).focus({preventScroll:true});
+  window.scrollTo(0,0);
+}
+el('next').onclick = ()=>{
+  if(answers.length < questions.length){
+    showQuestion();
+    focusHeading('question');
+    return;
+  }
+  const score = points();
+  el('game').hidden = true;
+  el('finish').hidden = false;
+  el('value').textContent = score;
+  el('title').textContent = score === 100 ? 'Kusursuz tur!' :
+    score >= 85 ? 'Bilgi ustasısın!' : score >= 65 ? 'Güçlü bir performans!' :
+    score >= 45 ? 'İyi gidiyorsun!' : 'Bir tur daha deneyelim mi?';
+  el('stats').textContent = score/5 + ' doğru · ' + (questions.length-score/5) + ' yanlış';
+  focusHeading('title');
+};
+el('again').onclick = ()=>{
+  answers = [];
+  el('finish').hidden = true;
+  el('game').hidden = false;
+  showQuestion();
+  focusHeading('question');
+};
+showQuestion();
+</script>
+</body>
+</html>
