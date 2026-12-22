@@ -109,6 +109,12 @@ const questions = [
 ["Coğrafya","Hem Ekvator’un hem de başlangıç meridyeninin üzerinden geçtiği kıta hangisidir?","Afrika","Güney Amerika","Asya","Avrupa"]
 ];
 const el = id => document.getElementById(id);
+function shuffle(items){
+  for(let i=items.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [items[i],items[j]] = [items[j],items[i]];
+  }
+}
 let answers = [];
 const points = () => answers.filter(Boolean).length * 5;
 function drawTrack(){
@@ -122,7 +128,8 @@ function drawTrack(){
 function showQuestion(){
   const index = answers.length;
   const [topic, prompt, correct, ...options] = questions[index];
-  options.splice(Math.floor(Math.random()*4),0,correct);
+  options.push(correct);
+  shuffle(options);
   el('count').textContent = 'Soru ' + (index+1) + ' / ' + questions.length;
   drawTrack();
   el('track').children[index].className = 'current';
@@ -174,14 +181,18 @@ el('next').onclick = ()=>{
   el('stats').textContent = score/5 + ' doğru · ' + (questions.length-score/5) + ' yanlış';
   focusHeading('title');
 };
-el('again').onclick = ()=>{
+function startRound(){
+  shuffle(questions);
   answers = [];
   el('finish').hidden = true;
   el('game').hidden = false;
   showQuestion();
+}
+el('again').onclick = ()=>{
+  startRound();
   focusHeading('question');
 };
-showQuestion();
+startRound();
 </script>
 </body>
 </html>
