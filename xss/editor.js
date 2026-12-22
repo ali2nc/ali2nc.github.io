@@ -138,7 +138,7 @@ function draw() {
   $('amount').textContent='%'+pad;
   $('pad').style.setProperty('--p',((pad-2)/22*100)+'%');
   const palette=palettes[fields.background.value] || ['Özel',custom.value];
-  const options={ratio:fields.ratio.value,pad,palette};
+  const options={theme:fields.theme.value,ratio:fields.ratio.value,pad,palette};
   for (const key of ['date','stats','media','shadow','logo']) options[key]=$(key).checked;
   try {
     render(canvas,current,options);
@@ -249,5 +249,13 @@ $('clipboard').onclick=async()=>{
   } catch { notify('Kopyalanamadı. PNG olarak indirebilirsin.') }
 };
 $('help').onclick=()=>$('guide').showModal();
+$('appearance').onclick=()=>{
+  const dark=document.documentElement.classList.toggle('night');
+  const label=dark ? 'Açık arayüze geç' : 'Koyu arayüze geç';
+  $('appearance').title=label;
+  $('appearance').setAttribute('aria-label',label);
+  $('appearance').querySelector('use').setAttribute('href',dark?'#sun':'#moon');
+};
+if (matchMedia('(prefers-color-scheme: dark)').matches) $('appearance').click();
 if (matchMedia('(max-width:580px)').matches) linkField.placeholder='X bağlantısını yapıştır';
 draw();

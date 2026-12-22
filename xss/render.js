@@ -173,7 +173,9 @@ let backgroundCache;
 function render(canvas,post,options) {
   const c=canvas.getContext('2d');
   const width=560, inset=28, inside=width-inset*2;
-  const ink='#11151d', muted='#5c6878', line='#17244325';
+  const dark=options.theme==='dark', glass=options.theme==='glass';
+  const ink=dark?'#f5f6f8':'#11151d', muted=dark?'#a8b4c3':'#5c6878';
+  const line=dark?'#333c46':'#17244325';
   const images=options.media ? post.images : [];
   const mediaH=mediaHeight(images,inside);
   const showDate=options.date && post.date;
@@ -218,10 +220,10 @@ function render(canvas,post,options) {
     const unit=outputWidth/w*scale;
     c.shadowColor='#0b153545'; c.shadowBlur=unit*34; c.shadowOffsetY=unit*15;
   }
-  box(c,0,0,width,height,24,'#fff');
+  box(c,0,0,width,height,24,dark?'#14191f':glass?'rgba(255,255,255,.72)':'#fff');
   c.restore();
-  c.strokeStyle='#0000000e';
-  c.lineWidth=1; c.stroke();
+  c.strokeStyle=glass?'#ffffffdc':dark?'#ffffff19':'#0000000e';
+  c.lineWidth=glass?2:1; c.stroke();
   avatar(c,post,inset,28);
   setFont(c,20,700);
   const name=fitLabel(c,post.name,inside-140);
