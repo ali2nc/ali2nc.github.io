@@ -100,8 +100,11 @@
     </ol>
     <p>XSS gönderiyi yeniden çizer. Etkileşim sayıları gecikmeli olabilir. Saatler cihazının saat diliminde gösterilir.</p>
     <p>Gönderi numarası FxTwitter’a, gerekirse VxTwitter’a iletilir. Fotoğraflar X’in görsel sunucusundan alınır. PNG cihazında hazırlanır.</p>
+    <p>Ziyaret sayısını ölçmek için Google Analytics kullanılır. Gönderi bağlantısı ve içeriği Analytics’e iletilmez.</p>
   </dialog>
   <div id="toast" role="status"></div>
   <noscript>XSS için JavaScript’i etkinleştir.</noscript>
+  <!-- Keep automatic form and click measurement out of the editor. -->
+  <iframe hidden title="Ziyaret ölçümü" src="./visits.html" referrerpolicy="no-referrer"></iframe>
 </body>
 </html>

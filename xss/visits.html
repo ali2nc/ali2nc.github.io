@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>XSS</title>
+</head>
+<body>
+  <script>
+    // Only count visits from the editor. Never read its form fields or query string.
+    if (parent !== window && location.hostname === 'ali2nc.com' &&
+        /^\/xss\/(index\.html)?$/.test(parent.location.pathname)) {
+      const id = 'G-0TSNWB8G2P';
+      window.dataLayer = window.dataLayer || [];
+      const gtag = function () { window.dataLayer.push(arguments); };
+      gtag('js', new Date());
+      gtag('config', id, {
+        page_location: 'https://ali2nc.com/xss/',
+        page_title: 'XSS',
+        page_referrer: '',
+        send_page_view: true,
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + id;
+      document.head.append(tag);
+    }
+  </script>
+</body>
+</html>
