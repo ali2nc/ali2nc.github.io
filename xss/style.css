@@ -4,11 +4,6 @@
   --ink:#161b29; --sub:#646e82; --blue:#2762ed; --lift:0 2px 5px #18255106,0 6px 20px #18255103;
   font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 }
-:root.night {
-  color-scheme:dark;
-  --bg:#101217; --surface:#1a1d25; --line:#303542; --track:#3f4554; --tray:#11141c;
-  --ink:#f6f7ff; --sub:#a1a9bc; --blue:#83acff;
-}
 * { box-sizing:border-box }
 body,h1,h2,p,fieldset,legend { margin:0; padding:0; border:none }
 body { background:var(--bg); color:var(--ink); -webkit-font-smoothing:antialiased }
@@ -36,8 +31,7 @@ header { background:var(--surface); border-bottom:1px solid var(--line) }
 .by a { font-weight:600 }
 #help { margin-left:auto; color:var(--sub); font-size:13px }
 #help:hover,#paste:hover,.heading button:hover { color:var(--blue) }
-#appearance { border-radius:50%; width:36px; height:36px; margin-left:4px; border:1px solid var(--line) }
-#appearance:hover,.secondary:hover { background:var(--tray) }
+.secondary:hover { background:var(--tray) }
 main { display:grid; grid-template-columns:minmax(0,1fr) 352px; gap:30px; align-items:start; padding:36px 0 56px }
 .studio { min-width:0; position:sticky; top:20px }
 .panel,#source,.secondary,dialog { background:var(--surface); border:1px solid var(--line); box-shadow:var(--lift) }
@@ -52,7 +46,6 @@ main { display:grid; grid-template-columns:minmax(0,1fr) 352px; gap:30px; align-
 .primary:hover { color:white; background:#174fd8 }
 #feedback:not(:empty) { font-size:14px; margin:12px 6px; color:var(--sub) }
 #feedback.error:not(:empty) { color:#d63849 }
-.night #feedback.error:not(:empty) { color:#ff9299 }
 .preview {
   position:relative; display:grid; place-items:center; margin:22px 0 20px; border-radius:18px;
   grid-template-columns:minmax(0,1fr); background-color:var(--tray); overflow:hidden;
@@ -138,7 +131,6 @@ dialog p { margin-top:10px; color:var(--sub); font-size:13px }
 @media(max-width:580px){
   .by,#clipboard span,#create svg { display:none }
   #help { font-size:12px; gap:5px }
-  #appearance { margin-left:0 }
   #source { gap:4px; padding:6px 6px 6px 12px; border-radius:14px }
   #source>svg { width:18px; height:18px }
   #link { border:none; padding-left:5px }

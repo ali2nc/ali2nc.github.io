@@ -100,10 +100,11 @@ function imageCover(c,img,x,y,w,h,r) {
   c.restore();
 }
 
-function avatar(c,post,x,y) {
-  if (post.avatar) return imageCover(c,post.avatar,x,y,52,52,26);
+function avatar(c,post,x,y,size=52) {
+  if (post.avatar) return imageCover(c,post.avatar,x,y,size,size,size/2);
   c.save();
   c.translate(x,y);
+  c.scale(size/52,size/52);
   box(c,0,0,52,52,26,'#275deb');
   c.clip();
   if (post.sample) {
@@ -172,9 +173,7 @@ let backgroundCache;
 function render(canvas,post,options) {
   const c=canvas.getContext('2d');
   const width=560, inset=28, inside=width-inset*2;
-  const dark=options.theme==='dark', glass=options.theme==='glass';
-  const ink=dark?'#f5f6f8':'#11151d', muted=dark?'#a8b4c3':'#5c6878';
-  const line=dark?'#333c46':'#17244325';
+  const ink='#11151d', muted='#5c6878', line='#17244325';
   const images=options.media ? post.images : [];
   const mediaH=mediaHeight(images,inside);
   const showDate=options.date && post.date;
@@ -186,7 +185,9 @@ function render(canvas,post,options) {
   const quoted=quote ? wrap(c,quote.text,inside-34) : [];
   const quoteImages=quote && options.media ? quote.images : [];
   const qMediaH=mediaHeight(quoteImages,inside-32);
-  const qHeight=quote ? 52+quoted.length*24+(qMediaH ? qMediaH+12 : 0) : 0;
+  const qHeader=56, qTextHeight=quoted.length*24;
+  const qImageGap=qMediaH && qTextHeight ? 12 : 0;
+  const qHeight=quote ? qHeader+qTextHeight+qImageGap+qMediaH+16 : 0;
   const contentH=(lines.length ? 19+31*lines.length : 0)+(mediaH ? 16+mediaH : 0)+(quote ? 16+qHeight : 0);
   if (!contentH) throw Error('Gönderinin içeriği görünmüyor. Medyayı aç veya başka bir gönderi dene.');
   const height=28+52+contentH+(showDate ? 37 : 0)+(showStats ? 59 : 0)+25;
@@ -217,10 +218,10 @@ function render(canvas,post,options) {
     const unit=outputWidth/w*scale;
     c.shadowColor='#0b153545'; c.shadowBlur=unit*34; c.shadowOffsetY=unit*15;
   }
-  box(c,0,0,width,height,24,dark?'#14191f':glass?'rgba(255,255,255,.72)':'#fff');
+  box(c,0,0,width,height,24,'#fff');
   c.restore();
-  c.strokeStyle=glass?'#ffffffdc':dark?'#ffffff19':'#0000000e';
-  c.lineWidth=glass?2:1; c.stroke();
+  c.strokeStyle='#0000000e';
+  c.lineWidth=1; c.stroke();
   avatar(c,post,inset,28);
   setFont(c,20,700);
   const name=fitLabel(c,post.name,inside-140);
@@ -254,10 +255,18 @@ function render(canvas,post,options) {
   if (quote) {
     y+=16;
     box(c,inset,y,inside,qHeight,16); c.strokeStyle=line; c.lineWidth=1.5; c.stroke();
-    setFont(c,16,650);
-    write(c,fitLabel(c,quote.name+'   @'+quote.handle,inside-34),inset+16,y+26,16,ink,650);
-    quoted.forEach((str,i)=>write(c,str,inset+16,y+53+i*24,17,ink));
-    if (qMediaH) photos(c,quoteImages,inset+16,y+qHeight-qMediaH-16,inside-32,qMediaH);
+    const left=inset+16, nameX=left+42;
+    avatar(c,quote,left,y+14,32);
+    const handle='@'+quote.handle;
+    setFont(c,15);
+    const handleWidth=c.measureText(handle).width;
+    setFont(c,16,700);
+    const label=fitLabel(c,quote.name,inside-32-42-8-handleWidth);
+    const handleX=nameX+c.measureText(label).width+8;
+    write(c,label,nameX,y+36,16,ink,700);
+    write(c,handle,handleX,y+36,15,muted);
+    quoted.forEach((str,i)=>write(c,str,left,y+qHeader+18+i*24,17,ink));
+    if (qMediaH) photos(c,quoteImages,left,y+qHeader+qTextHeight+qImageGap,inside-32,qMediaH);
     y+=qHeight;
   }
   if (showDate) { y+=37; write(c,post.date,inset,y-3,16,muted) }

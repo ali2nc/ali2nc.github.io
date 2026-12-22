@@ -138,14 +138,15 @@ function draw() {
   $('amount').textContent='%'+pad;
   $('pad').style.setProperty('--p',((pad-2)/22*100)+'%');
   const palette=palettes[fields.background.value] || ['Özel',custom.value];
-  const options={theme:fields.theme.value,ratio:fields.ratio.value,pad,palette};
+  const options={ratio:fields.ratio.value,pad,palette};
   for (const key of ['date','stats','media','shadow','logo']) options[key]=$(key).checked;
   try {
     render(canvas,current,options);
     valid=true;
     canvas.hidden=false;
     canvas.classList.toggle('check',palette.length===1);
-    canvas.setAttribute('aria-label',current.name+' @'+current.handle+' — '+current.text);
+    canvas.setAttribute('aria-label',current.name+' @'+current.handle+' — '+current.text+
+      (current.quote ? ' · Alıntı: '+current.quote.name+' @'+current.quote.handle+' — '+current.quote.text : ''));
     $('size').textContent=canvas.width+' × '+canvas.height+' px';
     $('caption').textContent=current.sample ? 'Örnek gönderi' : '@'+current.handle;
     $('mediaRow').hidden=!(current.images.length || current.quote?.images.length);
@@ -231,7 +232,7 @@ function png() {
   return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob ? resolve(blob) : reject(Error('PNG')),'image/png'));
 }
 $('download').onclick=async()=>{
-  const filename='postshot-'+(current.id || 'ornek')+'.png';
+  const filename='XSS-'+(current.id || 'ornek')+'.png';
   try {
     const a=document.createElement('a');
     a.href=URL.createObjectURL(await png());
@@ -248,13 +249,5 @@ $('clipboard').onclick=async()=>{
   } catch { notify('Kopyalanamadı. PNG olarak indirebilirsin.') }
 };
 $('help').onclick=()=>$('guide').showModal();
-$('appearance').onclick=()=>{
-  const dark=document.documentElement.classList.toggle('night');
-  const label=dark ? 'Açık arayüze geç' : 'Koyu arayüze geç';
-  $('appearance').title=label;
-  $('appearance').setAttribute('aria-label',label);
-  $('appearance').querySelector('use').setAttribute('href',dark?'#sun':'#moon');
-};
-if (matchMedia('(prefers-color-scheme: dark)').matches) $('appearance').click();
 if (matchMedia('(max-width:580px)').matches) linkField.placeholder='X bağlantısını yapıştır';
 draw();
