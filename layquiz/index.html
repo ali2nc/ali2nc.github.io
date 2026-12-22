@@ -167,6 +167,15 @@ function focusHeading(id){
   el(id).focus({preventScroll:true});
   window.scrollTo(0,0);
 }
+function resultMessage(score){
+  if(score < 20) return 'İnterneti dün mü bağlattın?';
+  if(score < 40) return 'Sadece WhatsApp kullanıyorsun sanırım.';
+  if(score < 60) return 'Keşfetin biraz zayıf.';
+  if(score < 75) return 'Gündemi takip ediyorsun.';
+  if(score < 90) return 'Ekran süreni merak ettik.';
+  if(score < 100) return 'Biraz da gerçek hayata dönelim.';
+  return 'Bu tweetlerin hepsini sen mi attın?';
+}
 el('next').onclick = ()=>{
   if(answers.length < questions.length){
     showQuestion();
@@ -177,9 +186,7 @@ el('next').onclick = ()=>{
   el('game').hidden = true;
   el('finish').hidden = false;
   el('value').textContent = score;
-  el('title').textContent = score === 100 ? 'Kusursuz tur!' :
-    score >= 85 ? 'Şirketleri çok iyi tanıyorsun!' : score >= 65 ? 'Güçlü bir performans!' :
-    score >= 45 ? 'İyi gidiyorsun!' : 'Bir tur daha deneyelim mi?';
+  el('title').textContent = resultMessage(score);
   el('stats').textContent = score/5 + ' doğru · ' + (questions.length-score/5) + ' yanlış';
   focusHeading('title');
 };
