@@ -21,12 +21,15 @@ function normalize(data) {
     [...(data.media?.photos || []),...(data.media?.videos || [])];
   const urls=items.slice(0,4).map(item=>item.type==='photo' || item.type==='image'
     ? item.url : item.thumbnail_url || item.thumbnail);
+  let text=String(data.text || '').trim();
+  // Early Twitter photos were appended to the tweet as an http://t.co link.
+  if (urls.length) text=text.replace(/(?:^|\s)http:\/\/t\.co\/[a-z0-9]+$/i,'').trimEnd();
   const poll=data.poll?.choices?.map(choice=>'• '+choice.label).join('\n');
   return {
     name:String(author.name || data.user_name || handle).slice(0,160),
-    handle, verified:author.verified===true || author.is_blue_verified===true,
+    handle, verified:author.verification?.verified===true || author.verified===true || author.is_blue_verified===true,
     avatarURL:author.avatar_url || data.user_profile_image_url, urls, images:[],
-    text:[String(data.text || '').trim(),poll].filter(Boolean).join('\n\n'),
+    text:[text,poll].filter(Boolean).join('\n\n'),
     date:isNaN(date) ? '' : timeFormat.format(date)+'  ·  '+dayFormat.format(date),
     stats:[data.replies,data.retweets,data.likes,data.views].map(x=>x==null ? null : Number(x))
   };
@@ -150,6 +153,7 @@ function draw() {
   } catch (e) {
     valid=false;
     canvas.hidden=true;
+    $('caption').textContent=current.sample ? 'Örnek gönderi' : '@'+current.handle;
     $('size').textContent='—';
     $('problem').hidden=false;
     $('problem').textContent=e.message;
@@ -198,10 +202,18 @@ $('source').addEventListener('submit',async event=>{
     if (incomplete.some(Boolean)) feedback('Bazı görseller yüklenemedi. İndirmeden önce önizlemeyi kontrol et.');
     draw();
   } catch(e) {
-    if (!pending.signal.aborted) feedback(e.message,true);
+    if (!pending.signal.aborted) feedback(e.message+' Önizleme değişmedi.',true);
   } finally {
     if (request===pending) { request=null; updateButtons() }
   }
+});
+linkField.addEventListener('paste',event=>{
+  const value=event.clipboardData?.getData('text/plain')?.trim();
+  if (!value || !statusId(value)) return;
+  event.preventDefault();
+  linkField.value=value;
+  linkField.dispatchEvent(new Event('input'));
+  $('source').requestSubmit();
 });
 linkField.addEventListener('input',()=>{
   request?.abort(); request=null; updateButtons(); feedback();
