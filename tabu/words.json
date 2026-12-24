@@ -1,0 +1,4282 @@
+[
+  {
+    "keyword": "1 Mayıs",
+    "tabus": ["Emek", "İşçi", "Dayanışma", "Tatil", "Sendika"]
+  },
+  {
+    "keyword": "AROG",
+    "tabus": ["Cem Yılmaz", "Taş Devri", "Komedi", "Arif", "Film"]
+  },
+  {
+    "keyword": "Abaküs",
+    "tabus": ["Matematik", "Toplama", "Saymak", "Boncuk", "Çocuk"]
+  },
+  {
+    "keyword": "Abdest",
+    "tabus": ["Din", "Temizlik", "Namaz", "Su", "Gusül"]
+  },
+  {
+    "keyword": "Abdullah Avcı",
+    "tabus": ["Direktör", "Trabzon", "Başakşehir", "Hoca", "Beşiktaş"]
+  },
+  {
+    "keyword": "Abdullah Gül",
+    "tabus": ["Eski", "Başkan", "Bayram", "Türkiye", "Yönetici"]
+  },
+  {
+    "keyword": "Abiye",
+    "tabus": ["Kadın", "Özel", "Gün", "Şık", "Kıyafet"]
+  },
+  {
+    "keyword": "Abluka",
+    "tabus": ["Çevre", "Engel", "Kuşatma", "Giriş", "Çıkış"]
+  },
+  {
+    "keyword": "Abur Cubur",
+    "tabus": ["Sağlıksız", "Yiyecek", "Lezzetli", "Atıştırmalık", "Çocuk"]
+  },
+  {
+    "keyword": "Acemi",
+    "tabus": ["Yeni", "Tecrübesiz", "Bilmeyen", "Öğrenmek", "Başlangıç"]
+  },
+  {
+    "keyword": "Adale",
+    "tabus": ["Kas", "Spor", "Vücut", "Sıkmak", "Hareket"]
+  },
+  {
+    "keyword": "Adaptasyon",
+    "tabus": ["Evrim", "Kitap", "Film", "Değişim", "Uygun"]
+  },
+  {
+    "keyword": "Adaçayı",
+    "tabus": ["Bitki", "İçecek", "Koku", "Demleme", "Sağlık"]
+  },
+  {
+    "keyword": "Adese",
+    "tabus": ["Işık", "Mercek", "Sistem", "Görüntü", "Toplamak"]
+  },
+  {
+    "keyword": "Adolf Hitler",
+    "tabus": ["Nazi", "Almanya", "Savaş", "Diktatör", "Dünya"]
+  },
+  {
+    "keyword": "Aferin",
+    "tabus": ["Tebrik", "Başarı", "Güzel", "Davranış", "Öğretmen"]
+  },
+  {
+    "keyword": "Afganistan",
+    "tabus": ["Asya", "Savaş", "Taliban", "Dağ", "Kabil"]
+  },
+  {
+    "keyword": "Aforoz",
+    "tabus": ["Çıkarmak", "Din", "Kilise", "Yasak", "Topluluk"]
+  },
+  {
+    "keyword": "Afrodit",
+    "tabus": ["Aşk", "Güzel", "Yunan", "Mitoloji", "Tanrıça"]
+  },
+  {
+    "keyword": "Ahiret",
+    "tabus": ["Ölüm", "İnanç", "Cennet", "Cehennem", "Hayat"]
+  },
+  {
+    "keyword": "Ahmet Nur Çebi",
+    "tabus": ["Beşiktaş", "Başkan", "Yönetici", "Kulüp", "Eski"]
+  },
+  {
+    "keyword": "Ahmet Ümit",
+    "tabus": ["Kitap", "Yazar", "Roman", "Polisiye", "Türk"]
+  },
+  {
+    "keyword": "Ahtapot",
+    "tabus": ["Deniz", "Kol", "Hayvan", "Bacak", "Mürekkep"]
+  },
+  {
+    "keyword": "Air Fryer",
+    "tabus": ["Yağsız", "Kızartma", "Makine", "Cihaz", "Yemek"]
+  },
+  {
+    "keyword": "Airbus",
+    "tabus": ["Uçak", "Model", "Avrupa", "Hava", "Boeing"]
+  },
+  {
+    "keyword": "Airdrop",
+    "tabus": ["Kripto", "Ücretsiz", "Token", "Cüzdan", "Kampanya"]
+  },
+  {
+    "keyword": "Ajan",
+    "tabus": ["Gizli", "Casus", "İstihbarat", "Takip", "Devlet"]
+  },
+  {
+    "keyword": "Ajans",
+    "tabus": ["Reklam", "Medya", "Haber", "İletişim", "Şirket"]
+  },
+  {
+    "keyword": "Akbil",
+    "tabus": ["İstanbul", "Ulaşım", "Basmak", "Otobüs", "Kart"]
+  },
+  {
+    "keyword": "Akrep",
+    "tabus": ["Zehir", "Kuyruk", "Böcek", "Eklem", "Çöl"]
+  },
+  {
+    "keyword": "Aksesuar",
+    "tabus": ["Takı", "Çanta", "Ürün", "Gözlük", "Detay"]
+  },
+  {
+    "keyword": "Aksiyon",
+    "tabus": ["Film", "Hareket", "Macera", "Sahne", "Kavga"]
+  },
+  {
+    "keyword": "Akvaryum",
+    "tabus": ["Balık", "Cam", "Su", "Eşya", "Dekor"]
+  },
+  {
+    "keyword": "Akyuvar",
+    "tabus": ["Bağışıklık", "Savunma", "Hücre", "Mikrop", "Beyaz"]
+  },
+  {
+    "keyword": "Akü",
+    "tabus": ["Araç", "Enerji", "Şarj", "Elektrik", "Batarya"]
+  },
+  {
+    "keyword": "Akıllı Saat",
+    "tabus": ["Bilek", "Teknoloji", "Bildirim", "Kol", "Uygulama"]
+  },
+  {
+    "keyword": "Akıllı Sözleşme",
+    "tabus": ["Blokzincir", "Kripto", "Anlaşma", "Dijital", "Token"]
+  },
+  {
+    "keyword": "Alarm",
+    "tabus": ["Saat", "Çalmak", "Uyanmak", "Sabah", "Zil"]
+  },
+  {
+    "keyword": "Alerji",
+    "tabus": ["Kaşıntı", "Toz", "Polen", "Hapşırmak", "Vücut"]
+  },
+  {
+    "keyword": "Aleyna Tilki",
+    "tabus": ["Şarkı", "Pop", "Genç", "Sarışın", "Albüm"]
+  },
+  {
+    "keyword": "Algoritma",
+    "tabus": ["Kod", "Yöntem", "Bilgisayar", "İşlem", "Mantık"]
+  },
+  {
+    "keyword": "Ali Koç",
+    "tabus": ["Fenerbahçe", "Başkan", "Holding", "Spor", "Yönetici"]
+  },
+  {
+    "keyword": "Alkolmetre",
+    "tabus": ["Çevirme", "Polis", "Üfleme", "Sarhoş", "Ceza"]
+  },
+  {
+    "keyword": "Allık",
+    "tabus": ["Yanak", "Makyaj", "Pembe", "Fırça", "Renk"]
+  },
+  {
+    "keyword": "Almanya",
+    "tabus": ["Berlin", "Avrupa", "Sanayi", "Gurbetçi", "Otomotiv"]
+  },
+  {
+    "keyword": "Alper Gezeravcı",
+    "tabus": ["Astronot", "Uzay", "Türkiye", "Milli", "Görev"]
+  },
+  {
+    "keyword": "Alperen Şengün",
+    "tabus": ["NBA", "Beşiktaş", "Sporcu", "Basketbol", "Milli"]
+  },
+  {
+    "keyword": "Alternatif",
+    "tabus": ["Seçenek", "Farklı", "Yedek", "İkinci", "Çözüm"]
+  },
+  {
+    "keyword": "Altın",
+    "tabus": ["Çeyrek", "Değerli", "Takı", "Sarı", "Maden"]
+  },
+  {
+    "keyword": "Altın Portakal",
+    "tabus": ["Festival", "Antalya", "Film", "Ödül", "Sinema"]
+  },
+  {
+    "keyword": "Alyans",
+    "tabus": ["Yüzük", "Evlilik", "Nişan", "Parmak", "Söz"]
+  },
+  {
+    "keyword": "Alyuvar",
+    "tabus": ["Kan", "Hücre", "Kırmızı", "Oksijen", "Damar"]
+  },
+  {
+    "keyword": "Amazon",
+    "tabus": ["Şirket", "Alışveriş", "Video", "Ağaç", "Orman"]
+  },
+  {
+    "keyword": "Ambulans",
+    "tabus": ["Siren", "Araç", "Hasta", "Beyaz", "Acil"]
+  },
+  {
+    "keyword": "Americano",
+    "tabus": ["Kahve", "Su", "Sade", "Sıcak", "Kafein"]
+  },
+  {
+    "keyword": "Amerikan Futbolu",
+    "tabus": ["Top", "Yard", "Kask", "Savunma", "Rugby"]
+  },
+  {
+    "keyword": "Amerikan Mutfak",
+    "tabus": ["Açık", "Salon", "Mekan", "Tezgah", "Ev"]
+  },
+  {
+    "keyword": "Amfi",
+    "tabus": ["Sınıf", "Büyük", "Ders", "Sıra", "Yüksek"]
+  },
+  {
+    "keyword": "Ampul",
+    "tabus": ["Işık", "Elektrik", "Lamba", "Duy", "Enerji"]
+  },
+  {
+    "keyword": "Amsterdam",
+    "tabus": ["Hollanda", "Kanal", "Bisiklet", "Lale", "Şehir"]
+  },
+  {
+    "keyword": "Anadolu Lisesi",
+    "tabus": ["Okul", "Sınıf", "Gitmek", "Üniversite", "Sınav"]
+  },
+  {
+    "keyword": "Ananas",
+    "tabus": ["Tropikal", "Sarı", "Sert", "Kabuklu", "Tatlı"]
+  },
+  {
+    "keyword": "Anason",
+    "tabus": ["Rakı", "Bitki", "Koku", "Baharat", "Tat"]
+  },
+  {
+    "keyword": "Anime",
+    "tabus": ["Japonya", "Çizgi", "Karakter", "Dizi", "Göz"]
+  },
+  {
+    "keyword": "Ankaragücü",
+    "tabus": ["Başkent", "Gecekondu", "Futbol", "Taraftar", "Sarı"]
+  },
+  {
+    "keyword": "Antarktika",
+    "tabus": ["Kutup", "Buzul", "Güney", "Soğuk", "Kıta"]
+  },
+  {
+    "keyword": "Antik Kent",
+    "tabus": ["Tarih", "Kazı", "Roma", "Kalıntı", "Medeniyet"]
+  },
+  {
+    "keyword": "Antrenman",
+    "tabus": ["Egzersiz", "Hazırlık", "Spor", "Kas", "Program"]
+  },
+  {
+    "keyword": "Antropoloji",
+    "tabus": ["İnsan", "Kültür", "Bilim", "Toplum", "İnceleme"]
+  },
+  {
+    "keyword": "Anıtkabir",
+    "tabus": ["Mozole", "Atatürk", "Ankara", "Tören", "Milli"]
+  },
+  {
+    "keyword": "Aranjman",
+    "tabus": ["Müzik", "Uyarlama", "Düzenleme", "Parça", "Melodi"]
+  },
+  {
+    "keyword": "Araç Kiralama",
+    "tabus": ["Şirket", "Günlük", "Ehliyet", "Rezervasyon", "Sürücü"]
+  },
+  {
+    "keyword": "Araştırma Görevlisi",
+    "tabus": ["Üniversite", "Akademik", "Asistan", "Ders", "Bilim"]
+  },
+  {
+    "keyword": "Arda Güler",
+    "tabus": ["Real Madrid", "Milli", "Futbolcu", "Fenerbahçe", "Yetenek"]
+  },
+  {
+    "keyword": "Arjantin",
+    "tabus": ["Buenos Aires", "Tango", "Futbol", "Güney Amerika", "Messi"]
+  },
+  {
+    "keyword": "Arka Sokaklar",
+    "tabus": ["Polisiye", "Dizi", "Final", "Silah", "Uzun"]
+  },
+  {
+    "keyword": "Arkeolog",
+    "tabus": ["Kazı", "Tarih", "Eser", "Antik", "Meslek"]
+  },
+  {
+    "keyword": "Arkeoloji",
+    "tabus": ["Kazı", "Tarih", "Eski", "Bilim", "Fosil"]
+  },
+  {
+    "keyword": "Armand Duplantis",
+    "tabus": ["Sırık", "Rekor", "Atletizm", "İsveç", "Santim"]
+  },
+  {
+    "keyword": "Artırılmış Gerçeklik",
+    "tabus": ["Görüntü", "Karma", "Telefon", "Obje", "Kamera"]
+  },
+  {
+    "keyword": "Arı",
+    "tabus": ["Bal", "Uçmak", "Sarı", "İğne", "Kovan"]
+  },
+  {
+    "keyword": "Arınma Gecesi",
+    "tabus": ["Film", "Şiddet", "Suç", "Serbest", "Gece"]
+  },
+  {
+    "keyword": "Asit",
+    "tabus": ["Tat", "pH", "Aşınma", "Baz", "Yanıcı"]
+  },
+  {
+    "keyword": "Aslan",
+    "tabus": ["Hayvan", "Orman", "Galatasaray", "Yele", "Afrika"]
+  },
+  {
+    "keyword": "Asma Köprü",
+    "tabus": ["Halat", "Ayak", "Geçiş", "Dere", "Mühendislik"]
+  },
+  {
+    "keyword": "Aspava",
+    "tabus": ["Ankara", "Dürüm", "Garson", "İkram", "Sos"]
+  },
+  {
+    "keyword": "Astigmat",
+    "tabus": ["Bulanık", "Gözlük", "Kornea", "Görme", "Lens"]
+  },
+  {
+    "keyword": "Astronot",
+    "tabus": ["Uzay", "Roket", "Kıyafet", "Görev", "NASA"]
+  },
+  {
+    "keyword": "At Sineği",
+    "tabus": ["Büyük", "Isırmak", "Sivri", "Uçmak", "Yaz"]
+  },
+  {
+    "keyword": "Atasözü",
+    "tabus": ["Nesil", "Öğüt", "Deyim", "Halk", "Anlam"]
+  },
+  {
+    "keyword": "Atiba Hutchinson",
+    "tabus": ["Beşiktaş", "Kanada", "Orta", "Kaptan", "Siyah"]
+  },
+  {
+    "keyword": "Atina",
+    "tabus": ["Yunanistan", "Akropolis", "Tarih", "Şehir", "Ege"]
+  },
+  {
+    "keyword": "Atkı",
+    "tabus": ["Boyun", "Soğuk", "Kış", "Örme", "Giymek"]
+  },
+  {
+    "keyword": "Atom",
+    "tabus": ["Çekirdek", "Elektron", "Proton", "Nötron", "Küçük"]
+  },
+  {
+    "keyword": "Avatar",
+    "tabus": ["Pandora", "Mavi", "Cameron", "Film", "Bükücü"]
+  },
+  {
+    "keyword": "Avokado",
+    "tabus": ["Yeşil", "Sağlıklı", "Çekirdek", "Yağ", "Meyve"]
+  },
+  {
+    "keyword": "Avrupa Birliği",
+    "tabus": ["Üye", "Ekonomi", "Birlik", "Brüksel", "Euro"]
+  },
+  {
+    "keyword": "Avrupa Ligi",
+    "tabus": ["UEFA", "Turnuva", "Kupa", "Kıta", "Final"]
+  },
+  {
+    "keyword": "Avustralya",
+    "tabus": ["Sidney", "Kanguru", "Koala", "Okyanus", "Kıta"]
+  },
+  {
+    "keyword": "Ay",
+    "tabus": ["Uydu", "Gece", "Dünya", "Parlak", "Krater"]
+  },
+  {
+    "keyword": "Ay Tutulması",
+    "tabus": ["Güneş", "Gökyüzü", "Karanlık", "Dünya", "Doğa"]
+  },
+  {
+    "keyword": "Ayasofya",
+    "tabus": ["İstanbul", "Cami", "Müze", "Bizans", "Tarih"]
+  },
+  {
+    "keyword": "Ayraç",
+    "tabus": ["Kitap", "Sayfa", "Okumak", "İşaret", "Durmak"]
+  },
+  {
+    "keyword": "Ayçiçek Yağı",
+    "tabus": ["Kızartma", "Sarı", "Sıvı", "Market", "Tava"]
+  },
+  {
+    "keyword": "Ayçiçeği",
+    "tabus": ["Güneş", "Sarı", "Tohum", "Yağ", "Çekirdek"]
+  },
+  {
+    "keyword": "Ayı Sezonu",
+    "tabus": ["Düşüş", "Piyasa", "Kripto", "Borsa", "Trend"]
+  },
+  {
+    "keyword": "Aziz Yıldırım",
+    "tabus": ["Fenerbahçe", "Başkan", "Hapis", "Eski", "Yönetici"]
+  },
+  {
+    "keyword": "Azot",
+    "tabus": ["Kısaltma", "Atmosfer", "Gaz", "Soğutma", "Protein"]
+  },
+  {
+    "keyword": "Açacak",
+    "tabus": ["Kutu", "Şişe", "Alet", "Metal", "Kapak"]
+  },
+  {
+    "keyword": "Açı",
+    "tabus": ["Derece", "Geniş", "Dar", "Dik", "Ölçmek"]
+  },
+  {
+    "keyword": "Ağrı Dağı",
+    "tabus": ["Doğu", "Yüksek", "Tepe", "Ermenistan", "Sınır"]
+  },
+  {
+    "keyword": "Ağırlık",
+    "tabus": ["Dumbell", "Kaldırmak", "Fitness", "Kas", "Bar"]
+  },
+  {
+    "keyword": "Aşk-ı Memnu",
+    "tabus": ["Dizi", "Behlül", "Bihter", "Yasak", "İstanbul"]
+  },
+  {
+    "keyword": "Bahar",
+    "tabus": ["Çiçek", "Mevsim", "Doğa", "Yeşil", "İlk"]
+  },
+  {
+    "keyword": "Baklava",
+    "tabus": ["Tatlı", "Şerbet", "Yufka", "Antep", "Ceviz"]
+  },
+  {
+    "keyword": "Bakır",
+    "tabus": ["Cu", "Kablo", "İletken", "Metal", "Bronz"]
+  },
+  {
+    "keyword": "Balina",
+    "tabus": ["Deniz", "Büyük", "Memeli", "Okyanus", "Mavi"]
+  },
+  {
+    "keyword": "Balkanlar",
+    "tabus": ["Avrupa", "Yarımada", "Bölge", "Osmanlı", "Ülke"]
+  },
+  {
+    "keyword": "Bambu",
+    "tabus": ["Çin", "Uzun", "İnce", "Kamış", "Panda"]
+  },
+  {
+    "keyword": "Bankamatik",
+    "tabus": ["Kart", "Para", "Çekmek", "Makine", "ATM"]
+  },
+  {
+    "keyword": "Banknot",
+    "tabus": ["Para", "Kağıt", "Değer", "Lira", "Cüzdan"]
+  },
+  {
+    "keyword": "Barbie",
+    "tabus": ["Bebek", "Pembe", "Mattel", "Film", "Kadın"]
+  },
+  {
+    "keyword": "Basketbol",
+    "tabus": ["Top", "Pota", "Smaç", "Üçlük", "NBA"]
+  },
+  {
+    "keyword": "Batman",
+    "tabus": ["Gotham", "Bruce Wayne", "Kara Şövalye", "Yarasa", "Joker"]
+  },
+  {
+    "keyword": "Battaniye",
+    "tabus": ["Yatmak", "Sıcak", "Sarılmak", "Ev", "Kış"]
+  },
+  {
+    "keyword": "Baz",
+    "tabus": ["Asit", "Temel", "Kaygan", "Turnusol", "Tepkime"]
+  },
+  {
+    "keyword": "Baz İstasyonu",
+    "tabus": ["Sinyal", "Telefon", "Verici", "Anten", "Mobil"]
+  },
+  {
+    "keyword": "Başakşehir",
+    "tabus": ["İstanbul", "Turuncu", "Futbol", "Kulüp", "İlçe"]
+  },
+  {
+    "keyword": "Bedelli Askerlik",
+    "tabus": ["Vatan", "Görev", "Paralı", "Teskere", "Milli"]
+  },
+  {
+    "keyword": "Bedevi",
+    "tabus": ["Çöl", "Göçebe", "Arap", "Kabile", "Baht"]
+  },
+  {
+    "keyword": "Belediye",
+    "tabus": ["Yerel", "Başkan", "İmar", "Hizmet", "Kamu"]
+  },
+  {
+    "keyword": "Belediye Başkanı",
+    "tabus": ["Seçim", "Yönetici", "Şehir", "Halk", "Görev"]
+  },
+  {
+    "keyword": "Benzin",
+    "tabus": ["Yakıt", "İstasyon", "Doldurmak", "Pompa", "Araba"]
+  },
+  {
+    "keyword": "Benzin İstasyonu",
+    "tabus": ["Yakıt", "Araç", "Pompa", "Petrol", "Yer"]
+  },
+  {
+    "keyword": "Berber",
+    "tabus": ["Saç", "Tıraş", "Makine", "Makas", "Sakal"]
+  },
+  {
+    "keyword": "Beslenme Çantası",
+    "tabus": ["Okul", "Yemek", "Anne", "Hazırlamak", "Sandviç"]
+  },
+  {
+    "keyword": "Beyaz Saray",
+    "tabus": ["Amerika", "Başkan", "Bina", "Hükümet", "Lider"]
+  },
+  {
+    "keyword": "Beyin",
+    "tabus": ["Sinir", "Nöron", "Kafa", "Düşünce", "Merkez"]
+  },
+  {
+    "keyword": "Bilardo",
+    "tabus": ["Masa", "Yeşil", "Istaka", "Top", "Delik"]
+  },
+  {
+    "keyword": "Bilezik",
+    "tabus": ["Bilek", "Altın", "Takı", "Kadın", "Düğün"]
+  },
+  {
+    "keyword": "Bilgisayar Masası",
+    "tabus": ["Çalışma", "Eşya", "Ofis", "Mobilya", "Monitör"]
+  },
+  {
+    "keyword": "Bill Gates",
+    "tabus": ["Microsoft", "Zengin", "Kurucu", "Teknoloji", "Windows"]
+  },
+  {
+    "keyword": "Birleşmiş Milletler",
+    "tabus": ["Birlik", "Amerika", "Güvenlik", "Kurul", "Barış"]
+  },
+  {
+    "keyword": "Bisiklet",
+    "tabus": ["Pedal", "Tekerlek", "Zincir", "Kask", "Sürmek"]
+  },
+  {
+    "keyword": "Bitcoin",
+    "tabus": ["Kripto", "Blokzincir", "Cüzdan", "Satoshi", "Para"]
+  },
+  {
+    "keyword": "Biyometrik Fotoğraf",
+    "tabus": ["Kimlik", "Pasaport", "Yüz", "Vize", "Resim"]
+  },
+  {
+    "keyword": "Blok Flüt",
+    "tabus": ["Üflemek", "Okul", "Müzik", "Çalgı", "Plastik"]
+  },
+  {
+    "keyword": "Boeing",
+    "tabus": ["Uçak", "Airbus", "Kaza", "Hava", "Amerika"]
+  },
+  {
+    "keyword": "Borsa İstanbul",
+    "tabus": ["Arz", "Hisse", "Endeks", "Yatırım", "Finans"]
+  },
+  {
+    "keyword": "Boykot",
+    "tabus": ["Protesto", "Almamak", "Tepki", "Ürün", "Şirket"]
+  },
+  {
+    "keyword": "Boğa",
+    "tabus": ["Hayvan", "Boynuz", "Arena", "Güç", "Kırmızı"]
+  },
+  {
+    "keyword": "Boşanmak",
+    "tabus": ["Evlilik", "Mahkeme", "Nafaka", "Anlaşma", "Ayrılık"]
+  },
+  {
+    "keyword": "Breaking Bad",
+    "tabus": ["Walter", "Heisenberg", "Meth", "Dizi", "Amerika"]
+  },
+  {
+    "keyword": "Brezilya",
+    "tabus": ["Rio", "Amazon", "Futbol", "Samba", "Amerika"]
+  },
+  {
+    "keyword": "Brokoli",
+    "tabus": ["Yeşil", "Sebze", "Ağaç", "Haşlama", "Sağlıklı"]
+  },
+  {
+    "keyword": "Budizm",
+    "tabus": ["Put", "Asya", "Tapınak", "Reenkarnasyon", "Felsefe"]
+  },
+  {
+    "keyword": "Bulgur Pilavı",
+    "tabus": ["Yemek", "Tane", "Domates", "Soğan", "Pirinç"]
+  },
+  {
+    "keyword": "Bulmaca",
+    "tabus": ["Çözmek", "Kare", "Sözcük", "Gazete", "Zeka"]
+  },
+  {
+    "keyword": "Burak Yılmaz",
+    "tabus": ["Forvet", "Beşiktaş", "Direktör", "Kral", "Milli"]
+  },
+  {
+    "keyword": "Burger King",
+    "tabus": ["Hamburger", "Fast Food", "Menü", "Ateş", "Patates"]
+  },
+  {
+    "keyword": "Burj Khalifa",
+    "tabus": ["Dubai", "Gökdelen", "Yüksek", "Kat", "Lüks"]
+  },
+  {
+    "keyword": "Burç",
+    "tabus": ["Astroloji", "Gök", "Yay", "Takvim", "Yıldız"]
+  },
+  {
+    "keyword": "Böbrek",
+    "tabus": ["Organ", "Süzmek", "Vücut", "Sağlık", "Temizleme"]
+  },
+  {
+    "keyword": "Börek",
+    "tabus": ["Yufka", "Peynir", "Fırın", "Çay", "Hamur"]
+  },
+  {
+    "keyword": "Bülbülü Öldürmek",
+    "tabus": ["Harper Lee", "Irkçılık", "Mahkeme", "Kitap", "Çocuk"]
+  },
+  {
+    "keyword": "Bütçe",
+    "tabus": ["Gelir", "Gider", "Plan", "Devlet", "Denge"]
+  },
+  {
+    "keyword": "Büyükelçi",
+    "tabus": ["Diplomat", "Ülke", "Temsil", "Siyasi", "Konsolosluk"]
+  },
+  {
+    "keyword": "BİM",
+    "tabus": ["Market", "Uygun", "Kırmızı", "İndirim", "Mağaza"]
+  },
+  {
+    "keyword": "Can Yeleği",
+    "tabus": ["Güvenlik", "Kurtarma", "Deniz", "Giymek", "Yüzmek"]
+  },
+  {
+    "keyword": "Cengiz Ünder",
+    "tabus": ["Kanat", "Türkiye", "Beşiktaş", "Gol", "Roma"]
+  },
+  {
+    "keyword": "Cevizli Sucuk",
+    "tabus": ["İp", "Tatlı", "Pekmez", "Yemiş", "Asmak"]
+  },
+  {
+    "keyword": "Cezerye",
+    "tabus": ["Havuç", "Tatlı", "Rulo", "Hindistan Cevizi", "Mersin"]
+  },
+  {
+    "keyword": "Cheddar Peyniri",
+    "tabus": ["Sarı", "Hamburger", "Erimek", "Yumuşak", "İngiliz"]
+  },
+  {
+    "keyword": "Chessecake",
+    "tabus": ["Tatlı", "Peynir", "Krema", "Dilim", "Fırın"]
+  },
+  {
+    "keyword": "Ciro Immobile",
+    "tabus": ["İtalya", "Lazio", "Gol", "Beşiktaş", "Forvet"]
+  },
+  {
+    "keyword": "Coca Cola",
+    "tabus": ["İsrail", "Gazlı", "Kırmızı", "İçecek", "Şeker"]
+  },
+  {
+    "keyword": "Cristiano Ronaldo",
+    "tabus": ["Portekiz", "Madrid", "Futbol", "Forvet", "Rekor"]
+  },
+  {
+    "keyword": "Cumhuriyet",
+    "tabus": ["Atatürk", "Bayram", "Devlet", "Ulus", "Rejim"]
+  },
+  {
+    "keyword": "Cüzdan",
+    "tabus": ["Para", "Kart", "Kimlik", "Taşımak", "Deri"]
+  },
+  {
+    "keyword": "Dalak",
+    "tabus": ["Organ", "Kan", "Bağışıklık", "Karın", "Filtre"]
+  },
+  {
+    "keyword": "Dama",
+    "tabus": ["Kare", "Taş", "Satranç", "Rakip", "Strateji"]
+  },
+  {
+    "keyword": "Darlamak",
+    "tabus": ["Sıkmak", "Rahatsız", "Gitmek", "Bunaltmak", "Zorlamak"]
+  },
+  {
+    "keyword": "Darth Vader",
+    "tabus": ["Star Wars", "Sith", "Anakin", "Kask", "Karanlık"]
+  },
+  {
+    "keyword": "Defile",
+    "tabus": ["Podyum", "Manken", "Moda", "Yürüyüş", "Kıyafet"]
+  },
+  {
+    "keyword": "Degaj",
+    "tabus": ["Kaleci", "Uzun", "Top", "Vuruş", "Taç"]
+  },
+  {
+    "keyword": "Delhi",
+    "tabus": ["Hindistan", "Başkent", "Asya", "Şehir", "Kalabalık"]
+  },
+  {
+    "keyword": "Delta",
+    "tabus": ["Nehir", "Deniz", "Birikinti", "Üçgen", "Ağız"]
+  },
+  {
+    "keyword": "Demir",
+    "tabus": ["Fe", "Metal", "Kan", "Mıknatıs", "Çelik"]
+  },
+  {
+    "keyword": "Demlik",
+    "tabus": ["Çay", "Kapak", "Sıcak", "Küçük", "Altlık"]
+  },
+  {
+    "keyword": "Deneme Kabini",
+    "tabus": ["Kıyafet", "Giyinmek", "Mağaza", "Perde", "Ayna"]
+  },
+  {
+    "keyword": "Deprem",
+    "tabus": ["Afet", "Fay", "Yıkım", "Şiddet", "Artçı"]
+  },
+  {
+    "keyword": "Ders Kitabı",
+    "tabus": ["Konu", "Okul", "Sayfa", "Öğrenci", "Anlatım"]
+  },
+  {
+    "keyword": "Detoks Suyu",
+    "tabus": ["Sağlık", "Limon", "Salatalık", "İçmek", "Arındırmak"]
+  },
+  {
+    "keyword": "Devre",
+    "tabus": ["Bağlantı", "Akım", "Direnç", "Kablo", "Asker"]
+  },
+  {
+    "keyword": "Didim",
+    "tabus": ["Aydın", "Tatil", "Ege", "Tarih", "Kıyı"]
+  },
+  {
+    "keyword": "Dikdörtgen",
+    "tabus": ["Köşe", "Kenar", "Dik", "Alan", "Çevre"]
+  },
+  {
+    "keyword": "Dikiz Aynası",
+    "tabus": ["Araç", "Geri", "Sürüş", "Yansıma", "Görüş"]
+  },
+  {
+    "keyword": "Dikiş",
+    "tabus": ["İğne", "Makine", "Kumaş", "Terzi", "El"]
+  },
+  {
+    "keyword": "Diksiyon",
+    "tabus": ["Konuşma", "Net", "Ses", "Telaffuz", "Eğitim"]
+  },
+  {
+    "keyword": "Diktatör",
+    "tabus": ["Tek", "Yönetim", "Baskı", "Otorite", "Demokrasi"]
+  },
+  {
+    "keyword": "Dinlenme Tesisi",
+    "tabus": ["Yol", "Mola", "Tatil", "Otobüs", "Yemek"]
+  },
+  {
+    "keyword": "Direksiyon",
+    "tabus": ["Sürmek", "Dönmek", "Araç", "Kontrol", "Şoför"]
+  },
+  {
+    "keyword": "Disney",
+    "tabus": ["Çizgi", "Çocuk", "Animasyon", "Kanal", "Film"]
+  },
+  {
+    "keyword": "Divan Kurulu",
+    "tabus": ["Toplantı", "Yönetim", "Başkan", "Seçim", "Kurum"]
+  },
+  {
+    "keyword": "Diyalektik",
+    "tabus": ["Felsefe", "Tartışma", "Hegel", "Çelişki", "Mantık"]
+  },
+  {
+    "keyword": "Diyetisyen",
+    "tabus": ["Beslenme", "Kalori", "Yemek", "Sağlık", "Kilo"]
+  },
+  {
+    "keyword": "Dizüstü Bilgisayar",
+    "tabus": ["Laptop", "Taşınabilir", "Ekran", "Klavye", "Cihaz"]
+  },
+  {
+    "keyword": "Doblo",
+    "tabus": ["Araba", "Enişte", "Piknik", "Ticari", "Sürmek"]
+  },
+  {
+    "keyword": "Dogecoin",
+    "tabus": ["Kripto", "Meme", "Elon", "Dijital", "Para"]
+  },
+  {
+    "keyword": "Doktora",
+    "tabus": ["Akademik", "Tez", "Yüksek", "Lisans", "Üniversite"]
+  },
+  {
+    "keyword": "Dolar",
+    "tabus": ["Para", "Kur", "Amerika", "Lira", "Ekonomi"]
+  },
+  {
+    "keyword": "Domain",
+    "tabus": ["Alan", "Web", "Link", "Site", "Adres"]
+  },
+  {
+    "keyword": "Domates Çorbası",
+    "tabus": ["Kırmızı", "Sıcak", "Kaşar", "İçecek", "Kış"]
+  },
+  {
+    "keyword": "Don Kişot",
+    "tabus": ["Cervantes", "Yel", "Değirmen", "Şövalye", "İspanya"]
+  },
+  {
+    "keyword": "Donald Trump",
+    "tabus": ["Amerika", "Başkan", "Seçim", "Sarışın", "Yönetici"]
+  },
+  {
+    "keyword": "Drone",
+    "tabus": ["Uçmak", "Kamera", "Kumanda", "Hobi", "Çekim"]
+  },
+  {
+    "keyword": "Dua Lipa",
+    "tabus": ["Şarkıcı", "İngiliz", "Pop", "Konser", "Arnavutluk"]
+  },
+  {
+    "keyword": "Dubai Çikolotası",
+    "tabus": ["Trend", "Popüler", "Fıstık", "Kadayıf", "Tatlı"]
+  },
+  {
+    "keyword": "Duolingo",
+    "tabus": ["Yabancı","Dil", "Uygulama", "Baykuş", "Mobil"]
+  },
+  {
+    "keyword": "Dönme Dolap",
+    "tabus": ["Lunapark", "Yükseklik", "Kabin", "Eğlence", "Manzara"]
+  },
+  {
+    "keyword": "Dönüşüm",
+    "tabus": ["Kafka", "Böcek", "Roman", "Değişim", "Almanya"]
+  },
+  {
+    "keyword": "Döviz",
+    "tabus": ["Kur", "Lira", "Euro", "Dolar", "Para"]
+  },
+  {
+    "keyword": "Dövüş Kulübü",
+    "tabus": ["Şizofren", "Kural", "Kavga", "Film", "Sabun"]
+  },
+  {
+    "keyword": "Düşman",
+    "tabus": ["Karşı", "Savaş", "Sevmez", "Rakip", "Tehlike"]
+  },
+  {
+    "keyword": "Ecnebi",
+    "tabus": ["Yabancı", "Ülke", "Dil", "Farklı", "Kültür"]
+  },
+  {
+    "keyword": "Edin Džeko",
+    "tabus": ["Bosna", "Forvet", "Fenerbahçe", "Roma", "Gol"]
+  },
+  {
+    "keyword": "Eflatun",
+    "tabus": ["Renk", "Mor", "Açık", "Pastel", "Ton"]
+  },
+  {
+    "keyword": "Egzoz",
+    "tabus": ["Duman", "Boru", "Ses", "Arka", "Motor"]
+  },
+  {
+    "keyword": "Einstein",
+    "tabus": ["Fizik", "Formül", "Bilim", "Zeka", "Zaman"]
+  },
+  {
+    "keyword": "Ekosistem",
+    "tabus": ["Doğa", "Canlı", "Çevre", "İlişki", "Denge"]
+  },
+  {
+    "keyword": "Ekran Koruyucu",
+    "tabus": ["Telefon", "Cam", "Kırılma", "Yapışkan", "Kılıf"]
+  },
+  {
+    "keyword": "Ekran Süresi",
+    "tabus": ["Telefon", "Tablet", "Dakika", "Uygulama", "Sınır"]
+  },
+  {
+    "keyword": "Ekrem İmamoğlu",
+    "tabus": ["Dava", "Belediye", "İstanbul", "Siyaset", "Başkan"]
+  },
+  {
+    "keyword": "Ekvator",
+    "tabus": ["Orta", "Çizgi", "Sıcak", "Dünya", "Paralel"]
+  },
+  {
+    "keyword": "El Koymak",
+    "tabus": ["Zorla", "Mal", "Devlet", "Haciz", "Mülk"]
+  },
+  {
+    "keyword": "Element",
+    "tabus": ["Periyodik", "Tablo", "Atom", "Simge", "Temel"]
+  },
+  {
+    "keyword": "Elon Musk",
+    "tabus": ["Tesla", "Zengin", "Twitter", "Milyarder", "Girişimci"]
+  },
+  {
+    "keyword": "Elti",
+    "tabus": ["Kardeş", "Kadın", "Akraba", "Evlilik", "Gelin"]
+  },
+  {
+    "keyword": "Emanet",
+    "tabus": ["Bırakmak", "Teslim", "Koruma", "Zaman", "Geçici"]
+  },
+  {
+    "keyword": "Empati",
+    "tabus": ["Anlamak", "Duygu", "His", "Karşı", "Koymak"]
+  },
+  {
+    "keyword": "Emre Özcan",
+    "tabus": ["Yorumcu", "Futbol", "Analiz", "YouTube", "Program"]
+  },
+  {
+    "keyword": "Emtia",
+    "tabus": ["Altın", "Petrol", "Tarım", "Borsa", "Hammadde"]
+  },
+  {
+    "keyword": "Endoskopi",
+    "tabus": ["Mide", "İnceleme", "Kamera", "Tıbbi", "Alet"]
+  },
+  {
+    "keyword": "Enerji",
+    "tabus": ["Kinetik", "Potansiyel", "Isı", "Güç", "Yapmak"]
+  },
+  {
+    "keyword": "Enerji İçeceği",
+    "tabus": ["Kafein", "Yorgunluk", "İçecek", "Uyanık", "Kutu"]
+  },
+  {
+    "keyword": "Enes Batur",
+    "tabus": ["YouTuber", "Video", "İçerik", "Abone", "Sosyal Medya"]
+  },
+  {
+    "keyword": "Enflasyon",
+    "tabus": ["Fiyat", "Artış", "Para", "Değer", "Tüketici"]
+  },
+  {
+    "keyword": "Entropi",
+    "tabus": ["Düzensizlik", "Termodinamik", "Enerji", "Sistem", "Fizik"]
+  },
+  {
+    "keyword": "Enzim",
+    "tabus": ["Tepkime", "Hız", "Protein", "Biyoloji", "Madde"]
+  },
+  {
+    "keyword": "Epilasyon",
+    "tabus": ["Kıl", "Cilt", "Lazer", "Tüy", "Temizlik"]
+  },
+  {
+    "keyword": "Er Ryan'ı Kurtarmak",
+    "tabus": ["Normandiya", "Savaş", "Tom Hanks", "Film", "Asker"]
+  },
+  {
+    "keyword": "Esaretin Bedeli",
+    "tabus": ["IMDB", "Hapishane", "Kaçış", "Andy", "Film"]
+  },
+  {
+    "keyword": "Espresso",
+    "tabus": ["Kahve", "Yoğun", "İtalya", "Shot", "Makine"]
+  },
+  {
+    "keyword": "Etamin",
+    "tabus": ["İşleme", "Kanaviçe", "Kumaş", "Desen", "Nakış"]
+  },
+  {
+    "keyword": "Ethereum",
+    "tabus": ["Vitalik", "Sözleşme", "Blokzincir", "Kripto", "Para"]
+  },
+  {
+    "keyword": "Etkinlik",
+    "tabus": ["Organizasyon", "Toplantı", "Program", "Katılım", "Açılış"]
+  },
+  {
+    "keyword": "Ev Ödevi",
+    "tabus": ["Okul", "Öğrenci", "Yapmak", "Ders", "Zorunlu"]
+  },
+  {
+    "keyword": "Evlenmek",
+    "tabus": ["Nikah", "Düğün", "Gelin", "Damat", "Yüzük"]
+  },
+  {
+    "keyword": "Eylem",
+    "tabus": ["Protesto", "Yürüyüş", "Fiil", "Tepki", "Pankart"]
+  },
+  {
+    "keyword": "Ezel",
+    "tabus": ["Dizi", "Kör", "Ramiz", "İntikam", "Eyşan"]
+  },
+  {
+    "keyword": "FIFA",
+    "tabus": ["Futbol", "Kupa", "Turnuva", "Maç", "Hakem"]
+  },
+  {
+    "keyword": "FOMO",
+    "tabus": ["Kısaltma", "Korku", "Piyasa", "Kripto", "Hype"]
+  },
+  {
+    "keyword": "FUD",
+    "tabus": ["Korku", "Belirsizlik", "Şüphe", "Kısaltma", "Manipülasyon"]
+  },
+  {
+    "keyword": "Faiz",
+    "tabus": ["Oran", "Kredi", "Banka", "Merkez", "Borç"]
+  },
+  {
+    "keyword": "Fakir",
+    "tabus": ["Yoksul", "Para", "Gelir", "İhtiyaç", "Durum"]
+  },
+  {
+    "keyword": "Fanta",
+    "tabus": ["Turuncu", "Portakal", "İçecek", "Sarı", "Kola"]
+  },
+  {
+    "keyword": "Fatih Portakal",
+    "tabus": ["Haber", "Sunucu", "Gazeteci", "Televizyon", "Ekran"]
+  },
+  {
+    "keyword": "Fatih Tekke",
+    "tabus": ["Trabzon", "Forvet", "Yabancı", "Gol", "Milli"]
+  },
+  {
+    "keyword": "Fatih Terim",
+    "tabus": ["Teknik", "Galatasaray", "Hoca", "Milli", "İmparator"]
+  },
+  {
+    "keyword": "Fatura",
+    "tabus": ["Belge", "Ödeme", "Tutar", "Alışveriş", "Resmi"]
+  },
+  {
+    "keyword": "Favela",
+    "tabus": ["Brezilya", "Gecekondu", "Yoksulluk", "Mahalle", "Rio"]
+  },
+  {
+    "keyword": "Fayton",
+    "tabus": ["At", "Araba", "Nostalji", "Tekerlek", "Çekmek"]
+  },
+  {
+    "keyword": "Fenerbahçe",
+    "tabus": ["Sarı", "Lacivert", "Kadıköy", "Taraftar", "Kulüp"]
+  },
+  {
+    "keyword": "Feribot",
+    "tabus": ["Deniz", "Araç", "Sefer", "İskele", "Yolcu"]
+  },
+  {
+    "keyword": "Fermente",
+    "tabus": ["Bekletmek", "Mayalanma", "Tat", "Doğal", "Süreç"]
+  },
+  {
+    "keyword": "Festival",
+    "tabus": ["Eğlence", "Konser", "Kalabalık", "Parti", "Etkinlik"]
+  },
+  {
+    "keyword": "Festival",
+    "tabus": ["Etkinlik", "Müzik", "Kalabalık", "Sahne", "Kutlama"]
+  },
+  {
+    "keyword": "Fikret Orman",
+    "tabus": ["Beşiktaş", "Başkan", "Yönetici", "Eski", "Stat"]
+  },
+  {
+    "keyword": "Fil",
+    "tabus": ["Hayvan", "Büyük", "Hortum", "Afrika", "Asya"]
+  },
+  {
+    "keyword": "Filistin",
+    "tabus": ["Ortadoğu", "Gazze", "Kudüs", "Devlet", "İsrail"]
+  },
+  {
+    "keyword": "Fitness",
+    "tabus": ["Antrenman", "Sağlık", "Vücut", "Spor", "Kas"]
+  },
+  {
+    "keyword": "Fiyort",
+    "tabus": ["Norveç", "Buzul", "Kıyı", "Deniz", "Uçurum"]
+  },
+  {
+    "keyword": "Fondöten",
+    "tabus": ["Ten", "Kapatıcı", "Makyaj", "Yüz", "Renk"]
+  },
+  {
+    "keyword": "Forklift",
+    "tabus": ["Taşıma", "Depo", "Yük", "Makine", "Palet"]
+  },
+  {
+    "keyword": "Format Atmak",
+    "tabus": ["Bilgisayar", "Sıfırlamak", "Veri", "Reset", "Yeniden"]
+  },
+  {
+    "keyword": "Formula 1",
+    "tabus": ["Araba", "Yarış", "Pist", "Pit stop", "Spor"]
+  },
+  {
+    "keyword": "Forrest Gump",
+    "tabus": ["Tom Hanks", "Koş", "Çikolata", "Film", "Otizm"]
+  },
+  {
+    "keyword": "Forvet",
+    "tabus": ["Futbol", "Gol", "Santrafor", "Hücum", "Top"]
+  },
+  {
+    "keyword": "Fotosentez",
+    "tabus": ["Işık", "Bitki", "Karbondioksit", "Oksijen", "Klorofil"]
+  },
+  {
+    "keyword": "Fransa",
+    "tabus": ["Paris", "Avrupa", "Eyfel", "Şarap", "Mutfak"]
+  },
+  {
+    "keyword": "Fransız İhtilali",
+    "tabus": ["Çağ", "Devrim", "Özgürlük", "Avrupa", "Eşitlik"]
+  },
+  {
+    "keyword": "Frappe",
+    "tabus": ["Soğuk", "Köpüklü", "Kahve", "Buz", "Yaz"]
+  },
+  {
+    "keyword": "Fren",
+    "tabus": ["Durmak", "Pedal", "Yavaşlamak", "Basmak", "Araba"]
+  },
+  {
+    "keyword": "French Press",
+    "tabus": ["Kahve", "Cam", "Demleme", "Filtre", "Piston"]
+  },
+  {
+    "keyword": "Fuar",
+    "tabus": ["Etkinlik", "Tanıtım", "Katılım", "Ürün", "Ticari"]
+  },
+  {
+    "keyword": "Fındık",
+    "tabus": ["Kabuklu", "Kuruyemiş", "Çerez", "Ordu", "Yağ"]
+  },
+  {
+    "keyword": "Fırtına",
+    "tabus": ["Rüzgar", "Deniz", "Dalga", "Tehlike", "Gemi"]
+  },
+  {
+    "keyword": "GORA",
+    "tabus": ["Cem Yılmaz", "Komedi", "Uzay", "Arif", "Film"]
+  },
+  {
+    "keyword": "Galaksi",
+    "tabus": ["Yıldız", "Samanyolu", "Evren", "Uzay", "Sistem"]
+  },
+  {
+    "keyword": "Galata Kulesi",
+    "tabus": ["İstanbul", "Karaköy", "Manzara", "Tarih", "Yüksek"]
+  },
+  {
+    "keyword": "Galatasaray",
+    "tabus": ["Sarı", "Kırmızı", "Aslan", "UltrAslan", "Kulüp"]
+  },
+  {
+    "keyword": "Galon",
+    "tabus": ["Ölçü", "Sıvı", "Litre", "Amerika", "Benzin"]
+  },
+  {
+    "keyword": "Galoş",
+    "tabus": ["Ayakkabı", "Kaplama", "Hastane", "Temizlik", "Plastik"]
+  },
+  {
+    "keyword": "Gandalf",
+    "tabus": ["Yüzük", "Büyücü", "Beyaz", "Dünya", "Frodo"]
+  },
+  {
+    "keyword": "Ganimet",
+    "tabus": ["Savaş", "Kazanç", "Mal", "Düşman", "Ele geçirmek"]
+  },
+  {
+    "keyword": "Gardiyan",
+    "tabus": ["Cezaevi", "Mahkum", "Hapishane", "Görevli", "Tutuklu"]
+  },
+  {
+    "keyword": "Gargara",
+    "tabus": ["Ağız", "Temizlik", "Boğaz", "Sıvı", "Çalkalamak"]
+  },
+  {
+    "keyword": "Gaziantep",
+    "tabus": ["Baklava", "Güneydoğu", "Baharat", "Yemek", "Tarih"]
+  },
+  {
+    "keyword": "Gelgit",
+    "tabus": ["Ay", "Su", "Kıyı", "Okyanus", "Hareket"]
+  },
+  {
+    "keyword": "Geniş Aile",
+    "tabus": ["Cevahir", "Zekai", "Dizi", "Komedi", "Ulvi"]
+  },
+  {
+    "keyword": "Gezegen",
+    "tabus": ["Güneş", "Yörünge", "Dünya", "Mars", "Sistem"]
+  },
+  {
+    "keyword": "Giray Altınok",
+    "tabus": ["Komedyen", "Prens", "Güldür", "Dizi", "Sahne"]
+  },
+  {
+    "keyword": "Gitar",
+    "tabus": ["Telli", "Müzik", "Enstrüman", "Çalmak", "Akor"]
+  },
+  {
+    "keyword": "Giuseppe Meazza",
+    "tabus": ["İnter", "San Siro", "İtalya", "Forvet", "Efsane"]
+  },
+  {
+    "keyword": "Gondol",
+    "tabus": ["Lunapark", "Eğlence", "Yukarı", "Aşağı", "Dönmek"]
+  },
+  {
+    "keyword": "Gondol",
+    "tabus": ["Lunapark", "Eğlence", "Yukarı", "Aşağı", "Dönmek"]
+  },
+  {
+    "keyword": "Goodfellas",
+    "tabus": ["Mafya", "Scorsese", "Henry Hill", "Film", "Taraftar"]
+  },
+  {
+    "keyword": "Google",
+    "tabus": ["Arama", "Android", "Harita", "Mail", "Motor"]
+  },
+  {
+    "keyword": "Gurbetçi",
+    "tabus": ["Yurtdışı", "Çalışmak", "Memleket", "Sınır", "Göç"]
+  },
+  {
+    "keyword": "Gyros",
+    "tabus": ["Yunan", "Döner", "Pita", "Sos", "Et"]
+  },
+  {
+    "keyword": "Gökdelen",
+    "tabus": ["Yüksek", "Kat", "Bina", "Şehir", "İnşaat"]
+  },
+  {
+    "keyword": "Gökkuşağı",
+    "tabus": ["Renk", "Yağmur", "Güneş", "Halka", "Doğa"]
+  },
+  {
+    "keyword": "Gölet",
+    "tabus": ["Su", "Küçük", "Yapay", "Balık", "Doğa"]
+  },
+  {
+    "keyword": "Gönye",
+    "tabus": ["Açı", "Ölçü", "Derece", "Cetvel", "Çizim"]
+  },
+  {
+    "keyword": "Görümce",
+    "tabus": ["Kardeş", "Kayın", "Aile", "Kadın", "Evlilik"]
+  },
+  {
+    "keyword": "Göz Doktoru",
+    "tabus": ["Kontrol", "Muayene", "Bozuk", "Lens", "Görme"]
+  },
+  {
+    "keyword": "Göz Kalemi",
+    "tabus": ["Eyeliner", "Sürme", "Makyaj", "Siyah", "Göz"]
+  },
+  {
+    "keyword": "Gözdağı",
+    "tabus": ["Korkutmak", "Tehdit", "Baskı", "Uyarı", "Vermek"]
+  },
+  {
+    "keyword": "Göçebe",
+    "tabus": ["Yerleşik", "Çadır", "Sürekli", "Taşınmak", "Hayat"]
+  },
+  {
+    "keyword": "Gübre",
+    "tabus": ["Toprak", "Bitki", "Hayvan", "Doğal", "Verim"]
+  },
+  {
+    "keyword": "Güllaç",
+    "tabus": ["Kağıt", "Tatlı", "Süt", "Ramazan", "Nar"]
+  },
+  {
+    "keyword": "Gülşen",
+    "tabus": ["Bangır", "Sahne", "Klip", "Şarkı", "Müzik"]
+  },
+  {
+    "keyword": "Gümüş",
+    "tabus": ["Metal", "Element", "Takı", "Değerli", "Renk"]
+  },
+  {
+    "keyword": "Güneş",
+    "tabus": ["Yıldız", "Işık", "Isı", "Dünya", "Merkez"]
+  },
+  {
+    "keyword": "Güneş Enerjisi",
+    "tabus": ["Panel", "Yenilenebilir", "Işık", "Elektrik", "Doğa"]
+  },
+  {
+    "keyword": "Güneş Kremi",
+    "tabus": ["Faktör", "Deniz", "Cilt", "Koruma", "Yaz"]
+  },
+  {
+    "keyword": "Güneş Tutulması",
+    "tabus": ["Ay", "Gökyüzü", "Karanlık", "Doğa", "Olay"]
+  },
+  {
+    "keyword": "Gürcistan",
+    "tabus": ["Tiflis", "Komşu", "Kafkasya", "Ülke", "Doğu"]
+  },
+  {
+    "keyword": "Güç Yüzükleri",
+    "tabus": ["Orta", "Amazon", "Dizi", "Elf", "Yüzük"]
+  },
+  {
+    "keyword": "Hacker",
+    "tabus": ["Siber", "Bilgisayar", "Kod", "Güvenlik", "Saldırı"]
+  },
+  {
+    "keyword": "Hadise",
+    "tabus": ["Şarkı", "Eurovision", "Pop", "Albüm", "İfşa"]
+  },
+  {
+    "keyword": "Haham",
+    "tabus": ["Yahudi", "Din", "Lider", "İnanç", "Sinagog"]
+  },
+  {
+    "keyword": "Hakan Çalhanoğlu",
+    "tabus": ["Inter", "Futbol", "Orta", "Milli", "İtalya"]
+  },
+  {
+    "keyword": "Halat",
+    "tabus": ["İp", "Bağlamak", "Gemi", "Rıhtım", "Kalın"]
+  },
+  {
+    "keyword": "Halay",
+    "tabus": ["Dans", "Halk", "Müzik", "Toplu", "Oynamak"]
+  },
+  {
+    "keyword": "Haliç",
+    "tabus": ["İstanbul", "Boynuz", "Körfez", "Su", "Boğaz"]
+  },
+  {
+    "keyword": "Halka Arz",
+    "tabus": ["Borsa", "Şirket", "Yatırım", "Hisse", "İlk"]
+  },
+  {
+    "keyword": "Halka Tatlısı",
+    "tabus": ["Yuvarlak", "Şerbet", "Sert", "Tulumba", "Sokak"]
+  },
+  {
+    "keyword": "Halısaha",
+    "tabus": ["Futbol", "Çim", "Maç", "Ayakkabı", "Yapmak"]
+  },
+  {
+    "keyword": "Hammadde",
+    "tabus": ["İşlenmemiş", "Malzeme", "Girdi", "Kaynaktan", "Ürün"]
+  },
+  {
+    "keyword": "Hamak",
+    "tabus": ["Yatmak", "İp", "Ağaç", "Bahçe", "Dinlenmek"]
+  },
+  {
+    "keyword": "Hamam",
+    "tabus": ["Terlemek", "Su", "Temizlik", "Mermer", "Peştemal"]
+  },
+  {
+    "keyword": "Hamsi",
+    "tabus": ["Deniz", "Balık", "Tava", "Pilav", "Mevsim"]
+  },
+  {
+    "keyword": "Hamsi Tava",
+    "tabus": ["Balık", "Kızartma", "Deniz", "Un", "Tava"]
+  },
+  {
+    "keyword": "Hamsili Pilav",
+    "tabus": ["Deniz", "Balık", "Pirinç", "Fırın", "Yemek"]
+  },
+  {
+    "keyword": "Harakiri",
+    "tabus": ["Samuray", "Japonya", "Onur", "İntihar", "Film"]
+  },
+  {
+    "keyword": "Harcırah",
+    "tabus": ["Para", "Görev", "Yol", "Devlet", "Masraf"]
+  },
+  {
+    "keyword": "Harem",
+    "tabus": ["Osmanlı", "Kadın", "Saray", "Yasak", "Padişah"]
+  },
+  {
+    "keyword": "Harry Potter",
+    "tabus": ["Büyü", "Film", "Asa", "Okul", "Sihir"]
+  },
+  {
+    "keyword": "Harç",
+    "tabus": ["Ücret", "Ödemek", "Devlet", "Eğitim", "Dönem"]
+  },
+  {
+    "keyword": "Hava Durumu",
+    "tabus": ["Yağış", "Gökyüzü", "Bulut", "Güneş", "Rapor"]
+  },
+  {
+    "keyword": "Hayat Bilgisi",
+    "tabus": ["Ders", "Dizi", "Okul", "Öğretmen", "Müfredat"]
+  },
+  {
+    "keyword": "Haydarpaşa Garı",
+    "tabus": ["İstanbul", "Tarihî", "Tren", "Bina", "Kadıköy"]
+  },
+  {
+    "keyword": "Heimlich Manevrası",
+    "tabus": ["Boğulma", "Yardım", "Nefes", "Karın", "Kurtarmak"]
+  },
+  {
+    "keyword": "Helikopter",
+    "tabus": ["Pervane", "Uçmak", "Pilot", "Hava", "Acil"]
+  },
+  {
+    "keyword": "Helyum",
+    "tabus": ["Element", "Balon", "Soygaz", "Hafif", "Gaz"]
+  },
+  {
+    "keyword": "Hemşire",
+    "tabus": ["Hasta", "Hastane", "Serum", "Bakım", "Doktor"]
+  },
+  {
+    "keyword": "Hentbol",
+    "tabus": ["Top", "Kale", "El", "Saha", "Oyun"]
+  },
+  {
+    "keyword": "Hera",
+    "tabus": ["Evlilik", "Tanrıça", "Yunan", "Zeus", "Mitoloji"]
+  },
+  {
+    "keyword": "Hidrojen",
+    "tabus": ["Element", "Gaz", "Hafif", "Evrensel", "Yanıcı"]
+  },
+  {
+    "keyword": "Hindistan",
+    "tabus": ["Delhi", "Mumbai", "Baharat", "Asya", "Nüfus"]
+  },
+  {
+    "keyword": "Hindistan Cevizi",
+    "tabus": ["Tropikal", "Sert", "Süt", "Kabuğu", "Palmiye"]
+  },
+  {
+    "keyword": "Hipermetrop",
+    "tabus": ["Uzak", "Yakın", "Gözlük", "Odak", "Lens"]
+  },
+  {
+    "keyword": "Hollanda",
+    "tabus": ["Amsterdam", "Lale", "Değirmen", "Kanal", "Bisiklet"]
+  },
+  {
+    "keyword": "Hoparlör",
+    "tabus": ["Ses", "Müzik", "Cihaz", "Yüksek", "Bluetooth"]
+  },
+  {
+    "keyword": "Hudut",
+    "tabus": ["Sınır", "Kapı", "Geçmek", "Korumak", "Asker"]
+  },
+  {
+    "keyword": "Hörgüç",
+    "tabus": ["Deve", "Sırt", "Su", "Çöl", "Tümsek"]
+  },
+  {
+    "keyword": "Hücre",
+    "tabus": ["Canlı", "Doku", "Çekirdek", "Organizma", "Temel"]
+  },
+  {
+    "keyword": "Hüviyet",
+    "tabus": ["Kimlik", "Belge", "Nüfus", "Kişi", "Resmi"]
+  },
+  {
+    "keyword": "Hızlı ve Öfkeli",
+    "tabus": ["Film", "Araba", "Yarış", "Aksiyon", "Tokyo"]
+  },
+  {
+    "keyword": "Ihlamur",
+    "tabus": ["Bitki", "Koku", "Soğuk", "Demlik", "Sarı"]
+  },
+  {
+    "keyword": "Instagram",
+    "tabus": ["Hikaye", "Reels", "Fotoğraf", "Beğeni", "Takipçi"]
+  },
+  {
+    "keyword": "Irak",
+    "tabus": ["Bağdat", "Savaş", "Komşu", "Ülke", "Petrol"]
+  },
+  {
+    "keyword": "Ispanak",
+    "tabus": ["Demir", "Yeşil", "Sebze", "Yemek", "Temel Reis"]
+  },
+  {
+    "keyword": "Jandarma",
+    "tabus": ["Asker", "Kırsal", "Güvenlik", "Karakol", "Devriye"]
+  },
+  {
+    "keyword": "Japonya",
+    "tabus": ["Tokyo", "Anime", "Atom", "Teknoloji", "Asya"]
+  },
+  {
+    "keyword": "Jet",
+    "tabus": ["Hız", "Motor", "Savaş", "Ses", "Pilot"]
+  },
+  {
+    "keyword": "Joe Biden",
+    "tabus": ["Amerika", "Başkan", "Demokrat", "Seçim", "Yaşlı"]
+  },
+  {
+    "keyword": "Joker",
+    "tabus": ["Batman", "Mor", "Kötü", "Kahkaha", "Palyaço"]
+  },
+  {
+    "keyword": "Justin Bieber",
+    "tabus": ["Şarkıcı", "Kanada", "Pop", "Erkek", "Albüm"]
+  },
+  {
+    "keyword": "Jüpon",
+    "tabus": ["Etek", "İç", "Kadın", "Giysi", "Alt"]
+  },
+  {
+    "keyword": "Kablosuz Kulaklık",
+    "tabus": ["Bluetooth", "Müzik", "Ses", "Telefon", "Taşınabilir"]
+  },
+  {
+    "keyword": "Kabotaj",
+    "tabus": ["Deniz", "Taşıma", "Yasa", "Türk", "Gemi"]
+  },
+  {
+    "keyword": "Kadayıf",
+    "tabus": ["Şerbet", "Tatlı", "Tel", "Fıstık", "Yaşlı"]
+  },
+  {
+    "keyword": "Kadıköy Boğası",
+    "tabus": ["Mustafa", "Heykel", "Taylan", "Fenerbahçe", "Film"]
+  },
+  {
+    "keyword": "Kadınlar Günü",
+    "tabus": ["Mart", "Eşitlik", "Çiçek", "Kutlama", "Hak"]
+  },
+  {
+    "keyword": "Kafkaslar",
+    "tabus": ["Dağ", "Bölge", "Avrasya", "Doğu", "Sınır"]
+  },
+  {
+    "keyword": "Kahire",
+    "tabus": ["Mısır", "Nil", "Piramit", "Şehir", "Çöl"]
+  },
+  {
+    "keyword": "Kahvaltı",
+    "tabus": ["Yumurta", "Peynir", "Çay", "Ekmek", "Sabah"]
+  },
+  {
+    "keyword": "Kahve",
+    "tabus": ["Sabah", "Fincan", "Kafein", "Sıcak", "İçmek"]
+  },
+  {
+    "keyword": "Kainat",
+    "tabus": ["Evren", "Uzay", "Bütün", "Yıldız", "Gezegen"]
+  },
+  {
+    "keyword": "Kaju",
+    "tabus": ["Kuruyemiş", "Fıstık", "Tuzlu", "Atıştırmalık", "Kabuk"]
+  },
+  {
+    "keyword": "Kaktüs",
+    "tabus": ["Çöl", "Diken", "Su", "Saksı", "Yeşil"]
+  },
+  {
+    "keyword": "Kalp",
+    "tabus": ["Organ", "Damar", "Atış", "Kan", "Göğüs"]
+  },
+  {
+    "keyword": "Kalpazan",
+    "tabus": ["Sahte", "Para", "Baskı", "Suç", "Hırsız"]
+  },
+  {
+    "keyword": "Kalın Bağırsak",
+    "tabus": ["Sindirim", "Organ", "Boşaltım", "Karın", "Vücut"]
+  },
+  {
+    "keyword": "Kamikaze",
+    "tabus": ["Japonya", "Saldırı", "Uçak", "İntihar", "Savaş"]
+  },
+  {
+    "keyword": "Kamp",
+    "tabus": ["Çadır", "Orman", "Ateş", "Tulum", "Doğa"]
+  },
+  {
+    "keyword": "Kampüs",
+    "tabus": ["Üniversite", "Bina", "Öğrenci", "Alan", "Çimen"]
+  },
+  {
+    "keyword": "Kanada",
+    "tabus": ["Ülke", "Amerika", "Komşu", "Soğuk", "Kuzey"]
+  },
+  {
+    "keyword": "Kanarya",
+    "tabus": ["Kuş", "Sarı", "Kafes", "Şarkı", "Fenerbahçe"]
+  },
+  {
+    "keyword": "Kanaviçe",
+    "tabus": ["İşleme", "Desen", "Çarpı", "Kumaş", "Renkli"]
+  },
+  {
+    "keyword": "Kanguru",
+    "tabus": ["Avustralya", "Zıplamak", "Hayvan", "Keseli", "Anne"]
+  },
+  {
+    "keyword": "Kantin",
+    "tabus": ["Okul", "Yemek", "Atıştırmalık", "Alışveriş", "Öğrenci"]
+  },
+  {
+    "keyword": "Kanyon",
+    "tabus": ["Yarık", "Derin", "Kaya", "Doğa", "Büyük"]
+  },
+  {
+    "keyword": "Kapitülasyon",
+    "tabus": ["Ticaret", "Vergi", "Avrupa", "Ayrıcalık", "Osmanlı"]
+  },
+  {
+    "keyword": "Kaplan",
+    "tabus": ["Hayvan", "Çizgi", "Asya", "Yırtıcı", "Kedi"]
+  },
+  {
+    "keyword": "Kaplıca",
+    "tabus": ["Sıcak", "Şifa", "Mineral", "Termal", "Banyo"]
+  },
+  {
+    "keyword": "Kaptan",
+    "tabus": ["Gemi", "Uçak", "Sürmek", "Yönetmek", "Deniz"]
+  },
+  {
+    "keyword": "Kaptan Amerika",
+    "tabus": ["Marvel", "Kalkan", "Kahraman", "Film", "Asker"]
+  },
+  {
+    "keyword": "Kaput",
+    "tabus": ["Motor", "Araç", "Ön", "Açmak", "Tamir"]
+  },
+  {
+    "keyword": "Kara Delik",
+    "tabus": ["Çekim", "Işık", "Siyah", "Evren", "Merkez"]
+  },
+  {
+    "keyword": "Kara Şövalye",
+    "tabus": ["Batman", "Joker", "Gotham", "Yarasa", "Film"]
+  },
+  {
+    "keyword": "Karadağ",
+    "tabus": ["Ülke", "Balkan", "Adriyatik", "Tatil", "Avrupa"]
+  },
+  {
+    "keyword": "Karate",
+    "tabus": ["Japonya", "Spor", "Uzak", "Kuşak", "Dövüş"]
+  },
+  {
+    "keyword": "Karavan",
+    "tabus": ["Konaklama", "Tatil", "Araç", "Kamp", "Ev"]
+  },
+  {
+    "keyword": "Karbon",
+    "tabus": ["Kömür", "Organik", "Elmas", "Grafit", "Element"]
+  },
+  {
+    "keyword": "Karga",
+    "tabus": ["Siyah", "Kuş", "Zeki", "Ses", "Uçmak"]
+  },
+  {
+    "keyword": "Kariyer",
+    "tabus": ["İş", "Meslek", "Hedef", "Plan", "Başarı"]
+  },
+  {
+    "keyword": "Karpuz",
+    "tabus": ["Yaz", "Serin", "Kırmızı", "Çekirdek", "Tatlı"]
+  },
+  {
+    "keyword": "Kartal",
+    "tabus": ["Hayvan", "Kuş", "Kanat", "Uçmak", "Beşiktaş"]
+  },
+  {
+    "keyword": "Kartal Yuvası",
+    "tabus": ["Beşiktaş", "Mağaza", "Forma", "Taraftar", "Hayvan"]
+  },
+  {
+    "keyword": "Kasiyer",
+    "tabus": ["Ödeme", "Para", "Fiş", "Kasa", "Görevli"]
+  },
+  {
+    "keyword": "Katalizör",
+    "tabus": ["Tepkime", "Hız", "Kimya", "Molekül", "Enzim"]
+  },
+  {
+    "keyword": "Katarsis",
+    "tabus": ["Arınma", "Duygu", "Tiyatro", "Kavram", "Tragedya"]
+  },
+  {
+    "keyword": "Kate Winslet",
+    "tabus": ["Oyuncu", "Titanic", "Hollywood", "Oscar", "Film"]
+  },
+  {
+    "keyword": "Kavun",
+    "tabus": ["Yuvarlak", "Tatlı", "Sarı", "Yaz", "Çekirdek"]
+  },
+  {
+    "keyword": "Kaymak",
+    "tabus": ["Süt", "Tatlı", "Kahvaltı", "Yoğun", "Antep"]
+  },
+  {
+    "keyword": "Kaynana",
+    "tabus": ["Anne", "Gelin", "Evlilik", "Kadın", "Aile"]
+  },
+  {
+    "keyword": "Kayyum",
+    "tabus": ["Atama", "Belediye", "Devlet", "Yönetim", "Mahkeme"]
+  },
+  {
+    "keyword": "Kayı Boyu",
+    "tabus": ["Osmanlı", "Oğuz", "Bayrak", "Diriliş", "Tarih"]
+  },
+  {
+    "keyword": "Kayısı",
+    "tabus": ["Sarı", "Meyve", "Malatya", "Tatlı", "Yaz"]
+  },
+  {
+    "keyword": "Kefil",
+    "tabus": ["Kredi", "Borç", "Söz", "Banka", "İmza"]
+  },
+  {
+    "keyword": "Kefir",
+    "tabus": ["Probiyotik", "Fermente", "Yoğurt", "Süt", "Asit"]
+  },
+  {
+    "keyword": "Kelebek",
+    "tabus": ["Kanat", "Çiçek", "Renkli", "Tırtıl", "Uçmak"]
+  },
+  {
+    "keyword": "Kelek",
+    "tabus": ["Kavun", "Karpuz", "Meyve", "Tat", "Sebze"]
+  },
+  {
+    "keyword": "Kelepçe",
+    "tabus": ["Polis", "Bilek", "Metal", "Tutuklama", "Güvenlik"]
+  },
+  {
+    "keyword": "Kemal Sunal",
+    "tabus": ["Hababam", "Şaban", "Oyuncu", "Film", "Türk"]
+  },
+  {
+    "keyword": "Kemalpaşa Tatlısı",
+    "tabus": ["Şerbet", "Bursa", "Bayram", "Yuvarlak", "Atatürk"]
+  },
+  {
+    "keyword": "Keman",
+    "tabus": ["Yay", "Tel", "Çalgı", "Klasik", "Müzik"]
+  },
+  {
+    "keyword": "Kemençe",
+    "tabus": ["Karadeniz", "Enstrüman", "Müzik", "Yaylı", "Çalmak"]
+  },
+  {
+    "keyword": "Kenan Yıldız",
+    "tabus": ["Futbolcu", "Juventus", "Milli", "Genç", "Forvet"]
+  },
+  {
+    "keyword": "Kertenkele",
+    "tabus": ["Sürüngen", "Kuyruk", "Duvar", "Küçük", "Yeşil"]
+  },
+  {
+    "keyword": "Kestane",
+    "tabus": ["Kış", "Soba", "Şeker", "Kabuk", "Kahverengi"]
+  },
+  {
+    "keyword": "Ketçap",
+    "tabus": ["Domates", "Sos", "Hamburger", "Kırmızı", "Patates"]
+  },
+  {
+    "keyword": "Kevin De Bruyne",
+    "tabus": ["Belçika", "Manchester City", "Asist", "Orta", "İngiltere"]
+  },
+  {
+    "keyword": "Kibrit",
+    "tabus": ["Alev", "Çakmak", "Kutu", "Yanmak", "Odun"]
+  },
+  {
+    "keyword": "Kilise",
+    "tabus": ["Hristiyan", "İsa", "İbadet", "Haç", "Çan"]
+  },
+  {
+    "keyword": "Kiraz",
+    "tabus": ["Kırmızı", "Sap", "Tatlı", "Yaz", "Ağaç"]
+  },
+  {
+    "keyword": "Kirpi",
+    "tabus": ["Diken", "Hayvan", "Savunma", "Sonic", "Küçük"]
+  },
+  {
+    "keyword": "Kivi Çayı",
+    "tabus": ["Meyve", "Tatlı", "Sıcak", "Egzotik", "Yeşil"]
+  },
+  {
+    "keyword": "Kişisel Veri",
+    "tabus": ["Gizlilik", "Kimlik", "Kanun", "Bilgi", "Koruma"]
+  },
+  {
+    "keyword": "Klima",
+    "tabus": ["Soğuk", "Sıcak", "Hava", "Cihaz", "Yaz"]
+  },
+  {
+    "keyword": "Klinik",
+    "tabus": ["Hastane", "Tedavi", "Doktor", "Muayene", "Sağlık"]
+  },
+  {
+    "keyword": "Klorofil",
+    "tabus": ["Yeşil", "Bitki", "Fotosentez", "Yaprak", "Pigment"]
+  },
+  {
+    "keyword": "Koala",
+    "tabus": ["Avustralya", "Ağaç", "Tembel", "Yaprak", "Hayvan"]
+  },
+  {
+    "keyword": "Koalisyon",
+    "tabus": ["İttifak", "Hükümet", "Parti", "Ortaklık", "Anlaşma"]
+  },
+  {
+    "keyword": "Kokpit",
+    "tabus": ["Pilot", "Uçak", "Kabin", "Kontrol", "Gösterge"]
+  },
+  {
+    "keyword": "Kokteyl",
+    "tabus": ["İçecek", "Alkol", "Karışım", "Bar", "Meyve"]
+  },
+  {
+    "keyword": "Kol Böreği",
+    "tabus": ["Pastane", "Kıyma", "Patates", "Hamur", "Kahvaltı"]
+  },
+  {
+    "keyword": "Kol Saati",
+    "tabus": ["Zaman", "Dakika", "Bilek", "Organ", "Sol"]
+  },
+  {
+    "keyword": "Koleksiyon",
+    "tabus": ["Tasarım", "Sezon", "Moda", "Seri", "Biriktirmek"]
+  },
+  {
+    "keyword": "Koli Bandı",
+    "tabus": ["Paket", "Kapatmak", "Yapışkan", "Kutu", "Şeffaf"]
+  },
+  {
+    "keyword": "Kolonoskopi",
+    "tabus": ["Bağırsak", "İnceleme", "Kamera", "Hastane", "Kontrol"]
+  },
+  {
+    "keyword": "Kombine",
+    "tabus": ["Maç", "Bilet", "Tribün", "Sezon", "Taraftar"]
+  },
+  {
+    "keyword": "Komiser",
+    "tabus": ["Polis", "Rütbe", "Emniyet", "Amir", "Güvenlik"]
+  },
+  {
+    "keyword": "Komisyon",
+    "tabus": ["Grup", "Toplantı", "Oran", "Karar", "Pay"]
+  },
+  {
+    "keyword": "Kompozisyon",
+    "tabus": ["Yazı", "Giriş", "Gelişme", "Sonuç", "Düşünce"]
+  },
+  {
+    "keyword": "Konferans Ligi",
+    "tabus": ["UEFA", "Turnuva", "Avrupa", "Kupa", "Maç"]
+  },
+  {
+    "keyword": "Kongre",
+    "tabus": ["Toplantı", "Salon", "Siyasi", "Konferans", "Delege"]
+  },
+  {
+    "keyword": "Konsolosluk",
+    "tabus": ["Vize", "Temsilci", "Yurtdışı", "Resmi", "Pasaport"]
+  },
+  {
+    "keyword": "Konteyner",
+    "tabus": ["Taşıma", "Yük", "Gemi", "Metal", "Kutu"]
+  },
+  {
+    "keyword": "Koşu Bandı",
+    "tabus": ["Spor", "Yürümek", "Koşmak", "Fitness", "Makine"]
+  },
+  {
+    "keyword": "Kravat",
+    "tabus": ["Boyun", "Gömlek", "Takım", "Resmi", "Aksesuar"]
+  },
+  {
+    "keyword": "Kredi Kartı",
+    "tabus": ["Ödeme", "Banka", "Temassız", "Borç", "Limit"]
+  },
+  {
+    "keyword": "Krem Peynir",
+    "tabus": ["Sürmek", "Kahvaltı", "Yumuşak", "Süt", "Ekmek"]
+  },
+  {
+    "keyword": "Kriko",
+    "tabus": ["Araç", "Kaldırmak", "Lastik", "Tamir", "Alet"]
+  },
+  {
+    "keyword": "Kripto Para",
+    "tabus": ["Bitcoin", "Ethereum", "Cüzdan", "Borsa", "Token"]
+  },
+  {
+    "keyword": "Kronik",
+    "tabus": ["Uzun", "Hastalık", "Sürekli", "Sakatlık", "Durum"]
+  },
+  {
+    "keyword": "Kruvazör",
+    "tabus": ["Gemi", "Askeri", "Donanma", "Büyük", "Savaş"]
+  },
+  {
+    "keyword": "Kuantum",
+    "tabus": ["Fizik", "Parçacık", "Enerji", "Işık", "Atom"]
+  },
+  {
+    "keyword": "Kule",
+    "tabus": ["Kontrol", "Havalimanı", "İletişim", "İzin", "Telsiz"]
+  },
+  {
+    "keyword": "Kumanda",
+    "tabus": ["Televizyon", "Tuş", "Cihaz", "Uzak", "Basmak"]
+  },
+  {
+    "keyword": "Kumaş",
+    "tabus": ["Doku", "Pamuk", "Polyester", "İplik", "Malzeme"]
+  },
+  {
+    "keyword": "Kurban Bayramı",
+    "tabus": ["Kesmek", "İbadet", "Büyükbaş", "Fakir", "Din"]
+  },
+  {
+    "keyword": "Kurbağa",
+    "tabus": ["Zıplamak", "Yeşil", "Sürüngen", "Su", "Ses"]
+  },
+  {
+    "keyword": "Kurgu",
+    "tabus": ["Montaj", "Kesmek", "Düzenleme", "Görüntü", "Program"]
+  },
+  {
+    "keyword": "Kurt Adam",
+    "tabus": ["Ay", "Gece", "Dönüşmek", "Korku", "Yaratık"]
+  },
+  {
+    "keyword": "Kurtlar Vadisi",
+    "tabus": ["Polat", "Dizi", "Devlet", "Aksiyon", "Türkiye"]
+  },
+  {
+    "keyword": "Kurtuluş Savaşı",
+    "tabus": ["İşgal", "Bağımsızlık", "Atatürk", "Cephe", "Türkiye"]
+  },
+  {
+    "keyword": "Kuru Fasulye",
+    "tabus": ["Yemek", "Gaz", "Turuncu", "Sucuk", "Pilav"]
+  },
+  {
+    "keyword": "Kuru Pasta",
+    "tabus": ["Çay", "Kurabiye", "Tatlı", "Fırın", "Tabak"]
+  },
+  {
+    "keyword": "Kurultay",
+    "tabus": ["Toplantı", "Parti", "Seçim", "Delege", "Aday"]
+  },
+  {
+    "keyword": "Kutsal Kitap",
+    "tabus": ["Din", "İncil", "Kur’an", "Tevrat", "İnanç"]
+  },
+  {
+    "keyword": "Kutup Ayısı",
+    "tabus": ["Soğuk", "Buzul", "Büyük", "Vahşi", "Beyaz"]
+  },
+  {
+    "keyword": "Kuvvet",
+    "tabus": ["İtmek", "Çekmek", "Newton", "Etki", "Hareket"]
+  },
+  {
+    "keyword": "Kuyumcu",
+    "tabus": ["Altın", "Takı", "Bilezik", "Yüzük", "Bozdurmak"]
+  },
+  {
+    "keyword": "Kuzen",
+    "tabus": ["Akraba", "Amca", "Çocuk", "Hala", "Teyze"]
+  },
+  {
+    "keyword": "Kuzey Işıkları",
+    "tabus": ["Aurora", "Işık", "Gökyüzü", "Kutup", "Doğa"]
+  },
+  {
+    "keyword": "Kuzu Çevirme",
+    "tabus": ["Et", "Şiş", "Döndürmek", "Ateş", "Izgara"]
+  },
+  {
+    "keyword": "Kylian Mbappé",
+    "tabus": ["Fransa", "Paris", "Hız", "Forvet", "Kupa"]
+  },
+  {
+    "keyword": "Kömür",
+    "tabus": ["Yakıt", "Maden", "Isı", "Siyah", "Enerji"]
+  },
+  {
+    "keyword": "Körebe",
+    "tabus": ["Göz", "Bez", "Yakalamak", "Oyun", "El"]
+  },
+  {
+    "keyword": "Külüstür",
+    "tabus": ["Eski", "Bozuk", "Araba", "Hurda", "Yavaş"]
+  },
+  {
+    "keyword": "Künye",
+    "tabus": ["Bileklik", "İsim", "Asker", "Etiket", "Metal"]
+  },
+  {
+    "keyword": "Kürdan",
+    "tabus": ["Diş", "Çubuk", "Ahşap", "İnce", "Temizlemek"]
+  },
+  {
+    "keyword": "Küre",
+    "tabus": ["Daire", "Yuvarlak", "Geometrik", "Yüzey", "Merkez"]
+  },
+  {
+    "keyword": "Kütüphane",
+    "tabus": ["Kitap", "Çalışmak", "Sessizlik", "Masa", "Araştırma"]
+  },
+  {
+    "keyword": "Küvet",
+    "tabus": ["Banyo", "Su", "Duş", "Köpük", "Yıkanmak"]
+  },
+  {
+    "keyword": "Kıble",
+    "tabus": ["Yön", "Kabe", "Namaz", "Dönmek", "İbadet"]
+  },
+  {
+    "keyword": "Kına",
+    "tabus": ["Düğün", "El", "Gece", "Gelin", "Türk"]
+  },
+  {
+    "keyword": "Kıskançlık",
+    "tabus": ["Haset", "Kıyas", "Duygu", "Rahatsızlık", "İlişki"]
+  },
+  {
+    "keyword": "Kısır",
+    "tabus": ["Bulgur", "Salça", "Maydanoz", "Çay", "Gün"]
+  },
+  {
+    "keyword": "Kıta",
+    "tabus": ["Asya", "Avrupa", "Afrika", "Bölge", "Dünya"]
+  },
+  {
+    "keyword": "Kıyamet",
+    "tabus": ["Son", "Dünya", "Felaket", "Yıkım", "Din"]
+  },
+  {
+    "keyword": "Kız Kulesi",
+    "tabus": ["İstanbul", "Boğaz", "Üsküdar", "Galata", "Efsane"]
+  },
+  {
+    "keyword": "Kız İstemek",
+    "tabus": ["Çiçek", "Çikolata", "Aile", "Damat", "Söz"]
+  },
+  {
+    "keyword": "Kızartma",
+    "tabus": ["Tava", "Yağ", "Sıcak", "Sebze", "Ocak"]
+  },
+  {
+    "keyword": "Kızma Birader",
+    "tabus": ["Zar", "Tahta", "Renk", "Oyun", "İlerlemek"]
+  },
+   {
+    "keyword": "Kar Lastiği",
+    "tabus": ["Araba", "Mevsim", "Önlem", "Kış", "Soğuk"]
+  },
+  {
+    "keyword": "Kış Lastiği",
+    "tabus": ["Araba", "Mevsim", "Önlem", "Kar", "Soğuk"]
+  },
+  {
+    "keyword": "Labirent",
+    "tabus": ["Yol", "Çıkmaz", "Karmaşık", "Duvar", "Kayıp"]
+  },
+  {
+    "keyword": "Lagün",
+    "tabus": ["Kıyı", "Göl", "Deniz", "Kumsal", "Tuzlu"]
+  },
+  {
+    "keyword": "Lahmacun",
+    "tabus": ["Kıyma", "Hamur", "Fırın", "Yuvarlak", "Ayran"]
+  },
+  {
+    "keyword": "Laiklik",
+    "tabus": ["Din", "Devlet", "Ayrım", "İnanç", "Anayasa"]
+  },
+  {
+    "keyword": "Lale",
+    "tabus": ["Hollanda", "İstanbul", "Çiçek", "Soğan", "Bahçe"]
+  },
+  {
+    "keyword": "Lama",
+    "tabus": ["Tükürmek", "Amerika", "Hayvan", "Yün", "Boyun"]
+  },
+  {
+    "keyword": "Latte",
+    "tabus": ["Süt", "Espresso", "Köpük", "Barista", "Kahve"]
+  },
+  {
+    "keyword": "Laz",
+    "tabus": ["Karadeniz", "Kültür", "Fındık", "Fıkra", "Şive"]
+  },
+  {
+    "keyword": "Lazanya",
+    "tabus": ["Makarna", "Katman", "İtalyan", "Peynir", "Fırın"]
+  },
+  {
+    "keyword": "Leblebi",
+    "tabus": ["Nohut", "Kavurmak", "Kuruyemiş", "Sarı", "Çerez"]
+  },
+  {
+    "keyword": "Leonardo DiCaprio",
+    "tabus": ["Oyuncu", "Oscar", "Titanic", "Hollywood", "Yakışıklı"]
+  },
+  {
+    "keyword": "Leonardo da Vinci",
+    "tabus": ["Tablo", "Resim", "Sanatçı", "İcat", "Mona Lisa"]
+  },
+  {
+    "keyword": "Leyjoner",
+    "tabus": ["Asker", "Yabancı", "Fransa", "Ordu", "Tarih"]
+  },
+  {
+    "keyword": "Liman",
+    "tabus": ["Gemi", "Deniz", "Yük", "Şehir", "Kıyı"]
+  },
+  {
+    "keyword": "Link",
+    "tabus": ["Bağlantı", "İnternet", "Tıklamak", "Web", "Adres"]
+  },
+  {
+    "keyword": "Lionel Messi",
+    "tabus": ["Arjantin", "Barcelona", "Futbol", "Ronaldo", "Kupa"]
+  },
+  {
+    "keyword": "Lokum",
+    "tabus": ["Şeker", "Jelibon", "Küçük", "Hamur", "Yumuşak"]
+  },
+  {
+    "keyword": "Lunapark",
+    "tabus": ["Eğlence", "Gondol", "Çarpışan", "Oyuncak", "Bilet"]
+  },
+  {
+    "keyword": "Maaş",
+    "tabus": ["Para", "Ay", "Gelir", "Ödeme", "Çalışmak"]
+  },
+  {
+    "keyword": "Madalya",
+    "tabus": ["Ödül", "Altın", "Spor", "Derece", "Tören"]
+  },
+  {
+    "keyword": "Madrid",
+    "tabus": ["İspanya", "Başkent", "Şehir", "Barcelona", "Orta"]
+  },
+  {
+    "keyword": "Makarna",
+    "tabus": ["Spagetti", "Yemek", "Haşlamak", "İtalya", "Sos"]
+  },
+  {
+    "keyword": "Maki",
+    "tabus": ["Bitki", "Akdeniz", "Çalı", "Kurak", "Kısa"]
+  },
+  {
+    "keyword": "Malazgirt",
+    "tabus": ["1071", "Kapı", "Bizans", "Zafer", "Türk"]
+  },
+  {
+    "keyword": "Mandalina",
+    "tabus": ["Portakal", "Kabuk", "Turuncu", "Tatlı", "Kış"]
+  },
+  {
+    "keyword": "Manga",
+    "tabus": ["Çizgi", "Roman", "Japon", "Anime", "Hikaye"]
+  },
+  {
+    "keyword": "Mangal",
+    "tabus": ["Köfte", "Piknik", "Izgara", "Ateş", "Barbekü"]
+  },
+  {
+    "keyword": "Mango",
+    "tabus": ["Tropikal", "Tatlı", "Turuncu", "Yumuşak", "Meyve"]
+  },
+  {
+    "keyword": "Manifest",
+    "tabus": ["Dilek", "Şarkı", "Grup", "Kız", "Altı"]
+  },
+  {
+    "keyword": "Manken",
+    "tabus": ["Defile", "Kıyafet", "Yürümek", "Vücut", "Güzellik"]
+  },
+  {
+    "keyword": "Mantar",
+    "tabus": ["Şemsiye", "Orman", "Yemek", "Zehir", "Toprak"]
+  },
+  {
+    "keyword": "Mantı",
+    "tabus": ["Hamur", "Yoğurt", "Sarımsak", "Kayseri", "Yemek"]
+  },
+  {
+    "keyword": "Manzara",
+    "tabus": ["Görünüm", "Doğa", "Bakmak", "Fotoğraf", "Yükseklik"]
+  },
+  {
+    "keyword": "Maraş Dondurması",
+    "tabus": ["Soğuk", "Süt", "Salep", "Sert", "Beyaz"]
+  },
+  {
+    "keyword": "Mario",
+    "tabus": ["Nintendo", "Tamirci", "Prenses", "Luigi", "Atari"]
+  },
+  {
+    "keyword": "Marmara Bölgesi",
+    "tabus": ["İstanbul", "Sanayi", "Trakya", "Türkiye", "Nüfus"]
+  },
+  {
+    "keyword": "Mars",
+    "tabus": ["Kırmızı", "Gezegen", "Güneş", "Uzay", "Koloni"]
+  },
+  {
+    "keyword": "Masa Tenisi",
+    "tabus": ["Küçük", "Raket", "Spor", "Top", "File"]
+  },
+  {
+    "keyword": "Masak",
+    "tabus": ["Finans", "Denetim", "Para", "Rapor", "İnceleme"]
+  },
+  {
+    "keyword": "Mastar",
+    "tabus": ["Fiil", "Yapmak", "Etmek", "Kelime", "Dil"]
+  },
+  {
+    "keyword": "Masterchef",
+    "tabus": ["Yemek", "Yarışma", "Aşçı", "Tabak", "Jüri"]
+  },
+  {
+    "keyword": "Matara",
+    "tabus": ["Su", "Kap", "Asker", "Saklamak", "Taşımak"]
+  },
+  {
+    "keyword": "Matrix",
+    "tabus": ["Neo", "Gerçeklik", "Kod", "Makine", "Simülasyon"]
+  },
+  {
+    "keyword": "Mayonez",
+    "tabus": ["Yumurta", "Sos", "Beyaz", "Sandviç", "Karışım"]
+  },
+  {
+    "keyword": "McDonald's",
+    "tabus": ["Burger", "Fast Food", "Menü", "Patates", "Restoran"]
+  },
+  {
+    "keyword": "Medcezir",
+    "tabus": ["Gelgit", "Ay", "Deniz", "Doğa", "Dizi"]
+  },
+  {
+    "keyword": "Meditasyon",
+    "tabus": ["Rahatlama", "Zihin", "Sessizlik", "Nefes", "Odaklanma"]
+  },
+  {
+    "keyword": "Mehter",
+    "tabus": ["Marş", "Davul", "Zurna", "Asker", "Müzik"]
+  },
+  {
+    "keyword": "Menemen",
+    "tabus": ["Yumurta", "Domates", "Soğan", "Tava", "Karıştırmak"]
+  },
+  {
+    "keyword": "Menfez",
+    "tabus": ["Hava", "Izgara", "Geçit", "Baca", "Duvar"]
+  },
+  {
+    "keyword": "Merih Demiral",
+    "tabus": ["Stoper", "Türkiye", "Futbol", "Savunma", "Mücadele"]
+  },
+  {
+    "keyword": "Merkez Bankası",
+    "tabus": ["Para", "Faiz", "Enflasyon", "Politika", "Kur"]
+  },
+  {
+    "keyword": "Mesai",
+    "tabus": ["Saat", "Çalışmak", "Fazla", "Ücret", "Zaman"]
+  },
+  {
+    "keyword": "Metafor",
+    "tabus": ["Benzetme", "Anlam", "Dil", "Söz", "Örnek"]
+  },
+  {
+    "keyword": "Meteor",
+    "tabus": ["Göktaşı", "Yanmak", "Atmosfer", "Düşmek", "Işık"]
+  },
+  {
+    "keyword": "Metro",
+    "tabus": ["Toplu","Ulaşım", "Vagon", "Ray", "Yeraltı"]
+  },
+  {
+    "keyword": "Metrobüs",
+    "tabus": ["Yol", "Trafik", "Durak", "Uzun", "İstanbul"]
+  },
+  {
+    "keyword": "Mevsim",
+    "tabus": ["İlkbahar", "Yaz", "Sonbahar", "Kış", "Sezon"]
+  },
+  {
+    "keyword": "Mezon",
+    "tabus": ["Parçacık", "Fizik", "Kuantum", "Atomaltı", "Nükleer"]
+  },
+  {
+    "keyword": "Michael Jackson",
+    "tabus": ["Pop", "Şarkı", "Beyaz", "Zenci", "Dans"]
+  },
+  {
+    "keyword": "Midilli",
+    "tabus": ["At", "Küçük", "Binmek", "Çocuk", "Tüy"]
+  },
+  {
+    "keyword": "Midye Dolma",
+    "tabus": ["Pilav", "Kabuk", "Limon", "Deniz", "Sokak"]
+  },
+  {
+    "keyword": "Mikrodalga",
+    "tabus": ["Fırın", "Isıtmak", "Yemek", "Elektrik", "Zaman"]
+  },
+  {
+    "keyword": "Mikroskop",
+    "tabus": ["Gözlem", "Küçük", "Laboratuvar", "Büyütmek", "Bilim"]
+  },
+  {
+    "keyword": "Milkshake",
+    "tabus": ["Süt", "Tatlı", "Dondurma", "Soğuk", "Krema"]
+  },
+  {
+    "keyword": "Milletler Cemiyeti",
+    "tabus": ["Tarih", "Barış", "Savaş", "Birleşmiş", "Devletler"]
+  },
+  {
+    "keyword": "Milletvekili",
+    "tabus": ["Meclis", "Temsil", "Parti", "Siyaset", "Yasa"]
+  },
+  {
+    "keyword": "Mimar Sinan",
+    "tabus": ["Osmanlı", "Cami", "Selimiye", "Tarih", "Sanat"]
+  },
+  {
+    "keyword": "Minder",
+    "tabus": ["Yastık", "Oturmak", "Yer", "Yumuşak", "Koltuk"]
+  },
+  {
+    "keyword": "Misafir",
+    "tabus": ["Ziyaret", "Ev", "Ağırlamak", "Gitmek", "Konuk"]
+  },
+  {
+    "keyword": "Mitokondri",
+    "tabus": ["Enerji", "Organel", "Canlı", "Güç", "Hücre"]
+  },
+  {
+    "keyword": "Miyop",
+    "tabus": ["Yakın", "Uzak", "Lens", "Gözlük", "Görme"]
+  },
+  {
+    "keyword": "Miğfer",
+    "tabus": ["Baş", "Koruma", "Kask", "Asker", "Metal"]
+  },
+  {
+    "keyword": "Modem",
+    "tabus": ["İnternet", "Wi-Fi", "Bağlantı", "Kutu", "Sinyal"]
+  },
+  {
+    "keyword": "Mola",
+    "tabus": ["Ara", "Çay", "Dinlenmek", "Kahve", "Sigara"]
+  },
+  {
+    "keyword": "Molekül",
+    "tabus": ["Atom", "Bağ", "Biyoloji", "Formül", "Kimyasal"]
+  },
+  {
+    "keyword": "Mona Lisa",
+    "tabus": ["Tablo", "Leonardo", "Gülümseme", "Louvre", "Sanat"]
+  },
+  {
+    "keyword": "Monopoly",
+    "tabus": ["Oyun", "Para", "Kutu", "Ev", "Banka"]
+  },
+  {
+    "keyword": "Moskova",
+    "tabus": ["Rusya", "Kremlin", "Meydan", "Şehir", "Soğuk"]
+  },
+  {
+    "keyword": "Motel",
+    "tabus": ["Kalmak", "Küçük", "Yol", "Oda", "Araç"]
+  },
+  {
+    "keyword": "Motor",
+    "tabus": ["Çalışmak", "Güç", "Kaput", "Yağ", "Yakıt"]
+  },
+  {
+    "keyword": "Mozzarella",
+    "tabus": ["Pizza", "Peynir", "İtalyan", "Erimek", "Beyaz"]
+  },
+  {
+    "keyword": "Muhabir",
+    "tabus": ["Röportaj", "Soru", "Gazete", "Haber", "Sunmak"]
+  },
+  {
+    "keyword": "Muhafazakar",
+    "tabus": ["Gelenek", "Değer", "Tutucu", "İnanç", "Değişim"]
+  },
+  {
+    "keyword": "Muhalefet",
+    "tabus": ["İktidar", "Eleştiri", "Parti", "Seçim", "Meclis"]
+  },
+  {
+    "keyword": "Muhallebi",
+    "tabus": ["Tatlı", "Sütlü", "Beyaz", "Kaşık", "Tarçın"]
+  },
+  {
+    "keyword": "Muhteşem Yüzyıl",
+    "tabus": ["Dizi", "Hürrem", "Kanuni", "Saray", "Osmanlı"]
+  },
+  {
+    "keyword": "Muz",
+    "tabus": ["Sarı", "Meyve", "Tropik", "Maymun", "Ağaç"]
+  },
+  {
+    "keyword": "Müezzin",
+    "tabus": ["Ezan", "Cami", "Minare", "Vakit", "Okumak"]
+  },
+  {
+    "keyword": "Mühendis",
+    "tabus": ["Matematik", "Meslek", "İnşaat", "Bilgisayar", "Zeki"]
+  },
+  {
+    "keyword": "Mülteci",
+    "tabus": ["Sığınmak", "Ülke", "Kaçmak", "Savaş", "Yabancı"]
+  },
+  {
+    "keyword": "Mürekkep",
+    "tabus": ["Kalem", "Yazı", "Siyah", "Doldurmak", "Kağıt"]
+  },
+  {
+    "keyword": "Mürekkep Balığı",
+    "tabus": ["Deniz", "Boya", "Ahtapot", "Kol", "Kamuflaj"]
+  },
+  {
+    "keyword": "Mürettebat",
+    "tabus": ["Ekip", "Gemi", "Deniz", "Çalışan", "Personel"]
+  },
+  {
+    "keyword": "Mısır",
+    "tabus": ["Kahire", "Piramit", "Nil", "Firavun", "Çöl"]
+  },
+  {
+    "keyword": "Mısır",
+    "tabus": ["Sarı", "Koçan", "Sinema", "Tahıl", "Tarla"]
+  },
+  {
+    "keyword": "Mısır Çarşısı",
+    "tabus": ["Baharat", "Alışveriş", "İstanbul", "Turist", "Kapalı"]
+  },
+  {
+    "keyword": "NATO",
+    "tabus": ["İttifak", "Asker", "Atlantik", "Üye", "Savunma"]
+  },
+  {
+    "keyword": "NFT",
+    "tabus": ["Dijital", "Token", "Blokzincir", "Sanat", "Koleksiyon"]
+  },
+  {
+    "keyword": "Nakit",
+    "tabus": ["Para", "Peşin", "Ödeme", "Kart", "Cüzdan"]
+  },
+  {
+    "keyword": "Namaz Kılmak",
+    "tabus": ["Abdest", "İbadet", "Cami", "Cemaat", "Ezan"]
+  },
+  {
+    "keyword": "Nar",
+    "tabus": ["Kırmızı", "Tane", "Kabuğu", "Pazar", "Meyve"]
+  },
+  {
+    "keyword": "Navigasyon",
+    "tabus": ["Harita", "Yön", "Uygulama", "Ses", "Tarif"]
+  },
+  {
+    "keyword": "Nazım Hikmet",
+    "tabus": ["Şair", "Şiir", "Kitap", "Yazmak", "Türk"]
+  },
+  {
+    "keyword": "Nemlendirici",
+    "tabus": ["Krem", "Cilt", "Kuru", "Su", "Yüz"]
+  },
+  {
+    "keyword": "Nemrut Dağı",
+    "tabus": ["Heykel", "Adıyaman", "Kommagene", "Tarih", "Zirve"]
+  },
+  {
+    "keyword": "Neptün",
+    "tabus": ["Gezegen", "Mavi", "Güneş", "Uzak", "Yörünge"]
+  },
+  {
+    "keyword": "Nesnelerin İnterneti",
+    "tabus": ["Cihaz", "Bağlantı", "Akıllı", "Veri", "Ağ"]
+  },
+  {
+    "keyword": "Netflix",
+    "tabus": ["Dizi", "Film", "Yayın", "Platform", "İzlemek"]
+  },
+  {
+    "keyword": "Neymar",
+    "tabus": ["Brezilya", "Futbol", "Barcelona", "Transfer", "Forvet"]
+  },
+  {
+    "keyword": "Niagara Şelalesi",
+    "tabus": ["Kanada", "Amerika", "Su", "Yüksek", "Doğa"]
+  },
+  {
+    "keyword": "Nihilizm",
+    "tabus": ["Anlamsızlık", "Felsefe", "Yokluk", "Varoluş", "İnanç"]
+  },
+  {
+    "keyword": "Nikola Tesla",
+    "tabus": ["Bilim", "Elektrik", "Mucit", "Sırbistan", "Akım"]
+  },
+  {
+    "keyword": "Nobel Ödülü",
+    "tabus": ["Bilim", "Barış", "Edebiyat", "İsveç", "Ödül"]
+  },
+  {
+    "keyword": "Not Defteri",
+    "tabus": ["Yazmak", "Sayfa", "Kalem", "Ders", "Ajanda"]
+  },
+  {
+    "keyword": "Nugget",
+    "tabus": ["Tavuk", "Kızartma", "Yemek", "Çıtır", "Atıştırmalık"]
+  },
+  {
+    "keyword": "Nutella",
+    "tabus": ["Kakao", "Fındık", "Kahvaltı", "Tatlı", "Ekmek"]
+  },
+  {
+    "keyword": "Nöbetçi",
+    "tabus": ["Okul", "Öğrenci", "Görev", "Koridor", "Beklemek"]
+  },
+  {
+    "keyword": "Nöroloji",
+    "tabus": ["Beyin", "Sinir", "Hastalık", "Doktor", "Epilepsi"]
+  },
+  {
+    "keyword": "Ofis",
+    "tabus": ["Çalışma", "Masa", "Bilgisayar", "Yer", "Kurum"]
+  },
+  {
+    "keyword": "Ofsayt",
+    "tabus": ["Futbol", "Hakem", "Pozisyon", "Kural", "Bayrak"]
+  },
+  {
+    "keyword": "Oje",
+    "tabus": ["Tırnak", "Renk", "Aseton", "Manikür", "Parlak"]
+  },
+  {
+    "keyword": "Oksijen",
+    "tabus": ["Element", "Solunum", "Gaz", "Atmosfer", "Yanma"]
+  },
+  {
+    "keyword": "Okyanus",
+    "tabus": ["Atlas", "Pasifik", "Su", "Büyük", "Derin"]
+  },
+  {
+    "keyword": "Oppenheimer",
+    "tabus": ["Atom", "Film", "Nolan", "Fizikçi", "Sinema"]
+  },
+  {
+    "keyword": "Oralet",
+    "tabus": ["Toz", "Sıcak", "Meyve", "Çay", "Turuncu"]
+  },
+  {
+    "keyword": "Organizma",
+    "tabus": ["Canlı", "Hücre", "Varlık", "Biyoloji", "Sistem"]
+  },
+  {
+    "keyword": "Orhun Kitabeleri",
+    "tabus": ["Göktürk", "Yazıt", "Moğolistan", "Tarih", "Türkçe"]
+  },
+  {
+    "keyword": "Orkide",
+    "tabus": ["Çiçek", "Süs", "Pahalı", "Pembe", "Ev"]
+  },
+  {
+    "keyword": "Orkun Kökçü",
+    "tabus": ["Futbol", "Milli", "Orta", "Beşiktaş", "Benfica"]
+  },
+  {
+    "keyword": "Oruç Tutmak",
+    "tabus": ["Ramazan", "İbadet", "İftar", "Sahur", "Açlık"]
+  },
+  {
+    "keyword": "Oscar Ödülü",
+    "tabus": ["Sinema", "Akademi", "Film", "Heykelcik", "Hollywood"]
+  },
+  {
+    "keyword": "Osmanlı İmparatorluğu",
+    "tabus": ["Padişah", "İstanbul", "Türk", "Tarih", "Hüküm"]
+  },
+  {
+    "keyword": "Otel",
+    "tabus": ["Konaklama", "Resepsiyon", "Oda", "Kahvaltı", "Yatak"]
+  },
+  {
+    "keyword": "Otomat",
+    "tabus": ["Makine", "Yiyecek", "İçecek", "Para", "Düğme"]
+  },
+  {
+    "keyword": "Otostop",
+    "tabus": ["Yol", "Araç", "Durmak", "Yolculuk", "El"]
+  },
+  {
+    "keyword": "Overlok Makinesi",
+    "tabus": ["Dikiş", "Kenar", "Kumaş", "Terzi", "Makine"]
+  },
+  {
+    "keyword": "Oy Vermek",
+    "tabus": ["Seçmen", "Tercih", "Sandık", "Karar", "Pusula"]
+  },
+  {
+    "keyword": "Padişah",
+    "tabus": ["Yönetici", "Hükümdar", "Ülke", "Sultan", "Sibel Can"]
+  },
+  {
+    "keyword": "Pamuk",
+    "tabus": ["Beyaz", "Bitki", "Yumuşak", "Tekstil", "Tarlası"]
+  },
+  {
+    "keyword": "Pamuk Prenses",
+    "tabus": ["Masal", "Cüce", "Elma", "Prens", "Uyumak"]
+  },
+  {
+    "keyword": "Pamuk Şeker",
+    "tabus": ["Lunapark", "Tatlı", "Renkli", "Çubuk", "Çocuk"]
+  },
+  {
+    "keyword": "Pamukkale",
+    "tabus": ["Traverten", "Beyaz", "Sıcak", "Turizm", "Denizli"]
+  },
+  {
+    "keyword": "Panda",
+    "tabus": ["Bambu", "Siyah", "Ayı", "Çin", "Tembel"]
+  },
+  {
+    "keyword": "Panenka",
+    "tabus": ["Penaltı", "Yavaş", "Yumuşak", "Kaleci", "Vuruş"]
+  },
+  {
+    "keyword": "Papa",
+    "tabus": ["Vatikan", "Lider", "Katolik", "Din", "Hristiyan"]
+  },
+  {
+    "keyword": "Papatya",
+    "tabus": ["Beyaz", "Sarı", "Yaprak", "Bahar", "Koparmak"]
+  },
+  {
+    "keyword": "Papaz",
+    "tabus": ["Kilise", "Din", "İncil", "Görevli", "Hristiyan"]
+  },
+  {
+    "keyword": "Papağan",
+    "tabus": ["Kuş", "Renk", "Tekrar", "Uçmak", "Egzotik"]
+  },
+  {
+    "keyword": "Papyon",
+    "tabus": ["Kravat", "Boyun", "Smokin", "Şık", "Küçük"]
+  },
+  {
+    "keyword": "Paradoks",
+    "tabus": ["Çelişki", "Mantık", "Tutarsız", "Zıt", "Çıkılmaz"]
+  },
+  {
+    "keyword": "Paraguay",
+    "tabus": ["Ülke", "Güney", "Amerika", "Bayrak", "Harita"]
+  },
+  {
+    "keyword": "Paraşüt",
+    "tabus": ["Hava", "Atlamak", "Gökyüzü", "Yavaş", "Uçmak"]
+  },
+  {
+    "keyword": "Paris",
+    "tabus": ["Fransa", "Eyfel", "Aşk", "Müze", "Şehir"]
+  },
+  {
+    "keyword": "Parodi",
+    "tabus": ["Taklit", "Komedi", "Film", "Dalga", "Karikatür"]
+  },
+  {
+    "keyword": "Parşömen",
+    "tabus": ["Kağıt", "Tarih", "Yazı", "Cilt", "Eski"]
+  },
+  {
+    "keyword": "Pasaport",
+    "tabus": ["Kimlik", "Giriş", "Ülke", "Kontrol", "Vize"]
+  },
+  {
+    "keyword": "Pasif Gelir",
+    "tabus": ["Kazanç", "Yatırım", "Uyumak", "Kira", "Finans"]
+  },
+  {
+    "keyword": "Pastane",
+    "tabus": ["Poğaça", "Börek", "Ekmek", "Tatlı", "Dükkan"]
+  },
+  {
+    "keyword": "Pastırma",
+    "tabus": ["Et", "Baharat", "Çemen", "Kayseri", "Dilim"]
+  },
+  {
+    "keyword": "Patates Kızartması",
+    "tabus": ["Yağ", "Tuz", "Fast Food", "Kızgın", "Cips"]
+  },
+  {
+    "keyword": "Patates Salatası",
+    "tabus": ["Haşlamak", "Soğan", "Limon", "Zeytinyağı", "Yeşillik"]
+  },
+  {
+    "keyword": "Patinaj",
+    "tabus": ["Buz", "Kaymak", "Kaykay", "Paten", "Denge"]
+  },
+  {
+    "keyword": "Patlıcan",
+    "tabus": ["Mor", "Sebze", "Kızartma", "Dolma", "Yemek"]
+  },
+  {
+    "keyword": "Patron",
+    "tabus": ["Yönetici", "Amir", "Üst", "İşveren", "Karar"]
+  },
+  {
+    "keyword": "Pegasus",
+    "tabus": ["Uçak", "At", "Mitoloji", "Turuncu", "Sabiha"]
+  },
+  {
+    "keyword": "Pekin",
+    "tabus": ["Çin", "Başkent", "Meydan", "Duvar", "Şehir"]
+  },
+  {
+    "keyword": "Pekmez",
+    "tabus": ["Üzüm", "Tatlı", "Doğal", "Koyu", "Kahvaltı"]
+  },
+  {
+    "keyword": "Pele",
+    "tabus": ["Brezilya", "Efsane", "Futbol", "Kupa", "Santos"]
+  },
+  {
+    "keyword": "Pencere",
+    "tabus": ["Cam", "Açmak", "Manzara", "Ev", "Perde"]
+  },
+  {
+    "keyword": "Penguen",
+    "tabus": ["Siyah", "Hayvan", "Beyaz", "Kuş", "Petek"]
+  },
+  {
+    "keyword": "Pepsi",
+    "tabus": ["Kola", "Asit", "İçecek", "Siyah", "Şeker"]
+  },
+  {
+    "keyword": "Performans",
+    "tabus": ["Değerlendirme", "Verim", "Çalışan", "Başarı", "İş"]
+  },
+  {
+    "keyword": "Peri Bacaları",
+    "tabus": ["Kapadokya", "Nevşehir", "Doğa", "Yapı", "Balon"]
+  },
+  {
+    "keyword": "Periyodik Tablo",
+    "tabus": ["Element", "Sıralama", "Grup", "Periyot", "Kimya"]
+  },
+  {
+    "keyword": "Petrol",
+    "tabus": ["Enerji", "Sondaj", "Varil", "Siyah", "Yakıt"]
+  },
+  {
+    "keyword": "Peynir Helvası",
+    "tabus": ["Balıkesir", "Tatlı", "Sıcak", "Fırın", "Kaşar"]
+  },
+  {
+    "keyword": "Pikachu",
+    "tabus": ["Elektrik", "Pokemon", "Sarı", "Ash", "Top"]
+  },
+  {
+    "keyword": "Pike",
+    "tabus": ["Yatak", "Örtü", "İnce", "Yaz", "Nevresim"]
+  },
+  {
+    "keyword": "Piknik",
+    "tabus": ["Doğa", "Yiyecek", "Örtü", "Çimen", "Sepet"]
+  },
+  {
+    "keyword": "Pilaki",
+    "tabus": ["Zeytinyağlı", "Bakla", "Soğuk", "Meze", "Sebze"]
+  },
+  {
+    "keyword": "Pinti",
+    "tabus": ["Cimri", "Para", "Harcamak", "Tutumlu", "Zor"]
+  },
+  {
+    "keyword": "Pisagor",
+    "tabus": ["Üçgen", "Hipotenüs", "Matematik", "Teorem", "Dik"]
+  },
+  {
+    "keyword": "Piyango",
+    "tabus": ["Bilet", "Çekiliş", "Şans", "Milli", "Kazanç"]
+  },
+  {
+    "keyword": "Piyon",
+    "tabus": ["Satranç", "Taş", "Ön", "Yaya", "Oyun"]
+  },
+  {
+    "keyword": "Pişmaniye",
+    "tabus": ["İzmit", "Tatlı", "Tel", "Şeker", "Hediye"]
+  },
+  {
+    "keyword": "Plaj",
+    "tabus": ["Deniz", "Kum", "Havlu", "Şezlong", "Güneş"]
+  },
+  {
+    "keyword": "Plaka",
+    "tabus": ["Numara", "Kimlik", "Araç", "Trafik", "Harflar"]
+  },
+  {
+    "keyword": "Planör",
+    "tabus": ["Uçak", "Motor", "Küçük", "Kanat", "Gökyüzü"]
+  },
+  {
+    "keyword": "Platin",
+    "tabus": ["Metal", "Yatırım", "Değerli", "Alternatif", "Nadir"]
+  },
+  {
+    "keyword": "PlayStation",
+    "tabus": ["Oyun", "Konsol", "Sony", "Kol", "Televizyon"]
+  },
+  {
+    "keyword": "Plazma",
+    "tabus": ["Ekran", "Durum", "Maddde", "Televizyon", "Enerji"]
+  },
+  {
+    "keyword": "Podcast",
+    "tabus": ["Ses", "Yayın", "Kayıt", "Kulaklık", "Konuşma"]
+  },
+  {
+    "keyword": "Pokemon",
+    "tabus": ["Nintendo", "Ash", "Canavar", "Top", "Pikachu"]
+  },
+  {
+    "keyword": "Polimer",
+    "tabus": ["Plastik", "Zincir", "Kimyasal", "Malzeme", "Molekül"]
+  },
+  {
+    "keyword": "Poğaça",
+    "tabus": ["Hamur", "Kahvaltı", "Peynir", "Fırın", "Pastane"]
+  },
+  {
+    "keyword": "Prens",
+    "tabus": ["Kraliyet", "Taht", "Soylu", "Saray", "Dizi"]
+  },
+  {
+    "keyword": "Prestij",
+    "tabus": ["Sihirbaz", "Görünüm", "Hile", "Rekabet", "Film"]
+  },
+  {
+    "keyword": "Prison Break",
+    "tabus": ["Kaçış", "Hapishane", "Kardeş", "Plan", "Dizi"]
+  },
+  {
+    "keyword": "Prizma",
+    "tabus": ["Geometri", "Şekil", "Kenar", "Cam", "Işık"]
+  },
+  {
+    "keyword": "Prodüksiyon",
+    "tabus": ["Hazırlık", "Çekim", "Set", "Film", "Ekip"]
+  },
+  {
+    "keyword": "Protein",
+    "tabus": ["Aminoasit", "Besin", "Kas", "Yapı", "Canlı"]
+  },
+  {
+    "keyword": "Protesto",
+    "tabus": ["Eylem", "Karşı", "Tepki", "Slogan", "Topluluk"]
+  },
+  {
+    "keyword": "Psikanaliz",
+    "tabus": ["Freud", "Bilinçaltı", "Terapi", "Zihin", "Rüya"]
+  },
+  {
+    "keyword": "Puding",
+    "tabus": ["Süt", "Tatlı", "Kakao", "Vanilya", "Kıvam"]
+  },
+  {
+    "keyword": "Pusula",
+    "tabus": ["Yön", "Kuzey", "Manyetik", "İğne", "Navigasyon"]
+  },
+  {
+    "keyword": "Rabona",
+    "tabus": ["Çapraz", "Vuruş", "Top", "Şut", "Futbol"]
+  },
+  {
+    "keyword": "Radar",
+    "tabus": ["Sinyal", "Hedef", "Gözetim", "Uçak", "Tespit"]
+  },
+  {
+    "keyword": "Radyo",
+    "tabus": ["Ses", "Frekans", "Yayın", "Dinlemek", "İstasyon"]
+  },
+  {
+    "keyword": "Randevu",
+    "tabus": ["Buluşma", "Saat", "Yer", "Toplantı", "Doktor"]
+  },
+  {
+    "keyword": "Rapunzel",
+    "tabus": ["Saç", "Kule", "Masal", "Uzun", "Prens"]
+  },
+  {
+    "keyword": "Recep İvedik",
+    "tabus": ["Film", "Şahan", "Küfür", "Komedi", "Tipleme"]
+  },
+  {
+    "keyword": "Referandum",
+    "tabus": ["Oy", "Halk", "Karar", "Anayasa", "Sandık"]
+  },
+  {
+    "keyword": "Reflektör",
+    "tabus": ["Işık", "Kırmızı", "Gece", "Güvenlik", "Üçgen"]
+  },
+  {
+    "keyword": "Reklam",
+    "tabus": ["Tanıtım", "Marka", "Ürün", "Duyuru", "Pazarlama"]
+  },
+  {
+    "keyword": "Resesyon",
+    "tabus": ["Ekonomi", "Daralma", "Büyüme", "Krizi", "Durgunluk"]
+  },
+  {
+    "keyword": "Resmi Tatil",
+    "tabus": ["Devlet", "Okul", "İzin", "Bayram", "Çalışmak"]
+  },
+  {
+    "keyword": "Rezerv",
+    "tabus": ["Stok", "Kaynak", "Altın", "Döviz", "Banka"]
+  },
+  {
+    "keyword": "Rimel",
+    "tabus": ["Maskara", "Kirpik", "Makyaj", "Siyah", "Hacim"]
+  },
+  {
+    "keyword": "Robert Lewandowski",
+    "tabus": ["Polonya", "Bayern", "Barcelona", "Gol", "Forvet"]
+  },
+  {
+    "keyword": "Robinson Crusoe",
+    "tabus": ["Ada", "Gemi", "Yalnız", "Kitap", "Mücadele"]
+  },
+  {
+    "keyword": "Robot",
+    "tabus": ["Yapay", "Makine", "Metal", "Otomatik", "Gelecek"]
+  },
+  {
+    "keyword": "Robot Süpürge",
+    "tabus": ["Temizlik", "Otomatik", "Zemin", "Toz", "Sensör"]
+  },
+  {
+    "keyword": "Rock",
+    "tabus": ["Müzik", "Gitar", "Grup", "Bateri", "Konser"]
+  },
+  {
+    "keyword": "Roma",
+    "tabus": ["İtalya", "Kolezyum", "Tarih", "Vatikan", "Şehir"]
+  },
+  {
+    "keyword": "Ruhi Çenet",
+    "tabus": ["YouTube", "Belgesel", "Video", "İçerik", "Kanal"]
+  },
+  {
+    "keyword": "Ruj",
+    "tabus": ["Dudak", "Kırmızı", "Makyaj", "Mat", "Parlak"]
+  },
+  {
+    "keyword": "Rumeli Hisarı",
+    "tabus": ["Boğaz", "İstanbul", "Fatih", "Tarih", "Kale"]
+  },
+  {
+    "keyword": "Rusya",
+    "tabus": ["Moskova", "Kuzey", "Sibirya", "Vodka", "Avrasya"]
+  },
+  {
+    "keyword": "Röntgen",
+    "tabus": ["Işın", "Görüntü", "Kemik", "Hastane", "Film"]
+  },
+  {
+    "keyword": "Röportaj Adam",
+    "tabus": ["Sokak", "Mikrofon", "YouTube", "Komik", "İnsanlar"]
+  },
+  {
+    "keyword": "Rüştü Reçber",
+    "tabus": ["Kaleci", "Barcelona", "Beşiktaş", "Milli", "Kurtarış"]
+  },
+  {
+    "keyword": "Sabiha Gökçen",
+    "tabus": ["Havalimanı", "Asker", "Uçak", "Kadın", "İstanbul"]
+  },
+  {
+    "keyword": "Sabır",
+    "tabus": ["Beklemek", "Sakin", "Tahammül", "Zaman", "Direnmek"]
+  },
+  {
+    "keyword": "Sadettin Saran",
+    "tabus": ["Kulüp", "Spor", "Medya", "Yönetici", "Fenerbahçe"]
+  },
+  {
+    "keyword": "Sadrazam",
+    "tabus": ["Vezir", "Devlet", "Yönetim", "Padişah", "Yetki"]
+  },
+  {
+    "keyword": "Sahil Güvenlik",
+    "tabus": ["Deniz", "Gemi", "Askeri", "Kurtarma", "Devriye"]
+  },
+  {
+    "keyword": "Sahil Güvenlik",
+    "tabus": ["Deniz", "Gemi", "Askeri", "Kurtarma", "Devriye"]
+  },
+  {
+    "keyword": "Sahra Çölü",
+    "tabus": ["Afrika", "Kum", "Sıcak", "Büyük", "Arap"]
+  },
+  {
+    "keyword": "Sahur",
+    "tabus": ["Oruç", "Gece", "Yemek", "Ramazan", "İmsak"]
+  },
+  {
+    "keyword": "Saklama Kabı",
+    "tabus": ["Kapak", "Plastik", "Yemek", "Dolap", "Muhafaza"]
+  },
+  {
+    "keyword": "Saklambaç",
+    "tabus": ["Çocuk", "Oyun", "Küçük", "Bulmak", "Saymak"]
+  },
+  {
+    "keyword": "Salyangoz",
+    "tabus": ["Kabuk", "Yavaş", "Yol", "Sümüklü", "Böcek"]
+  },
+  {
+    "keyword": "Samanyolu",
+    "tabus": ["Galaksi", "Uzay", "Yıldız", "Gökyüzü", "Evren"]
+  },
+  {
+    "keyword": "Sanal Gerçeklik",
+    "tabus": ["Gözlük", "Metaverse", "Simülasyon", "Oyun", "Deneyim"]
+  },
+  {
+    "keyword": "Sarman",
+    "tabus": ["Kedi", "Turuncu", "Tüy", "Sokak", "Sevimli"]
+  },
+  {
+    "keyword": "Saruman",
+    "tabus": ["Büyücü", "İhanet", "Isengard", "Gandalf", "Gri"]
+  },
+  {
+    "keyword": "Sarımsak",
+    "tabus": ["Koku", "Diş", "Beyaz", "Yemek", "Antibiyotik"]
+  },
+  {
+    "keyword": "Sarışın",
+    "tabus": ["Saç", "Renk", "Açık", "Kumral", "Görünüm"]
+  },
+  {
+    "keyword": "Satoshi Nakamoto",
+    "tabus": ["Bitcoin", "Anonim", "Doküman", "Kurucu", "Lakab"]
+  },
+  {
+    "keyword": "Satranç",
+    "tabus": ["Tahta", "Şah", "Mat", "Fil", "Oyun"]
+  },
+  {
+    "keyword": "Saç Kremi",
+    "tabus": ["Yumuşak", "Duş", "Tarama", "Bakım", "Parlak"]
+  },
+  {
+    "keyword": "Saç Maskesi",
+    "tabus": ["Bakım", "Kuru", "Onarım", "Parlaklık", "Krem"]
+  },
+  {
+    "keyword": "Schengen Vizesi",
+    "tabus": ["Avrupa", "Pasaport", "Giriş", "Seyahat", "Ülke"]
+  },
+  {
+    "keyword": "Seccade",
+    "tabus": ["Namaz", "Halı", "Kıble", "Yaymak", "İbadet"]
+  },
+  {
+    "keyword": "Sefiller",
+    "tabus": ["Kitap", "Fransa", "Fakir", "Roman", "Suç"]
+  },
+  {
+    "keyword": "Selanik",
+    "tabus": ["Yunanistan", "Atatürk", "Komşu", "Ege", "Eski"]
+  },
+  {
+    "keyword": "Selena",
+    "tabus": ["Türk", "Dizi", "Sihir", "Selin", "Leyla"]
+  },
+  {
+    "keyword": "Senaryo",
+    "tabus": ["Yazmak", "Hikaye", "Diyalog", "Film", "Olay"]
+  },
+  {
+    "keyword": "Senfoni",
+    "tabus": ["Orkestra", "Müzik", "Klasik", "Beste", "Çalgı"]
+  },
+  {
+    "keyword": "Sentetik",
+    "tabus": ["Yapay", "Doğal", "Üretim", "Malzeme", "Kimyasal"]
+  },
+  {
+    "keyword": "Serdar Ortaç",
+    "tabus": ["Pop", "Şarkıcı", "90'lar", "Disko", "Kıvrak"]
+  },
+  {
+    "keyword": "Sergen Yalçın",
+    "tabus": ["Beşiktaş", "Teknik", "Orta", "Şampiyon", "Efsane"]
+  },
+  {
+    "keyword": "Sevgili",
+    "tabus": ["Aşk", "İlişki", "Sevgi", "Partner", "Duygu"]
+  },
+  {
+    "keyword": "Sezen Aksu",
+    "tabus": ["Minik", "Serçe", "Söz", "Şarkı", "Sanatçı"]
+  },
+  {
+    "keyword": "Seçim",
+    "tabus": ["Oy", "Sandık", "Demokrasi", "Parti", "Milletvekili"]
+  },
+  {
+    "keyword": "Seçim Arabası",
+    "tabus": ["Hoparlör", "Dolaşmak", "Aday", "Şarkı", "Tanıtım"]
+  },
+  {
+    "keyword": "Seçim Şarkısı",
+    "tabus": ["Müzik", "Propaganda", "Aday", "Miting", "Slogan"]
+  },
+  {
+    "keyword": "Shawarma",
+    "tabus": ["Ortadoğu", "Döner", "Tavuk", "Lavaş", "Sos"]
+  },
+  {
+    "keyword": "Sherlock Holmes",
+    "tabus": ["Dedektif", "İngiltere", "Benedict", "Watson", "Zeka"]
+  },
+  {
+    "keyword": "Sibel Can",
+    "tabus": ["Şarkıcı", "Arabesk", "Sahne", "Kadın", "Müzik"]
+  },
+  {
+    "keyword": "Sibirya",
+    "tabus": ["Rusya", "Soğuk", "Buz", "Bölge", "Asya"]
+  },
+  {
+    "keyword": "Sigara",
+    "tabus": ["Tütün", "Zarar", "Duman", "Alışkanlık", "Bağımlılık"]
+  },
+  {
+    "keyword": "Sigorta",
+    "tabus": ["Koruma", "Devre", "Yanmak", "Kesmek", "Elektrik"]
+  },
+  {
+    "keyword": "Silecek",
+    "tabus": ["Cam", "Yağmur", "Silmek", "Ön", "Su"]
+  },
+  {
+    "keyword": "Simsar",
+    "tabus": ["Aracı", "Alım", "Satım", "Komisyon", "Ticaret"]
+  },
+  {
+    "keyword": "Simülatör",
+    "tabus": ["Gerçek", "Eğitim", "Uçuş", "Sanal", "Pilot"]
+  },
+  {
+    "keyword": "Singapur",
+    "tabus": ["Asya", "Şehir", "Devlet", "Ülke", "Malezya"]
+  },
+  {
+    "keyword": "Sis",
+    "tabus": ["Görüş", "Yoğun", "Beyaz", "Hava", "Sabah"]
+  },
+  {
+    "keyword": "Sivrisinek",
+    "tabus": ["Kan", "Isırmak", "Uçmak", "Rahatsız", "Gece"]
+  },
+  {
+    "keyword": "Snapchat",
+    "tabus": ["Uygulama", "Fotoğraf", "Mesaj", "Hikaye", "Sarı"]
+  },
+  {
+    "keyword": "Snowboard",
+    "tabus": ["Kış", "Spor", "Kaymak", "Tahta", "Kar"]
+  },
+  {
+    "keyword": "Sobа",
+    "tabus": ["Odun", "Kömür", "Isınmak", "Alev", "Eski"]
+  },
+  {
+    "keyword": "Sokak Kedisi",
+    "tabus": ["Evcil", "Mama", "Yalnız", "Tüy", "Barınak"]
+  },
+  {
+    "keyword": "Sokak Köpeği",
+    "tabus": ["Barınak", "Sahipsiz", "Kulübe", "Sadık", "Mama"]
+  },
+  {
+    "keyword": "Solana",
+    "tabus": ["Blokzincir", "Token", "Memecoin", "Kripto", "Ağ"]
+  },
+  {
+    "keyword": "Solunum",
+    "tabus": ["Oksijen", "Karbon", "Enerji", "Almak", "Vermek"]
+  },
+  {
+    "keyword": "Sonbahar",
+    "tabus": ["Yaprak", "Sarı", "Mevsim", "Eylül", "Kasım"]
+  },
+  {
+    "keyword": "Sosyal Medya",
+    "tabus": ["Instagram", "Takip", "Paylaşım", "TikTok", "Fotoğraf"]
+  },
+  {
+    "keyword": "Sosyete",
+    "tabus": ["Zengin", "Ünlü", "Parti", "Moda", "Çevre"]
+  },
+  {
+    "keyword": "Soğan",
+    "tabus": ["Göz", "Yemek", "Kokmak", "Sebze", "Yeşil"]
+  },
+  {
+    "keyword": "Soğuk Cüzdan",
+    "tabus": ["Donanım", "Sıcak", "Kripto", "Güvenlik", "Saklama"]
+  },
+  {
+    "keyword": "Spartacus",
+    "tabus": ["Gladyatör", "Roma", "Köle", "İsyan", "Dizi"]
+  },
+  {
+    "keyword": "Spiker",
+    "tabus": ["Haber", "Sunucu", "Televizyon", "Kamera", "Canlı"]
+  },
+  {
+    "keyword": "Spoonful",
+    "tabus": ["Kaşık", "Miktar", "Tatlı", "Ölçü", "İngilizce"]
+  },
+  {
+    "keyword": "Spor Ayakkabı",
+    "tabus": ["Koşu", "Rahat", "Sneaker", "Günlük", "Taban"]
+  },
+  {
+    "keyword": "Spor Salonu",
+    "tabus": ["Egzersiz", "Fitness", "Ağırlık", "Kas", "Koşu"]
+  },
+  {
+    "keyword": "Spotify",
+    "tabus": ["Müzik", "Uygulama", "Şarkı", "Yeşil", "Dinlemek"]
+  },
+  {
+    "keyword": "Steam",
+    "tabus": ["Oyun", "Platform", "İndirim", "Kütüphane", "Valve"]
+  },
+  {
+    "keyword": "Stepne",
+    "tabus": ["Yedek", "Lastik", "Bagaj", "Kriko", "Araba"]
+  },
+  {
+    "keyword": "Sudoku",
+    "tabus": ["Sayı", "Bulmaca", "Kare", "Japon", "Zeka"]
+  },
+  {
+    "keyword": "Sultanahmet Camii",
+    "tabus": ["Mavi", "Minare", "İbadet", "İstanbul", "Turist"]
+  },
+  {
+    "keyword": "Sunum",
+    "tabus": ["Slayt", "Hazırlık", "Görsel", "Anlatmak", "Toplantı"]
+  },
+  {
+    "keyword": "Supangle",
+    "tabus": ["Çikolata", "Tatlı", "Kakao", "Süt", "Kase"]
+  },
+  {
+    "keyword": "Superman",
+    "tabus": ["Kahraman", "Clark", "Metropolis", "Pelerin", "DC"]
+  },
+  {
+    "keyword": "Suriye",
+    "tabus": ["Şam", "Savaş", "Mülteci", "Komşu", "Ülke"]
+  },
+  {
+    "keyword": "Survivor",
+    "tabus": ["Yarışma", "Ada", "Eleme", "Acun", "Program"]
+  },
+  {
+    "keyword": "Susam",
+    "tabus": ["Simit", "Tohum", "Tahin", "Küçük", "Beyaz"]
+  },
+  {
+    "keyword": "Suç ve Ceza",
+    "tabus": ["Dostoyevski", "Raskolnikov", "Cinayet", "Vicdan", "Rusya"]
+  },
+  {
+    "keyword": "Sözlük",
+    "tabus": ["Kelime", "Anlam", "Türkçe", "Çeviri", "Dil"]
+  },
+  {
+    "keyword": "Sürtünme",
+    "tabus": ["Kuvvet", "Yüzey", "Temas", "Direnç", "Hareket"]
+  },
+  {
+    "keyword": "Süt",
+    "tabus": ["İnek", "Beyaz", "İçmek", "Kalsiyum", "Besin"]
+  },
+  {
+    "keyword": "Sütlaç",
+    "tabus": ["Beyaz", "Pirinç", "Tatlı", "Fırın", "Tarçın"]
+  },
+  {
+    "keyword": "Süveyş Kanalı",
+    "tabus": ["Mısır", "Gemi", "Ticaret", "Geçit", "Deniz"]
+  },
+  {
+    "keyword": "Süzgeç",
+    "tabus": ["Delik", "Makarna", "Kevgir", "Mutfak", "Su"]
+  },
+  {
+    "keyword": "Sıkıysa Yakala",
+    "tabus": ["Dedektif", "Dolandırıcı", "Tom Hanks", "Film", "Pilot"]
+  },
+  {
+    "keyword": "Sığınak",
+    "tabus": ["Korunma", "Savaş", "Yeraltı", "Tehlike", "Gizli"]
+  },
+  {
+    "keyword": "Tabu",
+    "tabus": ["Bu", "Oyun", "Biz", "Ne", "Kelime"]
+  },
+  {
+    "keyword": "Taekwondo",
+    "tabus": ["Kore", "Spor", "Tekme", "Kemeri", "Turnuva"]
+  },
+  {
+    "keyword": "Takke",
+    "tabus": ["Baş", "Namaz", "Erkek", "Küçük", "İslam"]
+  },
+  {
+    "keyword": "Taksi",
+    "tabus": ["Ücret", "Şoför", "Sarı", "Araç", "Durak"]
+  },
+  {
+    "keyword": "Tantuni",
+    "tabus": ["Et", "Tavuk", "Mersin", "Dürüm", "Soğan"]
+  },
+  {
+    "keyword": "Tanzimat Fermanı",
+    "tabus": ["Islahat", "Duyuru", "Abdülmecid", "Hak", "Batı"]
+  },
+  {
+    "keyword": "Tarayıcı",
+    "tabus": ["İnternet", "Web", "Bilgisayar", "Sayfa", "Arama"]
+  },
+  {
+    "keyword": "Tarhana",
+    "tabus": ["Çorba", "Yoğurt", "Hamur", "Yöresel", "Turuncu"]
+  },
+  {
+    "keyword": "Tarih",
+    "tabus": ["Geçmiş", "Olay", "Zaman", "Belge", "İnsan"]
+  },
+  {
+    "keyword": "Tarihi Eser",
+    "tabus": ["Antik", "Müze", "Kazı", "Geçmiş", "Kültür"]
+  },
+  {
+    "keyword": "Tarikat",
+    "tabus": ["Din", "Topluluk", "İnanç", "Lider", "Gizli"]
+  },
+  {
+    "keyword": "Tarkan",
+    "tabus": ["Megastar", "Şımarık", "Hüp", "Kuzu", "Konser"]
+  },
+  {
+    "keyword": "Tasarruflu Ampul",
+    "tabus": ["Enerji", "Elektrik", "Fatura", "Lamba", "Işık"]
+  },
+  {
+    "keyword": "Tavla",
+    "tabus": ["Pul", "Zar", "Tahta", "Oyun", "Kapı"]
+  },
+  {
+    "keyword": "Tavsiye",
+    "tabus": ["Öneri", "Söylemek", "Yardım", "Denemek", "Destek"]
+  },
+  {
+    "keyword": "Tavuk Döner",
+    "tabus": ["Lavaş", "Hatay", "Sos", "Restoran", "Fast Food"]
+  },
+  {
+    "keyword": "Tavuk Göğsü",
+    "tabus": ["Tatlı", "Sütlü", "Beyaz", "Et", "Tarçın"]
+  },
+  {
+    "keyword": "Tavşan",
+    "tabus": ["Kulak", "Havuç", "Zıplamak", "Kemirgen", "Pamuk"]
+  },
+  {
+    "keyword": "Tayland",
+    "tabus": ["Bangkok", "Asya", "Tapınak", "Sokak", "Turizm"]
+  },
+  {
+    "keyword": "Taşınmak",
+    "tabus": ["Ev", "Adres", "Koli", "Nakliye", "Yeni"]
+  },
+  {
+    "keyword": "Teleferik",
+    "tabus": ["Kablo", "Yüksek", "Manzara", "Taşıma", "Dağ"]
+  },
+  {
+    "keyword": "Telefon Kabı",
+    "tabus": ["Koruma", "Aksesuar", "Cihaz", "Kırılma", "Renkli"]
+  },
+  {
+    "keyword": "Telegram",
+    "tabus": ["Mobil", "Uygulama", "Mesaj", "Mavi", "Rus"]
+  },
+  {
+    "keyword": "Telesiyej",
+    "tabus": ["Kış", "Kayak", "Teleferik", "Oturmak", "Taşımak"]
+  },
+  {
+    "keyword": "Teleskop",
+    "tabus": ["Uzay", "Gözlem", "Yıldız", "Mercek", "Astronomi"]
+  },
+  {
+    "keyword": "Tenefüs",
+    "tabus": ["Ders", "Ara", "Okul", "Zil", "Öğrenci"]
+  },
+  {
+    "keyword": "Tenis",
+    "tabus": ["Raket", "Kort", "Servis", "Set", "Top"]
+  },
+  {
+    "keyword": "Tereyağ",
+    "tabus": ["Süt", "Kahvaltı", "Yayık", "Sarı", "Eritmek"]
+  },
+  {
+    "keyword": "Termos",
+    "tabus": ["Sıcak", "İçecek", "Tutmak", "Kahve", "Çay"]
+  },
+  {
+    "keyword": "Terzi",
+    "tabus": ["Dikiş", "Elbise", "Makine", "Pantolon", "Ölçü"]
+  },
+  {
+    "keyword": "Tesla",
+    "tabus": ["Elon", "Elektrik", "Araba", "Otonom", "Otomobil"]
+  },
+  {
+    "keyword": "Testo Taylan",
+    "tabus": ["Sosyal", "Kas", "Spor", "Fenomen", "Video"]
+  },
+  {
+    "keyword": "Timsah",
+    "tabus": ["Deri", "Çene", "Nehir", "Yırtıcı", "Sürüngen"]
+  },
+  {
+    "keyword": "Tirbüşon",
+    "tabus": ["Şişe", "Açmak", "Mantar", "Alet", "Şarap"]
+  },
+  {
+    "keyword": "Titanic",
+    "tabus": ["Gemi", "Aşk", "Batış", "Leonardo", "Film"]
+  },
+  {
+    "keyword": "Tiyatro",
+    "tabus": ["Sahne", "Oyuncu", "Perde", "Rol", "Bilet"]
+  },
+  {
+    "keyword": "Tokyo",
+    "tabus": ["Japonya", "Şehir", "Neon", "Anime", "Kalabalık"]
+  },
+  {
+    "keyword": "Ton Balığı",
+    "tabus": ["Konserve", "Makarna", "Deniz", "Sandviç", "Omega"]
+  },
+  {
+    "keyword": "Tonik",
+    "tabus": ["Cilt", "Gözenek", "Temizleme", "Pamuk", "Arındırma"]
+  },
+  {
+    "keyword": "Topkapı Sarayı",
+    "tabus": ["İstanbul", "Osmanlı", "Müze", "Padişah", "Harem"]
+  },
+  {
+    "keyword": "Toplantı",
+    "tabus": ["Görüşme", "Ajanda", "Zaman", "Sunum", "Katılım"]
+  },
+  {
+    "keyword": "Tost Makinesi",
+    "tabus": ["Ekmek", "Isıtmak", "Kaşar", "Sucuk", "Alet"]
+  },
+  {
+    "keyword": "Transkript",
+    "tabus": ["Not", "Belge", "Ortalama", "Ders", "Başarı"]
+  },
+  {
+    "keyword": "Trend",
+    "tabus": ["Popüler", "Yeni", "Moda", "Medya", "Tarz"]
+  },
+  {
+    "keyword": "Triathlon",
+    "tabus": ["Koşmak", "Yüzmek", "Bisiklet", "Yarışma", "Spor"]
+  },
+  {
+    "keyword": "Trileçe",
+    "tabus": ["Tatlı", "Süt", "Üç", "Balkan", "Karamel"]
+  },
+  {
+    "keyword": "Trivela",
+    "tabus": ["Dış", "Ayak", "Şut", "Futbol", "Quaresma"]
+  },
+  {
+    "keyword": "Truva Atı",
+    "tabus": ["Yunan", "Savaş", "Tahta", "Çanakkale", "Hile"]
+  },
+  {
+    "keyword": "Tulumba Tatlısı",
+    "tabus": ["Şeker", "Şerbet", "Yuvarlak", "Uzun", "Ucuz"]
+  },
+  {
+    "keyword": "Tur Rehberi",
+    "tabus": ["Gezi", "Anlatmak", "Turist", "Grup", "Bilgi"]
+  },
+  {
+    "keyword": "Turan",
+    "tabus": ["Birlik", "Türk", "İdeoloji", "Kurmak", "Ülkü"]
+  },
+  {
+    "keyword": "Turist",
+    "tabus": ["Gezi", "Yabancı", "Fotoğraf", "Şehir", "Kültür"]
+  },
+  {
+    "keyword": "Tuz",
+    "tabus": ["Sodyum", "Klor", "Beyaz", "Kristal", "Yemek"]
+  },
+  {
+    "keyword": "Tuz Gölü",
+    "tabus": ["Beyaz", "Kristal", "Yansıma", "Anadolu", "Baharat"]
+  },
+  {
+    "keyword": "Tüccar",
+    "tabus": ["Satıcı", "Mal", "Kar", "Esnaf", "Pazar"]
+  },
+  {
+    "keyword": "Türbülans",
+    "tabus": ["Sarsıntı", "Hava", "Uçuş", "Denges", "Boşluk"]
+  },
+  {
+    "keyword": "Türk Hava Yolları",
+    "tabus": ["Kırmızı", "Uçak", "İstanbul", "Havalimanı", "Bilet"]
+  },
+  {
+    "keyword": "Türk Silahlı Kuvvetleri",
+    "tabus": ["Güç", "Ordu", "Asker", "Komutan", "Savunma"]
+  },
+  {
+    "keyword": "Türkistan",
+    "tabus": ["Asya", "Türk", "Bölge", "Tarih", "Bağımsız"]
+  },
+  {
+    "keyword": "Türkiye",
+    "tabus": ["Ankara", "Bayrak", "İstanbul", "Vatan", "Ülke"]
+  },
+  {
+    "keyword": "Türkiye Futbol Federasyonu",
+    "tabus": ["Kısaltma", "Top", "Takım", "Lig", "Kupa"]
+  },
+  {
+    "keyword": "Türkü",
+    "tabus": ["Halk", "Söz", "Müzik", "Anadolu", "Ezgi"]
+  },
+  {
+    "keyword": "UEFA",
+    "tabus": ["Avrupa", "Futbol", "Turnuva", "Kupa", "Kulüp"]
+  },
+  {
+    "keyword": "Ucuz Roman",
+    "tabus": ["Tarantino", "Vincent", "Mia", "Film", "Dans"]
+  },
+  {
+    "keyword": "Ufuk",
+    "tabus": ["Görüş", "Uzak", "Deniz", "Gökyüzü", "Sınır"]
+  },
+  {
+    "keyword": "Ultraslan",
+    "tabus": ["Galatasaray", "Taraftar", "Sarı", "Kırmızı", "Tribün"]
+  },
+  {
+    "keyword": "Uludağ",
+    "tabus": ["Bursa", "Kar", "Kayak", "Kış", "Tepe"]
+  },
+  {
+    "keyword": "Un Helvası",
+    "tabus": ["Tereyağı", "Kahverengi", "Şeker", "Kavurmak", "Tatlı"]
+  },
+  {
+    "keyword": "Unicorn",
+    "tabus": ["Hayvan", "At", "Startup", "Boynuz", "Şirket"]
+  },
+  {
+    "keyword": "Uranüs",
+    "tabus": ["Gezegen", "Güneş", "Buz", "Eksen", "Atmosfer"]
+  },
+  {
+    "keyword": "Utangaç",
+    "tabus": ["Çekingen", "Konuşmak", "Toplum", "Göz", "Sessiz"]
+  },
+  {
+    "keyword": "Uzay",
+    "tabus": ["Boşluk", "Yıldız", "Evren", "Gezegen", "Astronot"]
+  },
+  {
+    "keyword": "Uzay Mekiği",
+    "tabus": ["NASA", "Fırlatma", "Astronot", "Roket", "Görev"]
+  },
+  {
+    "keyword": "Uçak Bileti",
+    "tabus": ["Rezervasyon", "Seyahat", "Havalimanı", "Koltuk", "Gidiş"]
+  },
+  {
+    "keyword": "V for Vendetta",
+    "tabus": ["Maske", "İntikam", "Film", "Anarşi", "Sinema"]
+  },
+  {
+    "keyword": "Vadi",
+    "tabus": ["Dağ", "Düzlük", "Akarsu", "Alçak", "Doğal"]
+  },
+  {
+    "keyword": "Valiz",
+    "tabus": ["Bavul", "Kıyafet", "Tekerlek", "Tatil", "Taşımak"]
+  },
+  {
+    "keyword": "Vampir",
+    "tabus": ["Gece", "Kan", "Isırmak", "Korku", "Yarasa"]
+  },
+  {
+    "keyword": "Van Gölü",
+    "tabus": ["Doğu", "Soda", "Büyük", "Bitlis", "Deniz"]
+  },
+  {
+    "keyword": "Van Gölü Canavarı",
+    "tabus": ["Efsane", "Doğu", "Mistik", "Büyük", "Deniz"]
+  },
+  {
+    "keyword": "Van Kedisi",
+    "tabus": ["Göz", "Mavi", "Doğu", "Türkiye", "Kedi"]
+  },
+  {
+    "keyword": "Vardiya",
+    "tabus": ["Gece", "Gündüz", "Çalışmak", "Mesai", "Dönüşüm"]
+  },
+  {
+    "keyword": "Vegan",
+    "tabus": ["Hayvan", "Et", "Süt", "Yemek", "Bitki"]
+  },
+  {
+    "keyword": "Vejetaryen",
+    "tabus": ["Et", "Beslenme", "Hayvan", "Yemek", "Sebze"]
+  },
+  {
+    "keyword": "Venüs",
+    "tabus": ["Gezegen", "Güneş", "Sistem", "Atmosfer", "Sıcak"]
+  },
+  {
+    "keyword": "Vergi",
+    "tabus": ["Devlet", "Gelir", "Değer", "Ödemek", "Maliye"]
+  },
+  {
+    "keyword": "Vergi Cenneti",
+    "tabus": ["Kolaylık", "Ülke", "Yatırım", "Yatırım", "Para"]
+  },
+  {
+    "keyword": "Veritabanı",
+    "tabus": ["Data", "Tablo", "Sorgu", "Kayıt", "Bilgisayar"]
+  },
+  {
+    "keyword": "Vesikalık",
+    "tabus": ["Kimlik", "Fotoğraf", "Resmi", "Fon", "Küçük"]
+  },
+  {
+    "keyword": "Vincent van Gogh",
+    "tabus": ["Ressam", "Yıldız", "Kulak", "Hollanda", "Kızıl"]
+  },
+  {
+    "keyword": "Virüs",
+    "tabus": ["Hastalık", "Bulaşıcı", "Mikrop", "Korona", "Enfeksiyon"]
+  },
+  {
+    "keyword": "Vitalik Buterin",
+    "tabus": ["Ethereum", "Kurucu", "Kripto", "Otizm", "Blokzincir"]
+  },
+  {
+    "keyword": "Vites",
+    "tabus": ["Debriyaj", "Manuel", "Otomatik", "Geçiş", "Koltuk"]
+  },
+  {
+    "keyword": "Volatilite",
+    "tabus": ["Dalgalanma", "Piyasa", "Fiyat", "Belirsizlik", "Yatırım"]
+  },
+  {
+    "keyword": "Volkan",
+    "tabus": ["Yanardağ", "Lav", "Patlama", "Kül", "Krater"]
+  },
+  {
+    "keyword": "Vágner Love",
+    "tabus": ["Brezilya", "Forvet", "Beşiktaş", "Alanyaspor", "Gol"]
+  },
+  {
+    "keyword": "Wall Street",
+    "tabus": ["Borsa", "New York", "Hisse", "Trader", "Finans"]
+  },
+  {
+    "keyword": "Whatsapp",
+    "tabus": ["Mobil", "Uygulama", "Mesaj", "Yeşil", "Meta"]
+  },
+  {
+    "keyword": "Xbox",
+    "tabus": ["Konsol", "Oyun", "Microsoft", "Kumanda", "Grafik"]
+  },
+  {
+    "keyword": "Yakışıklı Güvenlik",
+    "tabus": ["Video", "Viral", "Fenomen", "Komik", "Koruma"]
+  },
+  {
+    "keyword": "Yanardağ",
+    "tabus": ["Volkan", "Lav", "Patlama", "Krater", "Magna"]
+  },
+  {
+    "keyword": "Yandex",
+    "tabus": ["Arama", "Harita", "Rusya", "Tarayıcı", "Google"]
+  },
+  {
+    "keyword": "Yangın",
+    "tabus": ["Ateş", "Duman", "Ev", "İtfaiye", "Kül"]
+  },
+  {
+    "keyword": "Yapay Zeka",
+    "tabus": ["ChatGPT", "Gemini", "Yardımcı", "Uygulama", "Sohbet"]
+  },
+  {
+    "keyword": "Yaprak Dökümü",
+    "tabus": ["Aile", "Dizi", "Televizyon", "Dram", "İstanbul"]
+  },
+  {
+    "keyword": "Yarasa",
+    "tabus": ["Gece", "Uçmak", "Memeli", "Mağara", "Ters"]
+  },
+  {
+    "keyword": "Yayla",
+    "tabus": ["Dağ", "Yeşil", "Karadeniz", "Ev", "Göç"]
+  },
+  {
+    "keyword": "Yazıcı",
+    "tabus": ["Kağıt", "Mürekkep", "Çıktı", "Bilgisayar", "Ofis"]
+  },
+  {
+    "keyword": "Yemek",
+    "tabus": ["Gıda", "Hazırlamak", "Kitap", "Mutfak", "İçmek"]
+  },
+  {
+    "keyword": "Yemek Tarifi",
+    "tabus": ["Gıda", "Hazırlamak", "Kitap", "Mutfak", "İçmek"]
+  },
+  {
+    "keyword": "Yengeç",
+    "tabus": ["Kabuk", "Deniz", "Yan", "Hayvan", "Kıskaç"]
+  },
+  {
+    "keyword": "Yenilmezler",
+    "tabus": ["Film", "Dizi", "Marvel", "Kahraman", "Takım"]
+  },
+  {
+    "keyword": "Yeniçeri",
+    "tabus": ["Asker", "Ocak", "İsyan", "Osmanlı", "Eski"]
+  },
+  {
+    "keyword": "Yerebatan Sarnıcı",
+    "tabus": ["Su", "İstanbul", "Sütun", "Yeraltı", "Medusa"]
+  },
+  {
+    "keyword": "Yerçekimi",
+    "tabus": ["Dünya", "Ağırlık", "Newton", "Çekim", "Düşmek"]
+  },
+  {
+    "keyword": "Yeşil Işık",
+    "tabus": ["Trafik", "Geçmek", "Durmak", "Kırmızı", "Araç"]
+  },
+  {
+    "keyword": "Yeşil Çay",
+    "tabus": ["Bitki", "Dem", "Sıcak", "Fincan", "Antioksidan"]
+  },
+  {
+    "keyword": "Yoga",
+    "tabus": ["Nefes", "Mat", "Esneme", "Zihin", "Spor"]
+  },
+  {
+    "keyword": "Yolcu",
+    "tabus": ["Uçak", "Bilet", "Koltuk", "Havalimanı", "Bagaj"]
+  },
+  {
+    "keyword": "Yonga",
+    "tabus": ["Çip", "Elektronik", "Küçük", "Devre", "Parça"]
+  },
+  {
+    "keyword": "Yunanistan",
+    "tabus": ["Atina", "Ege", "Komşu", "Ada", "Akdeniz"]
+  },
+  {
+    "keyword": "Yunus",
+    "tabus": ["Deniz", "Zeki", "Memeli", "İnsan", "Gösteri"]
+  },
+  {
+    "keyword": "Yusuf Dikeç",
+    "tabus": ["Atıcı", "Olimpiyat", "Milli", "Tabanca", "Madalya"]
+  },
+  {
+    "keyword": "Yönetici",
+    "tabus": ["Müdür", "Lider", "Şirket", "Karar", "Ekip"]
+  },
+  {
+    "keyword": "Yörük",
+    "tabus": ["Göçebe", "Çadır", "Yayla", "Toros", "Gelenek"]
+  },
+  {
+    "keyword": "Yüksek Lisans",
+    "tabus": ["Mezuniyet", "Tez", "Akademik", "Üniversite", "Program"]
+  },
+  {
+    "keyword": "Yüzüklerin Efendisi",
+    "tabus": ["Frodo", "Üçleme", "Orta Dünya", "Gandalf", "Film"]
+  },
+  {
+    "keyword": "Yıldız",
+    "tabus": ["Güneş", "Parlak", "Gökyüzü", "Işık", "Uzay"]
+  },
+  {
+    "keyword": "Yıldız Haritası",
+    "tabus": ["Gökyüzü", "Doğum", "Gezegen", "Astroloji", "Konum"]
+  },
+  {
+    "keyword": "Yıldız Savaşları",
+    "tabus": ["Vader", "Gezegen", "Jedi", "Güç", "Galaksi"]
+  },
+  {
+    "keyword": "Yıldızlararası",
+    "tabus": ["Uzay", "Kara Delik", "Nolan", "Aynısı", "Film"]
+  },
+  {
+    "keyword": "Yılmaz Erdoğan",
+    "tabus": ["Şair", "Oyuncu", "Yazar", "Organize", "Gösteri"]
+  },
+  {
+    "keyword": "Zafer Partisi",
+    "tabus": ["Siyaset", "Özdağ", "Parti", "Türkiye", "Politika"]
+  },
+  {
+    "keyword": "Zar",
+    "tabus": ["Atmak", "Sayı", "Tahta", "Şans", "Küp"]
+  },
+  {
+    "keyword": "Zeka Küpü",
+    "tabus": ["Rubik", "Renk", "Bulmaca", "Dönüş", "Kare"]
+  },
+  {
+    "keyword": "Zeus",
+    "tabus": ["Tanrı", "Olimpos", "Yunan", "Gökyüzü", "Mitoloji"]
+  },
+  {
+    "keyword": "Zeynep Bastık",
+    "tabus": ["Cover", "Akustik", "Sosyal", "Genç", "Şarkı"]
+  },
+  {
+    "keyword": "Zeytin",
+    "tabus": ["Ağaç", "Yeşil", "Siyah", "Yağ", "Dal"]
+  },
+  {
+    "keyword": "Zeytin Dalı",
+    "tabus": ["Barış", "Sembol", "Ağaç", "Yaprak", "Savaş"]
+  },
+  {
+    "keyword": "Zeytinyağı",
+    "tabus": ["Doğal", "Sıvı", "Salata", "Ege", "Şişe"]
+  },
+  {
+    "keyword": "Zombi",
+    "tabus": ["Yürüyen", "Ölü", "Korku", "Beyin", "Film"]
+  },
+  {
+    "keyword": "Zula",
+    "tabus": ["Saklamak", "Gizli", "Oyun", "Yer", "Cezaevi"]
+  },
+  {
+    "keyword": "Zurna",
+    "tabus": ["Müzik", "Alet", "Dürüm", "Çalmak", "Uzun"]
+  },
+  {
+    "keyword": "Zürafa",
+    "tabus": ["Boyun", "Uzun", "Afrika", "Benek", "Ağaç"]
+  },
+  {
+    "keyword": "Çakal",
+    "tabus": ["Yırtıcı", "Gece", "Kurt", "Bozkır", "Sinsi"]
+  },
+  {
+    "keyword": "Çakmak",
+    "tabus": ["Alev", "Tutuşturmak", "Sigara", "Kibrit", "Yakmak"]
+  },
+  {
+    "keyword": "Çamaşır",
+    "tabus": ["Makine", "Kıyafet", "Yıkamak", "Kurutmak", "Deterjan"]
+  },
+  {
+    "keyword": "Çan Eğrisi",
+    "tabus": ["İstatistik", "Ortanca", "Not", "Grafik", "Simetrik"]
+  },
+  {
+    "keyword": "Çanakkale",
+    "tabus": ["Savaş", "1915", "Şehit", "Deniz", "Zafer"]
+  },
+  {
+    "keyword": "Çarpışan Arabalar",
+    "tabus": ["Lunapark", "Direksiyon", "Elektrik", "Kaza", "Eğlence"]
+  },
+  {
+    "keyword": "Çarşı",
+    "tabus": ["Beşiktaş", "Taraftar", "Grup", "Stadyum", "Pazar"]
+  },
+  {
+    "keyword": "Çay Bardağı",
+    "tabus": ["İnce", "İçmek", "Tabak", "Kaşık", "Demlik"]
+  },
+  {
+    "keyword": "Çekmece",
+    "tabus": ["Mobilya", "Saklama", "Dolap", "Açmak", "Küçük"]
+  },
+  {
+    "keyword": "Çember",
+    "tabus": ["Yarıçap", "Merkez", "Daire", "Pi", "Tam"]
+  },
+  {
+    "keyword": "Çevirmen",
+    "tabus": ["Dil", "Yabancı", "Tercüme", "Metin", "Konuşma"]
+  },
+  {
+    "keyword": "Çeyrek Altın",
+    "tabus": ["Takı", "Yatırım", "Düğün", "Bilezik", "Ziynet"]
+  },
+  {
+    "keyword": "Çiftçi",
+    "tabus": ["Tarla", "Ekin", "Toprak", "Traktör", "Ürün"]
+  },
+  {
+    "keyword": "Çikolatalı Süt",
+    "tabus": ["İçecek", "Tatlı", "Kakao", "Soğuk", "Şişe"]
+  },
+  {
+    "keyword": "Çin",
+    "tabus": ["Pekin", "Nüfus", "Duvar", "Asya", "Teknoloji"]
+  },
+  {
+    "keyword": "Çizme",
+    "tabus": ["Ayakkabı", "Kış", "Topuk", "Deri", "Uzun"]
+  },
+  {
+    "keyword": "Çiğköfte",
+    "tabus": ["Acı", "Et", "Lavaş", "Marul", "Yoğurmak"]
+  },
+  {
+    "keyword": "Çöl",
+    "tabus": ["Kum", "Sıcak", "Susuz", "Güneş", "Kaktüs"]
+  },
+  {
+    "keyword": "Çözelti",
+    "tabus": ["Karışım", "Sıvı", "Çözünme", "Homojen", "Madde"]
+  },
+  {
+    "keyword": "Ördek",
+    "tabus": ["Su", "Gaga", "Vak", "Tüy", "Yüzmek"]
+  },
+  {
+    "keyword": "Örümcek",
+    "tabus": ["Ağ", "Bacak", "Zehirli", "Böcek", "Tavan"]
+  },
+  {
+    "keyword": "Örümcek Adam",
+    "tabus": ["Peter Parker", "Marvel", "Ağ", "New York", "Kostüm"]
+  },
+  {
+    "keyword": "Özgüven",
+    "tabus": ["Kendine", "Güven", "Cesaret", "İfade", "Duruş"]
+  },
+  {
+    "keyword": "Özlem Gürses",
+    "tabus": ["Gazeteci", "Televizyon", "Program", "Sunucu", "Haber"]
+  },
+  {
+    "keyword": "Öğrenci Belgesi",
+    "tabus": ["Okul", "Resmi", "Kayıt", "Üniversite", "İndirim"]
+  },
+  {
+    "keyword": "Öğrenci Kulübü",
+    "tabus": ["Etkinlik", "Topluluk", "Üye", "Hobi", "Üniversite"]
+  },
+  {
+    "keyword": "Öğretmen",
+    "tabus": ["Meslek", "Memur", "Ders", "Okul", "Kitap"]
+  },
+  {
+    "keyword": "Ümit Özdağ",
+    "tabus": ["Siyaset", "Zafer", "Türkiye", "Başkan", "Mülteci"]
+  },
+  {
+    "keyword": "Ütopya",
+    "tabus": ["Mükemmel", "Hayal", "Toplum", "Gelecek", "Selena"]
+  },
+  {
+    "keyword": "Üçgen",
+    "tabus": ["Kenar", "Açı", "Eşkenar", "İkizkenar", "Geometri"]
+  },
+  {
+    "keyword": "Üçgen Peynir",
+    "tabus": ["Kahvaltı", "Şekil", "Kaşar", "Beyaz", "Yuvarlak"]
+  },
+  {
+    "keyword": "İftar",
+    "tabus": ["Oruç", "Ramazan", "Akşam", "Yemek", "Açmak"]
+  },
+  {
+    "keyword": "İhracat",
+    "tabus": ["Satmak", "Ülke", "Dış", "Ticaret", "Mal"]
+  },
+  {
+    "keyword": "İkramiye",
+    "tabus": ["Ödül", "Maaş", "Ek", "Çekiliş", "Prim"]
+  },
+  {
+    "keyword": "İlkay Gündoğan",
+    "tabus": ["Türk", "Alman", "Orta", "City", "Barcelona"]
+  },
+  {
+    "keyword": "İlkbahar",
+    "tabus": ["Mart", "Nisan", "Çiçek", "Doğa", "Mevsim"]
+  },
+  {
+    "keyword": "İmam",
+    "tabus": ["Cami", "Namaz", "Cemaat", "Vaaz", "Din"]
+  },
+  {
+    "keyword": "İnce Bağırsak",
+    "tabus": ["Sindirim", "Organ", "Kalın", "Boşaltım", "Vücut"]
+  },
+  {
+    "keyword": "İndirim",
+    "tabus": ["Fiyat", "Etiket", "Kampanya", "Yüzde", "Ucuz"]
+  },
+  {
+    "keyword": "İnkılap",
+    "tabus": ["Devrim", "Değişim", "Cumhuriyet", "Atatürk", "Yasa"]
+  },
+  {
+    "keyword": "İnsan Kaynakları",
+    "tabus": ["Departman", "Mülakat", "Personel", "Performans", "Özgeçmiş"]
+  },
+  {
+    "keyword": "İnşallah",
+    "tabus": ["Dua", "Umut", "Kısmet", "Dilek", "Söz"]
+  },
+  {
+    "keyword": "İran",
+    "tabus": ["Tahran", "Komşu", "Ülke", "Orta", "Doğu"]
+  },
+  {
+    "keyword": "İrmik Helvası",
+    "tabus": ["Un", "Şeker", "Fıstık", "Süt", "Kavurmak"]
+  },
+  {
+    "keyword": "İskelet",
+    "tabus": ["Kemik", "Kafatası", "Omurga", "İnsan", "Beyaz"]
+  },
+  {
+    "keyword": "İskender",
+    "tabus": ["Bursa", "Tereyağı", "Yoğurt", "Döner", "Pide"]
+  },
+  {
+    "keyword": "İsmet İnönü",
+    "tabus": ["Cumhurbaşkanı", "Lozan", "Kurtuluş", "CHP", "Başbakan"]
+  },
+  {
+    "keyword": "İspanya",
+    "tabus": ["Madrid", "Barcelona", "Avrupa", "Flamenko", "Tapas"]
+  },
+  {
+    "keyword": "İstanbul Boğazı",
+    "tabus": ["Köprü", "Asya", "Avrupa", "Deniz", "Şehir"]
+  },
+  {
+    "keyword": "İsviçre",
+    "tabus": ["Zürih", "Saat", "Çikolata", "Alpler", "Banka"]
+  },
+  {
+    "keyword": "İtalya",
+    "tabus": ["Roma", "Pizza", "Pasta", "Avrupa", "Moda"]
+  },
+  {
+    "keyword": "İtfaiye",
+    "tabus": ["Yangın", "Su", "Araç", "Kurtarma", "Sireni"]
+  },
+  {
+    "keyword": "İtfaiyeci",
+    "tabus": ["Yangın", "Kurtarma", "Araç", "Su", "Merdiven"]
+  },
+  {
+    "keyword": "İthalat",
+    "tabus": ["Ülke", "Ürün", "Almak", "Ticaret", "Gümrük"]
+  },
+  {
+    "keyword": "İttifak",
+    "tabus": ["Birlik", "Ortak", "Seçim", "Parti", "Anlaşma"]
+  },
+  {
+    "keyword": "İznik",
+    "tabus": ["Bursa", "Göl", "Başkent", "Tarih", "Ayasofya"]
+  },
+  {
+    "keyword": "İş Makinesi",
+    "tabus": ["Kepçe", "İnşaat", "Kazı", "Şantiye", "Ağır"]
+  },
+  {
+    "keyword": "İşçi",
+    "tabus": ["Çalışan", "Emek", "Mesai", "Bant", "Personel"]
+  },
+  {
+    "keyword": "Şahan Gökbakar",
+    "tabus": ["Komedyen", "Recep", "Oyuncu", "Film", "Skeç"]
+  },
+  {
+    "keyword": "Şalgam",
+    "tabus": ["İçecek", "Ekşi", "Moru", "Adana", "Turp"]
+  },
+  {
+    "keyword": "Şampiyonlar Ligi",
+    "tabus": ["UEFA", "Avrupa", "Kupa", "Final", "Gol"]
+  },
+  {
+    "keyword": "Şampuan",
+    "tabus": ["Saç", "Temiz", "Köpük", "Duş", "Kepek"]
+  },
+  {
+    "keyword": "Şanlıurfa",
+    "tabus": ["Balıklıgöl", "Peygamber", "Mırra", "Ünvan", "Güneydoğu"]
+  },
+  {
+    "keyword": "Şarj Aleti",
+    "tabus": ["Kablo", "Telefon", "Pil", "Batarya", "Elektrik"]
+  },
+  {
+    "keyword": "Şehzade",
+    "tabus": ["Osmanlı", "Padişah", "Prens", "Saray", "Taht"]
+  },
+  {
+    "keyword": "Şenol Güneş",
+    "tabus": ["Direktör", "Beşiktaş", "Trabzon", "Milli", "Filozof"]
+  },
+  {
+    "keyword": "Şifonyer",
+    "tabus": ["Mobilya", "Çekmece", "Oda", "Ahşap", "Giysi"]
+  },
+  {
+    "keyword": "Şikayet",
+    "tabus": ["Sorun", "Memnuniyet", "Bildirmek", "Müşteri", "Rahatsızlık"]
+  },
+  {
+    "keyword": "Şömine",
+    "tabus": ["Ateş", "Odun", "Isı", "Kış", "Ev"]
+  },
+  {
+    "keyword": "İnsan Kaynakları",
+    "tabus": ["Şirket", "Mülakat", "Başvuru", "Özgeçmiş", "Nefret"]
+  },
+  {
+    "keyword": "Atom Bombası",
+    "tabus": ["Japonya", "Savaş", "Amerika", "Uçak", "Atmak"]
+  },
+  {
+    "keyword": "Hindistan Cevizi",
+    "tabus": ["Tatlı", "Tropikal", "Ağaç", "Survivor", "Beyaz"]
+  },
+  {
+    "keyword": "Stajyer",
+    "tabus": ["Çalışan", "Mezun", "Öğrenci", "Köle", "Deneyim"]
+  },
+  {
+    "keyword": "Sarışın",
+    "tabus": ["Renk", "Saç", "Yüz", "Esmer", "Sarı"]
+  },
+  {
+    "keyword": "Trafik Sigortası",
+    "tabus": ["Kasko", "Zorunlu", "Araba", "Sürmek", "Güvence"]
+  },
+  {
+    "keyword": "Fotokopi",
+    "tabus": ["Çekmek", "Kağıt", "Yazıcı", "Tarayıcı", "Kopya"]
+  },
+  {
+    "keyword": "Geri Dönüşüm",
+    "tabus": ["Plastik", "Kağıt", "Tasarruf", "Çöp", "Atık"]
+  },
+  {
+    "keyword": "Polonya",
+    "tabus": ["Avrupa", "Varşova", "Ülke", "Lehçe", "Krakov"]
+  }
+]
