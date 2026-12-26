@@ -4386,5 +4386,41 @@
   {
     "keyword": "Havlu Atmak",
     "tabus": ["Pes Etmek", "Boks", "Vazgeçmek", "Ring", "Yenilgi"]
+  },
+  {
+    "keyword": "Bit Pazarı",
+    "tabus": ["İkinci El", "Eski", "Ucuz", "Tezgâh", "Antika"]
+  },
+  {
+    "keyword": "Pis Yedili",
+    "tabus": ["İskambil", "Kart", "Vale", "Oyun", "Dağıtmak"]
+  },
+  {
+    "keyword": "Uyku Tulumu",
+    "tabus": ["Kamp", "Çadır", "Fermuar", "Gece", "Sıcak"]
+  },
+  {
+    "keyword": "Çekyat",
+    "tabus": ["Koltuk", "Yatak", "Misafir", "Açmak", "Salon"]
+  },
+  {
+    "keyword": "Ölü Taklidi",
+    "tabus": ["Hareketsiz", "Nefes", "Yatmak", "Kandırmak", "Ceset"]
+  },
+  {
+    "keyword": "Yağlı Güreş",
+    "tabus": ["Kırkpınar", "Pehlivan", "Edirne", "Çim", "Kıspet"]
+  },
+  {
+    "keyword": "Denizanası",
+    "tabus": ["Şeffaf", "Zehir", "Dokunaç", "Yüzmek", "Yakmak"]
+  },
+  {
+    "keyword": "Kulaktan Kulağa",
+    "tabus": ["Fısıldamak", "Sıra", "Cümle", "Yanlış", "İletmek"]
+  },
+  {
+    "keyword": "Pastırma Yazı",
+    "tabus": ["Sonbahar", "Sıcak", "Kasım", "Mevsim", "Hava"]
   }
 ]
