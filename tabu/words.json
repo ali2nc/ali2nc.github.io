@@ -4278,5 +4278,49 @@
   {
     "keyword": "Polonya",
     "tabus": ["Avrupa", "Varşova", "Ülke", "Lehçe", "Krakov"]
+  },
+  {
+    "keyword": "Fotofiniş",
+    "tabus": ["Yarış", "Çizgi", "Kamera", "Kazanan", "Salise"]
+  },
+  {
+    "keyword": "Dublör",
+    "tabus": ["Oyuncu", "Tehlike", "Sahne", "Yerine", "Film"]
+  },
+  {
+    "keyword": "Şans Kurabiyesi",
+    "tabus": ["Çin", "Kâğıt", "Mesaj", "Gelecek", "Kırmak"]
+  },
+  {
+    "keyword": "Vantuz",
+    "tabus": ["Cam", "Yapışmak", "Ahtapot", "Vakum", "Çekmek"]
+  },
+  {
+    "keyword": "Kar Küresi",
+    "tabus": ["Sallamak", "Cam", "Beyaz", "Hediyelik", "Su"]
+  },
+  {
+    "keyword": "Fısıltı Gazetesi",
+    "tabus": ["Dedikodu", "Haber", "Söylenti", "Kulak", "Yayılmak"]
+  },
+  {
+    "keyword": "Uyurgezer",
+    "tabus": ["Gece", "Yatak", "Yürümek", "Rüya", "Bilinçsiz"]
+  },
+  {
+    "keyword": "Kelebek Etkisi",
+    "tabus": ["Kanat", "Çırpmak", "Kasırga", "Küçük", "Değişim"]
+  },
+  {
+    "keyword": "Yastık Savaşı",
+    "tabus": ["Yatak", "Tüy", "Vurmak", "Pijama", "Eğlence"]
+  },
+  {
+    "keyword": "Suflör",
+    "tabus": ["Tiyatro", "Replik", "Unutmak", "Fısıldamak", "Sahne"]
+  },
+  {
+    "keyword": "Yancı",
+    "tabus": ["Okey", "Çay", "Bedava", "İzlemek", "Kahvehane"]
   }
 ]
