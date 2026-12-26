@@ -329,7 +329,7 @@
   },
   {
     "keyword": "Asit",
-    "tabus": ["Tat", "pH", "Aşınma", "Baz", "Yanıcı"]
+    "tabus": ["Tat", "PH", "Aşınma", "Baz", "Yanıcı"]
   },
   {
     "keyword": "Aslan",
@@ -1141,7 +1141,7 @@
   },
   {
     "keyword": "Formula 1",
-    "tabus": ["Araba", "Yarış", "Pist", "Pit stop", "Spor"]
+    "tabus": ["Araba", "Yarış", "Pist", "Pit Stop", "Spor"]
   },
   {
     "keyword": "Forrest Gump",
@@ -1217,7 +1217,7 @@
   },
   {
     "keyword": "Ganimet",
-    "tabus": ["Savaş", "Kazanç", "Mal", "Düşman", "Ele geçirmek"]
+    "tabus": ["Savaş", "Kazanç", "Mal", "Düşman", "Ele Geçirmek"]
   },
   {
     "keyword": "Gardiyan",
@@ -1516,7 +1516,7 @@
     "tabus": ["Kimlik", "Belge", "Nüfus", "Kişi", "Resmi"]
   },
   {
-    "keyword": "Hızlı ve Öfkeli",
+    "keyword": "Hızlı Ve Öfkeli",
     "tabus": ["Film", "Araba", "Yarış", "Aksiyon", "Tokyo"]
   },
   {
@@ -2168,7 +2168,7 @@
     "tabus": ["Oyuncu", "Oscar", "Titanic", "Hollywood", "Yakışıklı"]
   },
   {
-    "keyword": "Leonardo da Vinci",
+    "keyword": "Leonardo Da Vinci",
     "tabus": ["Tablo", "Resim", "Sanatçı", "İcat", "Mona Lisa"]
   },
   {
@@ -3356,7 +3356,7 @@
     "tabus": ["Simit", "Tohum", "Tahin", "Küçük", "Beyaz"]
   },
   {
-    "keyword": "Suç ve Ceza",
+    "keyword": "Suç Ve Ceza",
     "tabus": ["Dostoyevski", "Raskolnikov", "Cinayet", "Vicdan", "Rusya"]
   },
   {
@@ -3688,7 +3688,7 @@
     "tabus": ["Rezervasyon", "Seyahat", "Havalimanı", "Koltuk", "Gidiş"]
   },
   {
-    "keyword": "V for Vendetta",
+    "keyword": "V For Vendetta",
     "tabus": ["Maske", "İntikam", "Film", "Anarşi", "Sinema"]
   },
   {
@@ -3748,7 +3748,7 @@
     "tabus": ["Kimlik", "Fotoğraf", "Resmi", "Fon", "Küçük"]
   },
   {
-    "keyword": "Vincent van Gogh",
+    "keyword": "Vincent Van Gogh",
     "tabus": ["Ressam", "Yıldız", "Kulak", "Hollanda", "Kızıl"]
   },
   {
