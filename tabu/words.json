@@ -4422,5 +4422,41 @@
   {
     "keyword": "Pastırma Yazı",
     "tabus": ["Sonbahar", "Sıcak", "Kasım", "Mevsim", "Hava"]
+  },
+  {
+    "keyword": "Taso",
+    "tabus": ["Cips", "Yuvarlak", "Koleksiyon", "Plastik", "Çocukluk"]
+  },
+  {
+    "keyword": "Adisyon",
+    "tabus": ["Hesap", "Restoran", "Garson", "Sipariş", "Ödeme"]
+  },
+  {
+    "keyword": "Hacıyatmaz",
+    "tabus": ["Oyuncak", "Devrilmek", "Dengede", "Sallanmak", "Ağırlık"]
+  },
+  {
+    "keyword": "Mendil Kapmaca",
+    "tabus": ["Koşmak", "İki Takım", "Ortada", "Yakalamak", "Kumaş"]
+  },
+  {
+    "keyword": "Deplasman",
+    "tabus": ["Rakip", "Taraftar", "Stadyum", "Misafir", "Otobüs"]
+  },
+  {
+    "keyword": "Dublaj",
+    "tabus": ["Seslendirme", "Film", "Yabancı", "Türkçe", "Altyazı"]
+  },
+  {
+    "keyword": "Siftah",
+    "tabus": ["Esnaf", "Sabah", "İlk", "Satış", "Bereket"]
+  },
+  {
+    "keyword": "Topaç",
+    "tabus": ["İp", "Döndürmek", "Tahta", "Sivri", "Fırlatmak"]
+  },
+  {
+    "keyword": "Plonjon",
+    "tabus": ["Kaleci", "Kurtarış", "Atlamak", "Top", "Uzanmak"]
   }
 ]
