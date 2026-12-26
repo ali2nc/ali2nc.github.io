@@ -4322,5 +4322,69 @@
   {
     "keyword": "Yancı",
     "tabus": ["Okey", "Çay", "Bedava", "İzlemek", "Kahvehane"]
+  },
+  {
+    "keyword": "Lades",
+    "tabus": ["Kemik", "Tavuk", "Aklımda", "Unutmak", "İddia"]
+  },
+  {
+    "keyword": "Klaket",
+    "tabus": ["Film", "Yönetmen", "Motor", "Çekim", "Sahne"]
+  },
+  {
+    "keyword": "Göz Kararı",
+    "tabus": ["Ölçü", "Tahmin", "Yemek", "Miktar", "Tarif"]
+  },
+  {
+    "keyword": "Ofsayt Tuzağı",
+    "tabus": ["Futbol", "Savunma", "İleri", "Hakem", "Bayrak"]
+  },
+  {
+    "keyword": "Matruşka",
+    "tabus": ["Rusya", "Bebek", "İç İçe", "Ahşap", "Küçük"]
+  },
+  {
+    "keyword": "Altın Günü",
+    "tabus": ["Kadınlar", "Kısır", "Çeyrek", "Toplanmak", "Sıra"]
+  },
+  {
+    "keyword": "Paratoner",
+    "tabus": ["Yıldırım", "Çatı", "Elektrik", "Toprak", "Koruma"]
+  },
+  {
+    "keyword": "Figüran",
+    "tabus": ["Oyuncu", "Arka Plan", "Film", "Kalabalık", "Rol"]
+  },
+  {
+    "keyword": "Süt Dişi",
+    "tabus": ["Çocuk", "Sallanmak", "Düşmek", "Peri", "Yastık"]
+  },
+  {
+    "keyword": "Falso",
+    "tabus": ["Top", "Şut", "Dönmek", "Frikik", "Eğri"]
+  },
+  {
+    "keyword": "Günah Keçisi",
+    "tabus": ["Suç", "Masum", "Sorumluluk", "Yüklemek", "Hata"]
+  },
+  {
+    "keyword": "Uçak Modu",
+    "tabus": ["Telefon", "İnternet", "Sinyal", "Yolculuk", "Bağlantı"]
+  },
+  {
+    "keyword": "Korku Tüneli",
+    "tabus": ["Lunapark", "Karanlık", "Çığlık", "Hayalet", "Vagon"]
+  },
+  {
+    "keyword": "Sandalye Kapmaca",
+    "tabus": ["Müzik", "Oturmak", "Dönmek", "Elenmek", "Eksik"]
+  },
+  {
+    "keyword": "Muavin",
+    "tabus": ["Otobüs", "Şoför", "İkram", "Yolcu", "Bagaj"]
+  },
+  {
+    "keyword": "Havlu Atmak",
+    "tabus": ["Pes Etmek", "Boks", "Vazgeçmek", "Ring", "Yenilgi"]
   }
 ]
