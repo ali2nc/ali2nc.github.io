@@ -4458,5 +4458,105 @@
   {
     "keyword": "Plonjon",
     "tabus": ["Kaleci", "Kurtarış", "Atlamak", "Top", "Uzanmak"]
+  },
+  {
+    "keyword": "İmdat Çekici",
+    "tabus": ["Cam", "Kırmak", "Otobüs", "Acil", "Kırmızı"]
+  },
+  {
+    "keyword": "Pişti",
+    "tabus": ["Vale", "İskambil", "Deste", "Aynı", "Puan"]
+  },
+  {
+    "keyword": "Yakamoz",
+    "tabus": ["Gece", "Deniz", "Parıltı", "Dalga", "Işık"]
+  },
+  {
+    "keyword": "Veli Toplantısı",
+    "tabus": ["Öğretmen", "Okul", "Anne", "Baba", "Not"]
+  },
+  {
+    "keyword": "Kâğıt Helva",
+    "tabus": ["Gofret", "Yuvarlak", "Dondurma", "İnce", "Çıtır"]
+  },
+  {
+    "keyword": "Telesekreter",
+    "tabus": ["Telefon", "Mesaj", "Bip", "Cevap", "Kayıt"]
+  },
+  {
+    "keyword": "Bukalemun",
+    "tabus": ["Renk", "Değiştirmek", "Kertenkele", "Kamuflaj", "Dil"]
+  },
+  {
+    "keyword": "Sıra Gecesi",
+    "tabus": ["Urfa", "Çiğ Köfte", "Türkü", "Saz", "Minder"]
+  },
+  {
+    "keyword": "Kulis",
+    "tabus": ["Sahne", "Arka", "Oyuncu", "Makyaj", "Tiyatro"]
+  },
+  {
+    "keyword": "Çilingir",
+    "tabus": ["Anahtar", "Kapı", "Kilit", "Açmak", "Ev"]
+  },
+  {
+    "keyword": "Taş Kâğıt Makas",
+    "tabus": ["El", "Yumruk", "Parmak", "Kesmek", "Oyun"]
+  },
+  {
+    "keyword": "Kısa Devre",
+    "tabus": ["Elektrik", "Kablo", "Sigorta", "Temas", "Yanmak"]
+  },
+  {
+    "keyword": "Islak Hamburger",
+    "tabus": ["Taksim", "Sos", "Sarımsak", "Köfte", "Büfe"]
+  },
+  {
+    "keyword": "Tekerleme",
+    "tabus": ["Dil", "Hızlı", "Söylemek", "Şaşırmak", "Kafiye"]
+  },
+  {
+    "keyword": "Vale",
+    "tabus": ["Araba", "Park", "Anahtar", "Restoran", "Bahşiş"]
+  },
+  {
+    "keyword": "Karekod",
+    "tabus": ["Telefon", "Kamera", "Okutmak", "Menü", "Barkod"]
+  },
+  {
+    "keyword": "Bando",
+    "tabus": ["Tören", "Marş", "Asker", "Davul", "Trompet"]
+  },
+  {
+    "keyword": "İnternet Kafe",
+    "tabus": ["Bilgisayar", "Oyun", "Saatlik", "Masa", "Ağ"]
+  },
+  {
+    "keyword": "Karaoke",
+    "tabus": ["Şarkı", "Mikrofon", "Ekran", "Söz", "Söylemek"]
+  },
+  {
+    "keyword": "Seksek",
+    "tabus": ["Tebeşir", "Zıplamak", "Ayak", "Taş", "Kare"]
+  },
+  {
+    "keyword": "Serap",
+    "tabus": ["Çöl", "Su", "Hayal", "Sıcak", "Yanılsama"]
+  },
+  {
+    "keyword": "Turnike",
+    "tabus": ["Kart", "Geçiş", "Metro", "Basmak", "Dönmek"]
+  },
+  {
+    "keyword": "Kunduz",
+    "tabus": ["Baraj", "Ağaç", "Kemirmek", "Diş", "Kuyruk"]
+  },
+  {
+    "keyword": "Açık Büfe",
+    "tabus": ["Otel", "Kahvaltı", "Tabak", "Sınırsız", "Yemek"]
+  },
+  {
+    "keyword": "Fragman",
+    "tabus": ["Film", "Tanıtım", "Sinema", "Yakında", "İzlemek"]
   }
 ]
