@@ -4558,5 +4558,133 @@
   {
     "keyword": "Fragman",
     "tabus": ["Film", "Tanıtım", "Sinema", "Yakında", "İzlemek"]
+  },
+  {
+    "keyword": "Langırt",
+    "tabus": ["Futbol", "Masa", "Kol", "Çevirmek", "Gol"]
+  },
+  {
+    "keyword": "Mahya",
+    "tabus": ["Ramazan", "Cami", "Minare", "Işık", "Yazı"]
+  },
+  {
+    "keyword": "Disket",
+    "tabus": ["Bilgisayar", "Kaydetmek", "Dosya", "Hafıza", "Kare"]
+  },
+  {
+    "keyword": "Kumpir",
+    "tabus": ["Patates", "Ortaköy", "Kaşar", "Tereyağı", "Garnitür"]
+  },
+  {
+    "keyword": "Yankesici",
+    "tabus": ["Hırsız", "Cüzdan", "Cep", "Kalabalık", "Çalmak"]
+  },
+  {
+    "keyword": "Ağaçkakan",
+    "tabus": ["Kuş", "Gaga", "Orman", "Delmek", "Vurmak"]
+  },
+  {
+    "keyword": "Nikâh Şahidi",
+    "tabus": ["Evlenmek", "İmza", "Gelin", "Damat", "Memur"]
+  },
+  {
+    "keyword": "Yeşil Perde",
+    "tabus": ["Sinema", "Efekt", "Arka Plan", "Kamera", "Stüdyo"]
+  },
+  {
+    "keyword": "Nalbant",
+    "tabus": ["At", "Demir", "Çivi", "Ayak", "Çekiç"]
+  },
+  {
+    "keyword": "Düdüklü Tencere",
+    "tabus": ["Basınç", "Yemek", "Buhar", "Patlamak", "Kapak"]
+  },
+  {
+    "keyword": "Flamingo",
+    "tabus": ["Pembe", "Kuş", "Bacak", "Göl", "Tek"]
+  },
+  {
+    "keyword": "Tepegöz",
+    "tabus": ["Okul", "Projektör", "Asetat", "Yansıtmak", "Öğretmen"]
+  },
+  {
+    "keyword": "Kına Gecesi",
+    "tabus": ["Gelin", "Kırmızı", "Avuç", "Ağlamak", "Düğün"]
+  },
+  {
+    "keyword": "Hıçkırık",
+    "tabus": ["Diyafram", "Su", "Nefes", "Tutmak", "Korkutmak"]
+  },
+  {
+    "keyword": "Kazandibi",
+    "tabus": ["Tatlı", "Süt", "Yanık", "Muhallebi", "Kahverengi"]
+  },
+  {
+    "keyword": "Vestiyer",
+    "tabus": ["Mont", "Askı", "Giriş", "Ceket", "Emanet"]
+  },
+  {
+    "keyword": "Denizatı",
+    "tabus": ["Balık", "Erkek", "Hamile", "Kuyruk", "Okyanus"]
+  },
+  {
+    "keyword": "Krampon",
+    "tabus": ["Futbol", "Ayakkabı", "Çim", "Çivi", "Saha"]
+  },
+  {
+    "keyword": "Göbeklitepe",
+    "tabus": ["Şanlıurfa", "Tarih", "Tapınak", "Arkeoloji", "Taş"]
+  },
+  {
+    "keyword": "Boza",
+    "tabus": ["Kış", "Leblebi", "Tarçın", "İçecek", "Vefa"]
+  },
+  {
+    "keyword": "Jüri",
+    "tabus": ["Yarışma", "Puan", "Değerlendirmek", "Karar", "Üye"]
+  },
+  {
+    "keyword": "Tellak",
+    "tabus": ["Hamam", "Kese", "Köpük", "Yıkamak", "Masaj"]
+  },
+  {
+    "keyword": "Hıdırellez",
+    "tabus": ["Mayıs", "Ateş", "Dilek", "Bahar", "Atlamak"]
+  },
+  {
+    "keyword": "Tombala",
+    "tabus": ["Yılbaşı", "Numara", "Torba", "Çinko", "Kart"]
+  },
+  {
+    "keyword": "Karıncayiyen",
+    "tabus": ["Dil", "Uzun", "Burun", "Böcek", "Hayvan"]
+  },
+  {
+    "keyword": "Reyting",
+    "tabus": ["Televizyon", "Dizi", "İzlenme", "Oran", "Seyirci"]
+  },
+  {
+    "keyword": "Dolmuş",
+    "tabus": ["Minibüs", "Ücret", "Uzatmak", "Şoför", "Müsait"]
+  },
+  {
+    "keyword": "Huni",
+    "tabus": ["Sıvı", "Şişe", "Doldurmak", "Koni", "Aktarmak"]
+  },
+  {
+    "keyword": "Mumya",
+    "tabus": ["Mısır", "Firavun", "Sargı", "Mezar", "Ceset"]
+  },
+  {
+    "keyword": "El Freni",
+    "tabus": ["Araba", "Park", "Çekmek", "Yokuş", "Araç"]
+  },
+  {
+    "keyword": "Zeybek",
+    "tabus": ["Ege", "İzmir", "Efe", "Oyun", "Kollar"]
+  },
+  {
+    "keyword": "Su Terazisi",
+    "tabus": ["İnşaat", "Düz", "Kabarcık", "Ölçmek", "Denge"]
   }
 ]
