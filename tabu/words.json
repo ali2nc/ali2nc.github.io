@@ -4686,5 +4686,77 @@
   {
     "keyword": "Su Terazisi",
     "tabus": ["İnşaat", "Düz", "Kabarcık", "Ölçmek", "Denge"]
+  },
+  {
+    "keyword": "Hokkabaz",
+    "tabus": ["Sirk", "Gösteri", "Top", "Sihir", "Numara"]
+  },
+  {
+    "keyword": "Mancınık",
+    "tabus": ["Kale", "Taş", "Fırlatmak", "Kuşatma", "Savaş"]
+  },
+  {
+    "keyword": "Köstebek",
+    "tabus": ["Toprak", "Kazmak", "Tünel", "Kör", "Casus"]
+  },
+  {
+    "keyword": "Yedek Kulübesi",
+    "tabus": ["Futbolcu", "Oturmak", "Değişiklik", "Teknik Direktör", "Saha"]
+  },
+  {
+    "keyword": "Korsan Taksi",
+    "tabus": ["Kaçak", "Yolcu", "Ücret", "Araç", "Ruhsat"]
+  },
+  {
+    "keyword": "Kazı Kazan",
+    "tabus": ["Piyango", "Şans", "Bilet", "Madeni Para", "İkramiye"]
+  },
+  {
+    "keyword": "Ustura",
+    "tabus": ["Berber", "Tıraş", "Sakal", "Keskin", "Jilet"]
+  },
+  {
+    "keyword": "Fosil",
+    "tabus": ["Dinozor", "Kalıntı", "Taş", "Milyon", "Kemik"]
+  },
+  {
+    "keyword": "Ninni",
+    "tabus": ["Bebek", "Uyutmak", "Anne", "Beşik", "Şarkı"]
+  },
+  {
+    "keyword": "İçli Köfte",
+    "tabus": ["Bulgur", "Kıyma", "Kızartmak", "Ceviz", "Hamur"]
+  },
+  {
+    "keyword": "Amigo",
+    "tabus": ["Tribün", "Taraftar", "Tezahürat", "Takım", "Megafon"]
+  },
+  {
+    "keyword": "Konfeti",
+    "tabus": ["Kutlama", "Patlatmak", "Renkli", "Kâğıt", "Parti"]
+  },
+  {
+    "keyword": "Kapalıçarşı",
+    "tabus": ["İstanbul", "Kuyumcu", "Altın", "Dükkân", "Tarihî"]
+  },
+  {
+    "keyword": "Matador",
+    "tabus": ["Boğa", "İspanya", "Kırmızı", "Arena", "Pelerin"]
+  },
+  {
+    "keyword": "Tavus Kuşu",
+    "tabus": ["Kuyruk", "Renkli", "Tüy", "Gösterişli", "Yelpaze"]
+  },
+  {
+    "keyword": "Taksimetre",
+    "tabus": ["Ücret", "Kilometre", "Açılış", "Yolcu", "Şoför"]
+  },
+  {
+    "keyword": "Renk Körlüğü",
+    "tabus": ["Kırmızı", "Yeşil", "Göz", "Ayırt Etmek", "Test"]
+  },
+  {
+    "keyword": "Köstekli Saat",
+    "tabus": ["Cep", "Zincir", "Yelek", "Zaman", "Antika"]
   }
 ]
