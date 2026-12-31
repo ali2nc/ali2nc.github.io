@@ -4758,5 +4758,93 @@
   {
     "keyword": "Köstekli Saat",
     "tabus": ["Cep", "Zincir", "Yelek", "Zaman", "Antika"]
+  },
+  {
+    "keyword": "Gramofon",
+    "tabus": ["Plak", "Müzik", "İğne", "Eski", "Huni"]
+  },
+  {
+    "keyword": "Eskici",
+    "tabus": ["Hurda", "Sokak", "Bağırmak", "Eşya", "Satmak"]
+  },
+  {
+    "keyword": "Periskop",
+    "tabus": ["Denizaltı", "Ayna", "Görmek", "Yüzey", "Boru"]
+  },
+  {
+    "keyword": "Çatapat",
+    "tabus": ["Patlamak", "Çocukluk", "Yere", "Ses", "Bayram"]
+  },
+  {
+    "keyword": "Ornitorenk",
+    "tabus": ["Avustralya", "Gaga", "Ördek", "Memeli", "Yumurta"]
+  },
+  {
+    "keyword": "Mezura",
+    "tabus": ["Terzi", "Ölçmek", "Santimetre", "Bel", "Şerit"]
+  },
+  {
+    "keyword": "Gulyabani",
+    "tabus": ["Korku", "Süt Kardeşler", "Hayalet", "Kemal Sunal", "Konak"]
+  },
+  {
+    "keyword": "Nakarat",
+    "tabus": ["Şarkı", "Tekrar", "Söz", "Melodi", "Bölüm"]
+  },
+  {
+    "keyword": "Gecekondu",
+    "tabus": ["Kaçak", "Ev", "İnşaat", "Ruhsatsız", "Mahalle"]
+  },
+  {
+    "keyword": "Mangala",
+    "tabus": ["Taş", "Kuyu", "Zekâ", "Oyun", "Geleneksel"]
+  },
+  {
+    "keyword": "Vitray",
+    "tabus": ["Cam", "Renkli", "Pencere", "Kilise", "Sanat"]
+  },
+  {
+    "keyword": "Karaborsa",
+    "tabus": ["Bilet", "Pahalı", "Yasadışı", "Satmak", "Tükenmek"]
+  },
+  {
+    "keyword": "Salep",
+    "tabus": ["Kış", "Tarçın", "Süt", "Sıcak", "İçecek"]
+  },
+  {
+    "keyword": "Yoyo",
+    "tabus": ["İp", "Oyuncak", "Parmak", "Aşağı", "Yukarı"]
+  },
+  {
+    "keyword": "İşaret Dili",
+    "tabus": ["El", "İletişim", "İşitme", "Hareket", "Konuşmak"]
+  },
+  {
+    "keyword": "Zımpara",
+    "tabus": ["Ahşap", "Pürüz", "Kâğıt", "Sürtmek", "Düzeltmek"]
+  },
+  {
+    "keyword": "Akupunktur",
+    "tabus": ["İğne", "Çin", "Tedavi", "Vücut", "Nokta"]
+  },
+  {
+    "keyword": "Yelkovan",
+    "tabus": ["Saat", "Akrep", "Dakika", "Uzun", "Dönmek"]
+  },
+  {
+    "keyword": "Şahmeran",
+    "tabus": ["Yılan", "Kadın", "Efsane", "Tarsus", "Mardin"]
+  },
+  {
+    "keyword": "Ranza",
+    "tabus": ["Yatak", "Yurt", "Merdiven", "Yukarı", "Askerlik"]
+  },
+  {
+    "keyword": "Cımbız",
+    "tabus": ["Kaş", "Kıl", "Çekmek", "Metal", "Ayna"]
+  },
+  {
+    "keyword": "Nostalji",
+    "tabus": ["Geçmiş", "Özlem", "Eski", "Hatıra", "Çocukluk"]
   }
 ]
