@@ -4846,5 +4846,373 @@
   {
     "keyword": "Nostalji",
     "tabus": ["Geçmiş", "Özlem", "Eski", "Hatıra", "Çocukluk"]
+  },
+  {
+    "keyword": "Misket",
+    "tabus": ["Cam", "Yuvarlak", "Bilye", "Çocuk", "Sokak"]
+  },
+  {
+    "keyword": "Uzun Eşek",
+    "tabus": ["Eğilmek", "Sırt", "Atlamak", "Takım", "Parmak"]
+  },
+  {
+    "keyword": "Tahterevalli",
+    "tabus": ["Park", "Denge", "Çocuk", "Yukarı", "Aşağı"]
+  },
+  {
+    "keyword": "Sapan",
+    "tabus": ["Lastik", "Taş", "Fırlatmak", "Dal", "Hedef"]
+  },
+  {
+    "keyword": "Blöf",
+    "tabus": ["Yalan", "Poker", "Kandırmak", "Kart", "İnanmak"]
+  },
+  {
+    "keyword": "Uçurtma",
+    "tabus": ["Gökyüzü", "İp", "Rüzgâr", "Kuyruk", "Kâğıt"]
+  },
+  {
+    "keyword": "Beştaş",
+    "tabus": ["Avuç", "Fırlatmak", "Yakalamak", "Yer", "Oyun"]
+  },
+  {
+    "keyword": "Yapboz",
+    "tabus": ["Parça", "Birleştirmek", "Resim", "Puzzle", "Tamamlamak"]
+  },
+  {
+    "keyword": "Kaset",
+    "tabus": ["Teyp", "Kalem", "Sarmak", "Müzik", "Bant"]
+  },
+  {
+    "keyword": "Daktilo",
+    "tabus": ["Yazmak", "Tuş", "Kâğıt", "Mürekkep", "Bilgisayar"]
+  },
+  {
+    "keyword": "Künefe",
+    "tabus": ["Hatay", "Peynir", "Kadayıf", "Şerbet", "Tatlı"]
+  },
+  {
+    "keyword": "Kokoreç",
+    "tabus": ["Bağırsak", "Ekmek", "Kuzu", "Izgara", "Baharat"]
+  },
+  {
+    "keyword": "Mücver",
+    "tabus": ["Kabak", "Kızartma", "Dereotu", "Yumurta", "Yoğurt"]
+  },
+  {
+    "keyword": "Aşure",
+    "tabus": ["Muharrem", "Buğday", "Nohut", "Tatlı", "Komşu"]
+  },
+  {
+    "keyword": "Kruvasan",
+    "tabus": ["Fransa", "Hilal", "Tereyağı", "Kahvaltı", "Hamur"]
+  },
+  {
+    "keyword": "Sufle",
+    "tabus": ["Çikolata", "Akışkan", "Sıcak", "Tatlı", "Fırın"]
+  },
+  {
+    "keyword": "Keçiboynuzu",
+    "tabus": ["Pekmez", "Harnup", "Kahverengi", "Sert", "Ağaç"]
+  },
+  {
+    "keyword": "Gözleme",
+    "tabus": ["Yufka", "Sac", "Peynir", "Patates", "Hamur"]
+  },
+  {
+    "keyword": "Şekerpare",
+    "tabus": ["Şerbet", "Tatlı", "Fındık", "İrmik", "Kurabiye"]
+  },
+  {
+    "keyword": "Fondü",
+    "tabus": ["Çikolata", "Eritmek", "Meyve", "Batırmak", "Peynir"]
+  },
+  {
+    "keyword": "Marangoz",
+    "tabus": ["Ahşap", "Mobilya", "Testere", "Tahta", "Çivi"]
+  },
+  {
+    "keyword": "Seyis",
+    "tabus": ["At", "Ahır", "Bakım", "Yarış", "Jokey"]
+  },
+  {
+    "keyword": "Cankurtaran",
+    "tabus": ["Plaj", "Boğulmak", "Deniz", "Yüzmek", "Düdük"]
+  },
+  {
+    "keyword": "Nalbur",
+    "tabus": ["Hırdavat", "Vida", "Çekiç", "Dükkân", "Malzeme"]
+  },
+  {
+    "keyword": "Dalgıç",
+    "tabus": ["Su", "Tüp", "Deniz", "Maske", "Palet"]
+  },
+  {
+    "keyword": "Meddah",
+    "tabus": ["Hikâye", "Anlatmak", "Baston", "Taklit", "Mendil"]
+  },
+  {
+    "keyword": "İşportacı",
+    "tabus": ["Sokak", "Tezgâh", "Satmak", "Zabıta", "Seyyar"]
+  },
+  {
+    "keyword": "Leylek",
+    "tabus": ["Bebek", "Göç", "Gagası", "Baca", "Uzun"]
+  },
+  {
+    "keyword": "Vatoz",
+    "tabus": ["Deniz", "Yassı", "Kuyruk", "Elektrik", "Balık"]
+  },
+  {
+    "keyword": "Sincap",
+    "tabus": ["Fındık", "Ağaç", "Kuyruk", "Ceviz", "Kemirgen"]
+  },
+  {
+    "keyword": "Deve Kuşu",
+    "tabus": ["Baş", "Kum", "Yumurta", "Koşmak", "Afrika"]
+  },
+  {
+    "keyword": "Gergedan",
+    "tabus": ["Boynuz", "Afrika", "Kalın", "Deri", "Büyük"]
+  },
+  {
+    "keyword": "Ateş Böceği",
+    "tabus": ["Gece", "Işık", "Parlamak", "Uçmak", "Yaz"]
+  },
+  {
+    "keyword": "Yusufçuk",
+    "tabus": ["Kanat", "Helikopter", "Böcek", "Gölet", "Uçmak"]
+  },
+  {
+    "keyword": "Su Aygırı",
+    "tabus": ["Hipopotam", "Afrika", "Nehir", "Büyük", "Ağız"]
+  },
+  {
+    "keyword": "Balon Balığı",
+    "tabus": ["Şişmek", "Zehir", "Diken", "Deniz", "Akdeniz"]
+  },
+  {
+    "keyword": "Aşırtma",
+    "tabus": ["Kaleci", "Üstünden", "Gol", "Top", "Futbol"]
+  },
+  {
+    "keyword": "Smaç",
+    "tabus": ["Voleybol", "Basketbol", "File", "Zıplamak", "Vurmak"]
+  },
+  {
+    "keyword": "Aparkat",
+    "tabus": ["Boks", "Yumruk", "Çene", "Aşağıdan", "Rakip"]
+  },
+  {
+    "keyword": "Eskrim",
+    "tabus": ["Kılıç", "Maske", "Düello", "Beyaz", "Olimpiyat"]
+  },
+  {
+    "keyword": "Bilek Güreşi",
+    "tabus": ["Kol", "Masa", "Kuvvet", "El", "Rakip"]
+  },
+  {
+    "keyword": "Ralli",
+    "tabus": ["Araba", "Yarış", "Pilot", "Etap", "Toprak"]
+  },
+  {
+    "keyword": "Bowling",
+    "tabus": ["Labut", "Top", "Devirmek", "Parmak", "Strike"]
+  },
+  {
+    "keyword": "Badminton",
+    "tabus": ["Raket", "Tüy", "File", "Tenis", "Top"]
+  },
+  {
+    "keyword": "Pergel",
+    "tabus": ["Daire", "Çizmek", "Matematik", "Sivri", "Geometri"]
+  },
+  {
+    "keyword": "Teneffüs",
+    "tabus": ["Zil", "Ders", "Bahçe", "Mola", "Okul"]
+  },
+  {
+    "keyword": "Yoklama",
+    "tabus": ["Öğretmen", "İsim", "Liste", "Burada", "Devamsızlık"]
+  },
+  {
+    "keyword": "Kalemtıraş",
+    "tabus": ["Açmak", "Uç", "Talaş", "Bıçak", "Kırtasiye"]
+  },
+  {
+    "keyword": "Ansiklopedi",
+    "tabus": ["Bilgi", "Cilt", "Kitap", "Alfabetik", "Araştırma"]
+  },
+  {
+    "keyword": "Karne",
+    "tabus": ["Not", "Tatil", "Öğrenci", "Dönem", "Başarı"]
+  },
+  {
+    "keyword": "İletki",
+    "tabus": ["Açı", "Derece", "Ölçmek", "Yarım", "Daire"]
+  },
+  {
+    "keyword": "Mezuniyet",
+    "tabus": ["Kep", "Diploma", "Tören", "Okul", "Cübbe"]
+  },
+  {
+    "keyword": "Yıllık",
+    "tabus": ["Fotoğraf", "Hatıra", "Sınıf", "Mezuniyet", "Arkadaş"]
+  },
+  {
+    "keyword": "Dershane",
+    "tabus": ["Sınav", "Kurs", "Öğretmen", "Üniversite", "Hazırlık"]
+  },
+  {
+    "keyword": "Altyazı",
+    "tabus": ["Film", "Çeviri", "Yabancı", "Okumak", "Dublaj"]
+  },
+  {
+    "keyword": "Replik",
+    "tabus": ["Oyuncu", "Ezber", "Film", "Söz", "Sahne"]
+  },
+  {
+    "keyword": "Yeşilçam",
+    "tabus": ["Türk", "Sinema", "Eski", "Kemal Sunal", "Film"]
+  },
+  {
+    "keyword": "Sansür",
+    "tabus": ["Yasak", "Kesmek", "Bip", "Yayın", "Engellemek"]
+  },
+  {
+    "keyword": "Manşet",
+    "tabus": ["Gazete", "Başlık", "Haber", "Büyük", "Sayfa"]
+  },
+  {
+    "keyword": "Düet",
+    "tabus": ["Şarkı", "İki", "Birlikte", "Söylemek", "Sanatçı"]
+  },
+  {
+    "keyword": "Metronom",
+    "tabus": ["Ritim", "Tempo", "Müzik", "Zaman", "Tık"]
+  },
+  {
+    "keyword": "Darbuka",
+    "tabus": ["Ritim", "Düğün", "Vurmak", "Oryantal", "Çalgı"]
+  },
+  {
+    "keyword": "Koro",
+    "tabus": ["Topluluk", "Şarkı", "Ses", "Birlikte", "Şef"]
+  },
+  {
+    "keyword": "Playback",
+    "tabus": ["Şarkıcı", "Dudak", "Sahne", "Kayıt", "Canlı"]
+  },
+  {
+    "keyword": "Antifriz",
+    "tabus": ["Araba", "Motor", "Donmak", "Radyatör", "Kış"]
+  },
+  {
+    "keyword": "Refüj",
+    "tabus": ["Yol", "Orta", "Şerit", "Ayırmak", "Trafik"]
+  },
+  {
+    "keyword": "Jeton",
+    "tabus": ["Telefon", "Metal", "Para", "Atmak", "Oyun"]
+  },
+  {
+    "keyword": "Balayı",
+    "tabus": ["Evlilik", "Düğün", "Tatil", "Çift", "Otel"]
+  },
+  {
+    "keyword": "Pansiyon",
+    "tabus": ["Konaklama", "Otel", "Oda", "Ucuz", "Tatil"]
+  },
+  {
+    "keyword": "İskele",
+    "tabus": ["Vapur", "Deniz", "Yolcu", "Gemi", "Yanaşmak"]
+  },
+  {
+    "keyword": "Kano",
+    "tabus": ["Kürek", "Nehir", "Tekne", "Su", "Akıntı"]
+  },
+  {
+    "keyword": "Kavşak",
+    "tabus": ["Yol", "Trafik", "Kesişmek", "Dönmek", "Işık"]
+  },
+  {
+    "keyword": "Obruk",
+    "tabus": ["Çökme", "Konya", "Çukur", "Toprak", "Yeraltı"]
+  },
+  {
+    "keyword": "Sarkıt",
+    "tabus": ["Mağara", "Tavan", "Damlataş", "Kireç", "Dikit"]
+  },
+  {
+    "keyword": "Tsunami",
+    "tabus": ["Deprem", "Dalga", "Okyanus", "Japonya", "Felaket"]
+  },
+  {
+    "keyword": "Yankı",
+    "tabus": ["Ses", "Dağ", "Tekrar", "Bağırmak", "Duymak"]
+  },
+  {
+    "keyword": "Ozon Tabakası",
+    "tabus": ["Atmosfer", "Delik", "Güneş", "Işın", "Koruma"]
+  },
+  {
+    "keyword": "Kuyruklu Yıldız",
+    "tabus": ["Halley", "Uzay", "Güneş", "Buz", "Gökyüzü"]
+  },
+  {
+    "keyword": "Hortum",
+    "tabus": ["Rüzgâr", "Dönen", "Fırtına", "Hava", "Felaket"]
+  },
+  {
+    "keyword": "Fay Hattı",
+    "tabus": ["Deprem", "Kırılma", "Levha", "Yer Kabuğu", "Sarsıntı"]
+  },
+  {
+    "keyword": "Kutup Yıldızı",
+    "tabus": ["Kuzey", "Yön", "Gökyüzü", "Gece", "Pusula"]
+  },
+  {
+    "keyword": "Güneş Saati",
+    "tabus": ["Gölge", "Zaman", "Çubuk", "Antik", "Öğle"]
+  },
+  {
+    "keyword": "Fermuar",
+    "tabus": ["Pantolon", "Açmak", "Kapatmak", "Diş", "Mont"]
+  },
+  {
+    "keyword": "Merdane",
+    "tabus": ["Hamur", "Açmak", "Oklava", "Silindir", "Mutfak"]
+  },
+  {
+    "keyword": "Raptiye",
+    "tabus": ["Pano", "Sivri", "Duvar", "Batırmak", "Kâğıt"]
+  },
+  {
+    "keyword": "Seyyar Satıcı",
+    "tabus": ["Sokak", "Tezgâh", "Zabıta", "Araba", "Gezmek"]
+  },
+  {
+    "keyword": "Büyüteç",
+    "tabus": ["Mercek", "İncelemek", "Dedektif", "Cam", "Yakın"]
+  },
+  {
+    "keyword": "Telsiz",
+    "tabus": ["Polis", "Anons", "Frekans", "Tamam", "Konuşmak"]
+  },
+  {
+    "keyword": "Kumbara",
+    "tabus": ["Para", "Biriktirmek", "Tasarruf", "Bozuk", "Çocuk"]
+  },
+  {
+    "keyword": "Şezlong",
+    "tabus": ["Plaj", "Güneşlenmek", "Havuz", "Yatmak", "Şemsiye"]
+  },
+  {
+    "keyword": "Sarkaç",
+    "tabus": ["Saat", "Sallanmak", "İp", "Ağırlık", "Denge"]
+  },
+  {
+    "keyword": "Tahtırevan",
+    "tabus": ["Padişah", "Taşımak", "Omuz", "Oturmak", "Saray"]
   }
 ]
